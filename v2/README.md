@@ -1,5 +1,11 @@
 # Approved V2 pilot: one seed, three architectures
 
+**Notebook:** [reproduce_figure8.ipynb](reproduce_figure8.ipynb), stored here in
+the repository's `v2/` folder on branch `v2/figure8-diagnosis`. This is a
+byte-identical distribution copy of the prepared root notebook, with training
+disabled by default. Run it whenever ready; no training is started by saving it.
+The original V1 remains preserved on main and tag v1.0.0.
+
 Approved 2026-12-12: **CNN, Transformer and JCT, seed 42, 30 epochs each**,
 sequentially on Colab GPU, starting from scratch. Keep the saved dataset, split,
 labels, normalization, models, initialization policy, CE, SGD lr 0.001, momentum
@@ -11,7 +17,7 @@ gradients. This is our approved choice, not a paper-reported batching rule.
 
 ## Execute
 
-1. Open the updated `reproduce_figure8.ipynb`, scroll to **V2 - Single-seed
+1. Open [the V2 notebook](reproduce_figure8.ipynb), scroll to **V2 - Single-seed
    validation pilot**, and run only V2.1-V2.4. Do not use Run all, the old Stage 6
    launch or C8CFG for this separate route.
 2. Enable GPU; run **V2.1**, mounting the original Drive account. Pinned code,

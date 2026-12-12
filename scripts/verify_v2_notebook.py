@@ -18,6 +18,7 @@ def main():
     assert hashlib.sha256(source).hexdigest() == '451bc338950e7bd90ecc05db5ade84d7f8bc8b614fee31e6fed70ea24480954b'
     before = json.loads(source)
     current = json.loads((ROOT / 'reproduce_figure8.ipynb').read_bytes())
+    assert (ROOT / 'v2/reproduce_figure8.ipynb').read_bytes() == (ROOT / 'reproduce_figure8.ipynb').read_bytes(), 'V2 folder notebook differs from canonical prepared notebook'
     by_id = {c['id']: c for c in current['cells']}
     assert len(by_id) == len(current['cells'])
     for cell in before['cells']:
@@ -62,6 +63,7 @@ def main():
               'original_cells_preserved_exactly_including_outputs': len(before['cells']),
               'new_markdown_cells': len(extra) - len(code_cells), 'new_code_cells': len(code_cells),
               'new_cells_executed': False, 'launch_default': False,
+              'v2_folder_distribution_notebook_byte_identity': 'PASS',
               'unchanged_v1_manifest_files_checked': len(preserved),
               'pinned_runtime_file_hashes': 'PASS', 'approved_sampler_ast_identity': 'PASS',
               'notebook_sha256': sha(ROOT / 'reproduce_figure8.ipynb'),

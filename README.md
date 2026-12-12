@@ -1,7 +1,7 @@
 # mmWave Figure 8 reproduction — version 1.0.0
 
 **On `v2/figure8-diagnosis`:** the approved one-seed V2 pilot is ready for Colab.
-Open `reproduce_figure8.ipynb`, scroll to **V2 - Single-seed validation pilot**,
+Open [v2/reproduce_figure8.ipynb](v2/reproduce_figure8.ipynb), scroll to **V2 - Single-seed validation pilot**,
 and follow V2.1-V2.4. Original cells/outputs are preserved. The new appendix is
 disabled until explicitly launched. See [V2 instructions](v2/README.md).
 The original byte-identical archive/notebook remain on main and v1.0.0; the V1
