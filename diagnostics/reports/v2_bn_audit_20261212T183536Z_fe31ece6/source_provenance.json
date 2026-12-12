@@ -1,0 +1,19 @@
+{
+  "record_type": "ACTUAL_USER_COLAB_DIAGNOSTIC",
+  "records": [
+    {
+      "name": "v2_bn_audit_rows.csv",
+      "bytes": 2982,
+      "sha256": "b34d8ffee845954c1e9d6fa58cceb6e4899826cd1286772465d02a1d04e883ee",
+      "drive_id": "10aUE7Is7G1ZBSeytmzYTXpYXbtsqXRfI",
+      "drive_url": "https://drive.google.com/file/d/10aUE7Is7G1ZBSeytmzYTXpYXbtsqXRfI/view?usp=drivesdk"
+    },
+    {
+      "name": "v2_bn_audit_report.json",
+      "bytes": 41617,
+      "sha256": "9b5c51a6063e969e87597e5788ea975d5da193cb04a4da42e64154ee691c7de2",
+      "drive_id": "1F4wWjrlY_JxseEk31m_tERKuS2L4P4LQ",
+      "drive_url": "https://drive.google.com/file/d/1F4wWjrlY_JxseEk31m_tERKuS2L4P4LQ/view?usp=drivesdk"
+    }
+  ]
+}

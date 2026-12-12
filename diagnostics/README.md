@@ -1,8 +1,14 @@
 # V2 diagnosis: first audit and next controlled test
 
-Status: investigation started; **the root cause is not yet confirmed**. No
-scientific/model/training change has been made. V1.0.0 and its measured results
-remain intact. Work is isolated on `v2/figure8-diagnosis`.
+Status: an executed short-minibatch probe demonstrates a strong parameter-update
+instability mechanism. A concrete tail-rebalancing candidate is prepared for
+review; it is not adopted in the approved notebook. The full accuracy gap is
+not explained or solved. V1.0.0 and its results remain intact on main/tag;
+work is isolated on `v2/figure8-diagnosis`.
+
+Latest evidence, limitations and proposal: [DIAGNOSIS_FINDINGS.md](DIAGNOSIS_FINDINGS.md).
+The chronological investigation notes below are superseded where later actual
+results are provided in that report.
 
 ## Confirmed from actual V1 artifacts
 
@@ -146,3 +152,13 @@ validation/recalibration still require user execution. The previous calibration
 fixtures and all15 actual checkpoint checks also pass again. See
 reports/v2_fresh_context_local_checks.json. This is a runtime recovery fix,
 not evidence that the underlying paper-accuracy gap is solved.
+
+
+## Actual V2-D1 outcome
+
+The Colab run completed. Final-checkpoint BN recalibration changes mean accuracy
+by +0.045pp (CNN), -0.086pp (Transformer), +0.398pp (JCT), which cannot explain
+the main published-figure gap. No recalibration correction is adopted. See
+[BN_FINDINGS.md](BN_FINDINGS.md) and the exact saved Colab report in
+reports/v2_bn_audit_20261212T183536Z_fe31ece6/. Earlier pending statements above
+record the investigation sequence and are superseded by this actual result.

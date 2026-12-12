@@ -1,0 +1,207 @@
+{
+  "record_type": "ARTIFICIAL_INDEX_SAMPLER_UNIT_TESTS_ONLY",
+  "status": "PASS",
+  "torch": "2.11.0+cpu",
+  "sequential_cases": [
+    {
+      "n": 0,
+      "original_tail_sizes": [],
+      "candidate_tail_sizes": [],
+      "same_order_coverage_and_step_count": true
+    },
+    {
+      "n": 1,
+      "original_tail_sizes": [
+        1
+      ],
+      "candidate_tail_sizes": [
+        1
+      ],
+      "same_order_coverage_and_step_count": true
+    },
+    {
+      "n": 2,
+      "original_tail_sizes": [
+        2
+      ],
+      "candidate_tail_sizes": [
+        2
+      ],
+      "same_order_coverage_and_step_count": true
+    },
+    {
+      "n": 16,
+      "original_tail_sizes": [
+        16
+      ],
+      "candidate_tail_sizes": [
+        16
+      ],
+      "same_order_coverage_and_step_count": true
+    },
+    {
+      "n": 31,
+      "original_tail_sizes": [
+        31
+      ],
+      "candidate_tail_sizes": [
+        31
+      ],
+      "same_order_coverage_and_step_count": true
+    },
+    {
+      "n": 32,
+      "original_tail_sizes": [
+        32
+      ],
+      "candidate_tail_sizes": [
+        32
+      ],
+      "same_order_coverage_and_step_count": true
+    },
+    {
+      "n": 33,
+      "original_tail_sizes": [
+        32,
+        1
+      ],
+      "candidate_tail_sizes": [
+        16,
+        17
+      ],
+      "same_order_coverage_and_step_count": true
+    },
+    {
+      "n": 34,
+      "original_tail_sizes": [
+        32,
+        2
+      ],
+      "candidate_tail_sizes": [
+        17,
+        17
+      ],
+      "same_order_coverage_and_step_count": true
+    },
+    {
+      "n": 47,
+      "original_tail_sizes": [
+        32,
+        15
+      ],
+      "candidate_tail_sizes": [
+        23,
+        24
+      ],
+      "same_order_coverage_and_step_count": true
+    },
+    {
+      "n": 48,
+      "original_tail_sizes": [
+        32,
+        16
+      ],
+      "candidate_tail_sizes": [
+        32,
+        16
+      ],
+      "same_order_coverage_and_step_count": true
+    },
+    {
+      "n": 63,
+      "original_tail_sizes": [
+        32,
+        31
+      ],
+      "candidate_tail_sizes": [
+        32,
+        31
+      ],
+      "same_order_coverage_and_step_count": true
+    },
+    {
+      "n": 64,
+      "original_tail_sizes": [
+        32,
+        32
+      ],
+      "candidate_tail_sizes": [
+        32,
+        32
+      ],
+      "same_order_coverage_and_step_count": true
+    },
+    {
+      "n": 65,
+      "original_tail_sizes": [
+        32,
+        1
+      ],
+      "candidate_tail_sizes": [
+        16,
+        17
+      ],
+      "same_order_coverage_and_step_count": true
+    },
+    {
+      "n": 98,
+      "original_tail_sizes": [
+        32,
+        2
+      ],
+      "candidate_tail_sizes": [
+        17,
+        17
+      ],
+      "same_order_coverage_and_step_count": true
+    },
+    {
+      "n": 341794,
+      "original_tail_sizes": [
+        32,
+        2
+      ],
+      "candidate_tail_sizes": [
+        17,
+        17
+      ],
+      "same_order_coverage_and_step_count": true
+    }
+  ],
+  "shuffle_cases": [
+    {
+      "n": 34,
+      "seed": 0,
+      "identical_shuffled_order": true
+    },
+    {
+      "n": 34,
+      "seed": 42,
+      "identical_shuffled_order": true
+    },
+    {
+      "n": 98,
+      "seed": 0,
+      "identical_shuffled_order": true
+    },
+    {
+      "n": 98,
+      "seed": 42,
+      "identical_shuffled_order": true
+    },
+    {
+      "n": 341794,
+      "seed": 0,
+      "identical_shuffled_order": true
+    },
+    {
+      "n": 341794,
+      "seed": 42,
+      "identical_shuffled_order": true
+    }
+  ],
+  "invalid_configuration_rejected": true,
+  "deepmimo_examples_used": false,
+  "optimizer_steps": 0,
+  "approved_notebook_changed": false
+}

@@ -1,0 +1,1110 @@
+{
+  "record_type": "VALIDATION_ONLY_BATCHNORM_DIAGNOSIS_NOT_REPRODUCTION_RESULTS",
+  "status": "DIAGNOSTIC_COMPLETE_NO_TRAINING",
+  "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+  "torch_version": "2.11.0+cu130",
+  "device": "cuda",
+  "training_samples": 341794,
+  "validation_samples": 97655,
+  "training_batch_size_v1": 32,
+  "last_training_batch_size_v1": 2,
+  "baseline_accuracy_tolerance_fraction": 0.001,
+  "rows": [
+    {
+      "model": "cnn",
+      "seed": 42,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.5859198197736931,
+      "original_checkpoint_validation_accuracy": 0.5859198197736931,
+      "diagnostic_train_only_bn_accuracy": 0.5796118990323076,
+      "diagnostic_change_percentage_points": -0.6307920741385531,
+      "original_validation_loss": 1.2510448296238192,
+      "diagnostic_validation_loss": 1.2500878645621665,
+      "max_bn_mean_error_in_train_std_units": 0.019573936238884926,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 24.79243053999994,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          -0.3545538736302284,
+          -0.23105548481166005,
+          -0.09300439342082628,
+          -0.3335358773704104,
+          0.12450140614606087,
+          -0.5367646469474462,
+          0.4925736635461859,
+          -0.4368249023231787
+        ],
+        "unbiased_variance": [
+          0.035316688138169475,
+          0.01632566824857522,
+          0.03209476444036154,
+          0.024156639943297305,
+          0.023769499417779984,
+          0.015758240323769768,
+          0.009697155247579978,
+          0.014114344204697022
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        -0.3513932526111603,
+        -0.2292700856924057,
+        -0.0894971713423729,
+        -0.33316919207572937,
+        0.1263858526945114,
+        -0.5358266234397888,
+        0.4907519519329071,
+        -0.4345616400241852
+      ],
+      "original_bn_variance": [
+        0.03753376752138138,
+        0.01633099466562271,
+        0.03448840230703354,
+        0.02401915192604065,
+        0.0247312281280756,
+        0.01611127331852913,
+        0.009687735699117184,
+        0.014620293863117695
+      ],
+      "original_validation_gate": null,
+      "diagnostic_validation_gate": null,
+      "checkpoint_sha256": "1e7a983028b6b59cbaf65f749157d4b551563e47e201799c90b44c12ca9bfc8a"
+    },
+    {
+      "model": "cnn",
+      "seed": 43,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.5668629358455788,
+      "original_checkpoint_validation_accuracy": 0.5668629358455788,
+      "diagnostic_train_only_bn_accuracy": 0.5687368798320619,
+      "diagnostic_change_percentage_points": 0.18739439864831064,
+      "original_validation_loss": 1.3787382959751884,
+      "diagnostic_validation_loss": 1.3797111340525159,
+      "max_bn_mean_error_in_train_std_units": 0.02690945193171501,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 7.10580195600005,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          -0.3853541408301949,
+          0.28799347441171314,
+          0.12762536016820888,
+          -0.01530414272512465,
+          0.43329399811300984,
+          -0.31239786788265045,
+          -0.013680549302334482,
+          -0.10789343895342436
+        ],
+        "unbiased_variance": [
+          0.025539849770439434,
+          0.030999851631567987,
+          0.018013177490180988,
+          0.02903258562583894,
+          0.00987949443452933,
+          0.009558633722739539,
+          0.03959913890498724,
+          0.02538618813484076
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        -0.3841344714164734,
+        0.28373968601226807,
+        0.13072840869426727,
+        -0.010718264617025852,
+        0.4324919879436493,
+        -0.31461867690086365,
+        -0.0182876568287611,
+        -0.10415210574865341
+      ],
+      "original_bn_variance": [
+        0.026015574112534523,
+        0.03316927328705788,
+        0.018234731629490852,
+        0.030424315482378006,
+        0.010508242063224316,
+        0.010183456353843212,
+        0.04249918460845947,
+        0.027104441076517105
+      ],
+      "original_validation_gate": null,
+      "diagnostic_validation_gate": null,
+      "checkpoint_sha256": "98d9df379fd1b3972869f210f67c8524216ebe5e1cb59736d481c60441387d59"
+    },
+    {
+      "model": "cnn",
+      "seed": 44,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.5862884644923455,
+      "original_checkpoint_validation_accuracy": 0.5862884644923455,
+      "diagnostic_train_only_bn_accuracy": 0.5949618555117505,
+      "diagnostic_change_percentage_points": 0.8673391019405008,
+      "original_validation_loss": 1.2112893488786656,
+      "diagnostic_validation_loss": 1.2113592191480052,
+      "max_bn_mean_error_in_train_std_units": 0.016879543662071228,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 6.976211016999969,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          0.022805720604315627,
+          -0.13795876977558727,
+          -0.5148544420959306,
+          0.388771614751885,
+          0.3542121122248092,
+          -0.030661858149461207,
+          -0.41917367257074706,
+          0.4321717999961372
+        ],
+        "unbiased_variance": [
+          0.02008516389107873,
+          0.01783873073466898,
+          0.0245543881893301,
+          0.043039690175919194,
+          0.022067270304191606,
+          0.010996546171766111,
+          0.022145874381219254,
+          0.02060997834168105
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        0.025198521092534065,
+        -0.1369093805551529,
+        -0.5132631659507751,
+        0.3919403851032257,
+        0.3556807041168213,
+        -0.029422327876091003,
+        -0.4167444705963135,
+        0.4325487017631531
+      ],
+      "original_bn_variance": [
+        0.021544698625802994,
+        0.018261726945638657,
+        0.02393248677253723,
+        0.04573320969939232,
+        0.022000592201948166,
+        0.011498644016683102,
+        0.022364310920238495,
+        0.02175373211503029
+      ],
+      "original_validation_gate": null,
+      "diagnostic_validation_gate": null,
+      "checkpoint_sha256": "ab97a3db6aab267faee766d1745d615ed3fb7236367f554b20785706a5248781"
+    },
+    {
+      "model": "cnn",
+      "seed": 45,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.576867543904562,
+      "original_checkpoint_validation_accuracy": 0.576867543904562,
+      "diagnostic_train_only_bn_accuracy": 0.5705186626388817,
+      "diagnostic_change_percentage_points": -0.6348881265680228,
+      "original_validation_loss": 1.3084965850062882,
+      "diagnostic_validation_loss": 1.306122693370475,
+      "max_bn_mean_error_in_train_std_units": 0.020706720650196075,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 7.186028729999862,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          0.19426685789171144,
+          0.27977254601120033,
+          -0.01665331022030044,
+          -0.30508360410350915,
+          -0.30415254303930744,
+          0.3339010271883466,
+          -0.141373201713126,
+          0.19497952640886562
+        ],
+        "unbiased_variance": [
+          0.03365716837287772,
+          0.030474792674327792,
+          0.030612342396071045,
+          0.05133825380101145,
+          0.01768109657231224,
+          0.012853409310061072,
+          0.029331955208585503,
+          0.027342528037989363
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        0.1965981423854828,
+        0.278783917427063,
+        -0.013029791414737701,
+        -0.3095454275608063,
+        -0.3054497241973877,
+        0.33456066250801086,
+        -0.14240796864032745,
+        0.19827696681022644
+      ],
+      "original_bn_variance": [
+        0.03558635711669922,
+        0.030595511198043823,
+        0.03173714503645897,
+        0.0547073557972908,
+        0.01830744557082653,
+        0.013629636727273464,
+        0.030479274690151215,
+        0.028428146615624428
+      ],
+      "original_validation_gate": null,
+      "diagnostic_validation_gate": null,
+      "checkpoint_sha256": "f94f75915e7d6dce73e83541b6b48978554618419a3f82734d0e251b9c3c6814"
+    },
+    {
+      "model": "cnn",
+      "seed": 46,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.5829399416312528,
+      "original_checkpoint_validation_accuracy": 0.5829399416312528,
+      "diagnostic_train_only_bn_accuracy": 0.5873227177307869,
+      "diagnostic_change_percentage_points": 0.43827760995340803,
+      "original_validation_loss": 1.3110628597296046,
+      "diagnostic_validation_loss": 1.3071127779185574,
+      "max_bn_mean_error_in_train_std_units": 0.024628926068544388,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 7.135839980000128,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          -0.4972588940195045,
+          -0.2320432383782082,
+          0.3608770517859963,
+          0.2814989067377829,
+          0.6214208002341259,
+          0.5565887300828004,
+          0.33900707079476716,
+          0.6168851076554229
+        ],
+        "unbiased_variance": [
+          0.02443819362987784,
+          0.0297798102180425,
+          0.03163628454432406,
+          0.04581685033658557,
+          0.03282703692091918,
+          0.020748100080946474,
+          0.021390246335517348,
+          0.02865755184189572
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        -0.5004364252090454,
+        -0.2302083820104599,
+        0.35681477189064026,
+        0.28462547063827515,
+        0.6235420107841492,
+        0.5589503049850464,
+        0.3354041576385498,
+        0.6186267733573914
+      ],
+      "original_bn_variance": [
+        0.02605217508971691,
+        0.031002234667539597,
+        0.03380122780799866,
+        0.04778009280562401,
+        0.034790512174367905,
+        0.020552072674036026,
+        0.02238726057112217,
+        0.029758380725979805
+      ],
+      "original_validation_gate": null,
+      "diagnostic_validation_gate": null,
+      "checkpoint_sha256": "b3ae453afd18d063dc188173788a884e371a68407526e5e5957dec7829ad865f"
+    },
+    {
+      "model": "transformer",
+      "seed": 42,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.6046592596385234,
+      "original_checkpoint_validation_accuracy": 0.6046592596385234,
+      "diagnostic_train_only_bn_accuracy": 0.6164661307664738,
+      "diagnostic_change_percentage_points": 1.1806871127950425,
+      "original_validation_loss": 1.1976143991518091,
+      "diagnostic_validation_loss": 1.1882723917616145,
+      "max_bn_mean_error_in_train_std_units": 0.024244161322712898,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 7.622647404999952,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          -0.3314112602106603,
+          -0.17891556987450113,
+          -0.09761681802560315,
+          -0.24062739372411945,
+          0.15583932289709293,
+          -0.44100342211791776,
+          0.5413988159355965,
+          -0.525044008933396
+        ],
+        "unbiased_variance": [
+          0.055254027388243705,
+          0.06668410691739209,
+          0.03840490557690791,
+          0.0657143266785777,
+          0.046462020030366896,
+          0.06191073871152027,
+          0.01988174083307961,
+          0.06658500230295833
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        -0.3275337517261505,
+        -0.175980806350708,
+        -0.09382519870996475,
+        -0.23746737837791443,
+        0.1610657274723053,
+        -0.4359416365623474,
+        0.5410135388374329,
+        -0.5246444940567017
+      ],
+      "original_bn_variance": [
+        0.05874297767877579,
+        0.06874610483646393,
+        0.040831033140420914,
+        0.06787911802530289,
+        0.048018332570791245,
+        0.06490344554185867,
+        0.01953568123281002,
+        0.06710702925920486
+      ],
+      "original_validation_gate": null,
+      "diagnostic_validation_gate": null,
+      "checkpoint_sha256": "ef803e68a7397516c825f9c5b28cce74afec058d2e342e1dd9a5f8f6376782fa"
+    },
+    {
+      "model": "transformer",
+      "seed": 43,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.5709487481439762,
+      "original_checkpoint_validation_accuracy": 0.5709487481439762,
+      "diagnostic_train_only_bn_accuracy": 0.5634836925912652,
+      "diagnostic_change_percentage_points": -0.7465055552711042,
+      "original_validation_loss": 1.3556400609427801,
+      "diagnostic_validation_loss": 1.3775929500647608,
+      "max_bn_mean_error_in_train_std_units": 0.02507532387971878,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 7.410662289000129,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          -0.40525011135289063,
+          0.2985121568583594,
+          0.03163911422230616,
+          -0.10094957555931294,
+          0.5025312856034313,
+          -0.253721022010669,
+          0.0894519389681961,
+          -0.2027134904782076
+        ],
+        "unbiased_variance": [
+          0.02353493712418184,
+          0.027968052080326128,
+          0.02766789010370701,
+          0.030226756422688027,
+          0.028772881972124114,
+          0.01761798581616357,
+          0.04306809076151057,
+          0.07115021655846372
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        -0.4034706652164459,
+        0.29431790113449097,
+        0.031325563788414,
+        -0.09942349046468735,
+        0.5056212544441223,
+        -0.25277844071388245,
+        0.08908440172672272,
+        -0.20022423565387726
+      ],
+      "original_bn_variance": [
+        0.024431662634015083,
+        0.02974151074886322,
+        0.028032680973410606,
+        0.02981317602097988,
+        0.030541714280843735,
+        0.0176946260035038,
+        0.04523194208741188,
+        0.06923922896385193
+      ],
+      "original_validation_gate": null,
+      "diagnostic_validation_gate": null,
+      "checkpoint_sha256": "90082e0b6177c829bea6106fdf2a579bc4cb62ca5d951b741b96d80904b7346a"
+    },
+    {
+      "model": "transformer",
+      "seed": 44,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.6270134657723618,
+      "original_checkpoint_validation_accuracy": 0.6270134657723618,
+      "diagnostic_train_only_bn_accuracy": 0.6269213045926988,
+      "diagnostic_change_percentage_points": -0.009216117966304171,
+      "original_validation_loss": 1.1585623289728109,
+      "diagnostic_validation_loss": 1.1624175473821066,
+      "max_bn_mean_error_in_train_std_units": 0.025071894749999046,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 7.1689900880001005,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          0.024632609948121244,
+          -0.18043174369477413,
+          -0.4669936969353508,
+          0.42994558648820314,
+          0.3492527212580874,
+          0.015170971704810379,
+          -0.36359459117231546,
+          0.5002538686495224
+        ],
+        "unbiased_variance": [
+          0.02892081723641001,
+          0.10719798399868312,
+          0.03440231913534708,
+          0.0829479147974615,
+          0.061507929063756,
+          0.0676350656247887,
+          0.05391708260300125,
+          0.03895195411609773
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        0.026021286845207214,
+        -0.17931288480758667,
+        -0.46341678500175476,
+        0.43716689944267273,
+        0.3515603840351105,
+        0.01771470718085766,
+        -0.35879769921302795,
+        0.504723310470581
+      ],
+      "original_bn_variance": [
+        0.029799798503518105,
+        0.11373971402645111,
+        0.036271385848522186,
+        0.08670437335968018,
+        0.059866491705179214,
+        0.06912793964147568,
+        0.05765112116932869,
+        0.04182818531990051
+      ],
+      "original_validation_gate": null,
+      "diagnostic_validation_gate": null,
+      "checkpoint_sha256": "c3528b2d0e3a2f74db6763dc794d2dde27ba8228d8badcc42e9a90c2313d2e6e"
+    },
+    {
+      "model": "transformer",
+      "seed": 45,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.6259280118785521,
+      "original_checkpoint_validation_accuracy": 0.6259280118785521,
+      "diagnostic_train_only_bn_accuracy": 0.6276893144232246,
+      "diagnostic_change_percentage_points": 0.17613025446725494,
+      "original_validation_loss": 1.1500267497173964,
+      "diagnostic_validation_loss": 1.14222515704451,
+      "max_bn_mean_error_in_train_std_units": 0.019105173647403717,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 7.376250002000006,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          0.1975563084599579,
+          0.3029802623904128,
+          -0.0967954635257775,
+          -0.301069021048678,
+          -0.27347930990741587,
+          0.32970644526048054,
+          -0.10112389481395007,
+          0.20225657577214967
+        ],
+        "unbiased_variance": [
+          0.050037734846343086,
+          0.036203508425085684,
+          0.0679273253813935,
+          0.055231966438440305,
+          0.07662863989180503,
+          0.016578485285604867,
+          0.07557361442175889,
+          0.03749636643898085
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        0.19991740584373474,
+        0.30194318294525146,
+        -0.09467454254627228,
+        -0.3055594265460968,
+        -0.27178943157196045,
+        0.33076637983322144,
+        -0.10152798146009445,
+        0.20556090772151947
+      ],
+      "original_bn_variance": [
+        0.05076051130890846,
+        0.03782396391034126,
+        0.06618638336658478,
+        0.05861235409975052,
+        0.08056239038705826,
+        0.017123829573392868,
+        0.07980683445930481,
+        0.04013213887810707
+      ],
+      "original_validation_gate": null,
+      "diagnostic_validation_gate": null,
+      "checkpoint_sha256": "e2adcc69cecc2ff6506f760e455e23d2c34cc72451a49563010c3f2b549bf6fc"
+    },
+    {
+      "model": "transformer",
+      "seed": 46,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.5316573652142748,
+      "original_checkpoint_validation_accuracy": 0.5316573652142748,
+      "diagnostic_train_only_bn_accuracy": 0.5213353130920075,
+      "diagnostic_change_percentage_points": -1.0322052122267222,
+      "original_validation_loss": 1.4698161180213107,
+      "diagnostic_validation_loss": 1.4958265478298123,
+      "max_bn_mean_error_in_train_std_units": 0.02021288499236107,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 7.17579268999998,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          -0.46224760025702516,
+          -0.24742768171506768,
+          0.4038810809585068,
+          0.1833789124188034,
+          0.6448119553557032,
+          0.505503845567131,
+          0.36646777550588316,
+          0.5530191103975742
+        ],
+        "unbiased_variance": [
+          0.042202266604385065,
+          0.04485465735565542,
+          0.027461833230677513,
+          0.03627209286425733,
+          0.0417696004823656,
+          0.04818658649570238,
+          0.025327359237609506,
+          0.033495316643888315
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        -0.46218031644821167,
+        -0.2460193783044815,
+        0.4013855457305908,
+        0.18447375297546387,
+        0.6489301919937134,
+        0.5048627853393555,
+        0.36325034499168396,
+        0.5533105134963989
+      ],
+      "original_bn_variance": [
+        0.04290834441781044,
+        0.0463327057659626,
+        0.02800789475440979,
+        0.03633660078048706,
+        0.04343987628817558,
+        0.04733654484152794,
+        0.02671215869486332,
+        0.03558550402522087
+      ],
+      "original_validation_gate": null,
+      "diagnostic_validation_gate": null,
+      "checkpoint_sha256": "47bafc70f64227b828ccdd81222149f2a85ab9fb3bc4873e5130f9096135bf30"
+    },
+    {
+      "model": "jct",
+      "seed": 42,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.6477497311965593,
+      "original_checkpoint_validation_accuracy": 0.6477497311965593,
+      "diagnostic_train_only_bn_accuracy": 0.645056576724182,
+      "diagnostic_change_percentage_points": -0.26931544723772793,
+      "original_validation_loss": 0.9982380446344713,
+      "diagnostic_validation_loss": 0.9990463702935397,
+      "max_bn_mean_error_in_train_std_units": 0.020410839468240738,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 7.93205907100014,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          -0.3647906876683092,
+          -0.19978545985879265,
+          -0.09052424003328594,
+          -0.2538090743319511,
+          0.13878525524126653,
+          -0.4847984004126531,
+          0.5137920285863364,
+          -0.47681953910702224
+        ],
+        "unbiased_variance": [
+          0.0301733708298139,
+          0.029470190373155965,
+          0.034727441760690314,
+          0.03662121867515023,
+          0.02668105077651456,
+          0.025622885466867733,
+          0.020025196959235016,
+          0.02037244029442889
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        -0.361452579498291,
+        -0.19696404039859772,
+        -0.08685427159070969,
+        -0.24990257620811462,
+        0.1412813514471054,
+        -0.4816707968711853,
+        0.5118447542190552,
+        -0.47537145018577576
+      ],
+      "original_bn_variance": [
+        0.03171223774552345,
+        0.030629321932792664,
+        0.03699778765439987,
+        0.038017142564058304,
+        0.028161602094769478,
+        0.027249380946159363,
+        0.019519325345754623,
+        0.021167516708374023
+      ],
+      "original_validation_gate": {
+        "cnn_mean": 0.6502924561500549,
+        "transformer_mean": 0.3497074842453003,
+        "cnn_min": 0.4518267512321472,
+        "cnn_max": 0.7866470813751221,
+        "samples": 97655
+      },
+      "diagnostic_validation_gate": {
+        "cnn_mean": 0.653732419013977,
+        "transformer_mean": 0.34626755118370056,
+        "cnn_min": 0.44557905197143555,
+        "cnn_max": 0.789210855960846,
+        "samples": 97655
+      },
+      "checkpoint_sha256": "bcb8b3a9efe8fe553fac905401c9d253f7eef47fbcf3705291aa8aa4f87fbc54"
+    },
+    {
+      "model": "jct",
+      "seed": 43,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.5549127028825969,
+      "original_checkpoint_validation_accuracy": 0.5549127028825969,
+      "diagnostic_train_only_bn_accuracy": 0.5615687880804874,
+      "diagnostic_change_percentage_points": 0.6656085197890516,
+      "original_validation_loss": 1.3798871588056327,
+      "diagnostic_validation_loss": 1.3799715823862546,
+      "max_bn_mean_error_in_train_std_units": 0.025487059727311134,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 7.56775788799996,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          -0.3643925990951,
+          0.2879908033069146,
+          0.1394647807910908,
+          0.0034799960253774883,
+          0.44231279146095137,
+          -0.2353585680453032,
+          -0.012987269554106676,
+          -0.11166528430083374
+        ],
+        "unbiased_variance": [
+          0.028277170403596088,
+          0.030894400534348124,
+          0.02191592773808906,
+          0.03190384456938999,
+          0.010745378272290218,
+          0.009835419213076981,
+          0.03509797548981829,
+          0.02359932753863682
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        -0.3631298840045929,
+        0.2837424874305725,
+        0.14323875308036804,
+        0.007868587039411068,
+        0.4419163167476654,
+        -0.23490400612354279,
+        -0.01748659834265709,
+        -0.10800693184137344
+      ],
+      "original_bn_variance": [
+        0.02878761477768421,
+        0.03304429352283478,
+        0.02249927632510662,
+        0.0339290015399456,
+        0.010940750129520893,
+        0.010248467326164246,
+        0.03728939965367317,
+        0.025241738185286522
+      ],
+      "original_validation_gate": {
+        "cnn_mean": 0.9995211362838745,
+        "transformer_mean": 0.0004788427031598985,
+        "cnn_min": 0.9990923404693604,
+        "cnn_max": 0.9999942779541016,
+        "samples": 97655
+      },
+      "diagnostic_validation_gate": {
+        "cnn_mean": 0.9995284080505371,
+        "transformer_mean": 0.00047162408009171486,
+        "cnn_min": 0.999098539352417,
+        "cnn_max": 0.9999948740005493,
+        "samples": 97655
+      },
+      "checkpoint_sha256": "93fa494d4ac3e74943be432a2a93672130347cfd5a0db373802d2f5694f73098"
+    },
+    {
+      "model": "jct",
+      "seed": 44,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.597747171163791,
+      "original_checkpoint_validation_accuracy": 0.597747171163791,
+      "diagnostic_train_only_bn_accuracy": 0.6087245916747734,
+      "diagnostic_change_percentage_points": 1.0977420510982494,
+      "original_validation_loss": 1.2349101987255438,
+      "diagnostic_validation_loss": 1.212671216879076,
+      "max_bn_mean_error_in_train_std_units": 0.025180857628583908,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 7.562609659000145,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          0.12906757299194063,
+          -0.19014198093606965,
+          -0.49895128926209553,
+          0.3601836030995422,
+          0.25335535720539265,
+          0.020192028611529744,
+          -0.37096884290439536,
+          0.4450518471544258
+        ],
+        "unbiased_variance": [
+          0.08652676834045238,
+          0.11959680412718061,
+          0.047434611355251996,
+          0.052806424979039424,
+          0.10553371291968414,
+          0.035971606489094914,
+          0.051989466019909066,
+          0.034198453106409316
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        0.13647505640983582,
+        -0.18803410232067108,
+        -0.49770742654800415,
+        0.3633212447166443,
+        0.25211742520332336,
+        0.024348914623260498,
+        -0.36695048213005066,
+        0.446603924036026
+      ],
+      "original_bn_variance": [
+        0.09115288406610489,
+        0.12670201063156128,
+        0.050702959299087524,
+        0.054370176047086716,
+        0.10578258335590363,
+        0.037751998752355576,
+        0.05526117980480194,
+        0.03463027998805046
+      ],
+      "original_validation_gate": {
+        "cnn_mean": 0.003718198509886861,
+        "transformer_mean": 0.9962818026542664,
+        "cnn_min": 2.4826771550578997e-05,
+        "cnn_max": 0.007749132812023163,
+        "samples": 97655
+      },
+      "diagnostic_validation_gate": {
+        "cnn_mean": 0.003498803125694394,
+        "transformer_mean": 0.9965011477470398,
+        "cnn_min": 2.0065888747922145e-05,
+        "cnn_max": 0.007458256091922522,
+        "samples": 97655
+      },
+      "checkpoint_sha256": "e8aa2eb946dc61ee8524dc5eae1f3d2eae5a935cf6a940dd74edd1c3af8643f5"
+    },
+    {
+      "model": "jct",
+      "seed": 45,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.5432696738518253,
+      "original_checkpoint_validation_accuracy": 0.5432696738518253,
+      "diagnostic_train_only_bn_accuracy": 0.5572474527673954,
+      "diagnostic_change_percentage_points": 1.397777891557006,
+      "original_validation_loss": 1.5259299262780563,
+      "diagnostic_validation_loss": 1.4410934059955967,
+      "max_bn_mean_error_in_train_std_units": 0.018479222431778908,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 7.168046009999898,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          0.21597064062272361,
+          0.3361435330973183,
+          -0.14625473622346433,
+          -0.3057527391055418,
+          -0.3221418314258172,
+          0.36438354279162377,
+          -0.08776485896243712,
+          0.1810172265470291
+        ],
+        "unbiased_variance": [
+          0.0632701533765744,
+          0.03134964477754556,
+          0.09522516228699648,
+          0.055526938139056625,
+          0.09662134407200558,
+          0.026660179721035855,
+          0.06519382530273839,
+          0.03646836230723624
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        0.21926958858966827,
+        0.3376918137073517,
+        -0.14728523790836334,
+        -0.31010758876800537,
+        -0.3239672780036926,
+        0.3656840920448303,
+        -0.08578679710626602,
+        0.18303725123405457
+      ],
+      "original_bn_variance": [
+        0.06472299247980118,
+        0.031805939972400665,
+        0.09441445022821426,
+        0.05895039811730385,
+        0.10041286796331406,
+        0.027621997520327568,
+        0.06840384006500244,
+        0.038936398923397064
+      ],
+      "original_validation_gate": {
+        "cnn_mean": 0.003936823457479477,
+        "transformer_mean": 0.996063232421875,
+        "cnn_min": 6.36291952105239e-05,
+        "cnn_max": 0.005872273817658424,
+        "samples": 97655
+      },
+      "diagnostic_validation_gate": {
+        "cnn_mean": 0.0038031076546758413,
+        "transformer_mean": 0.9961969256401062,
+        "cnn_min": 5.649513332173228e-05,
+        "cnn_max": 0.005692208185791969,
+        "samples": 97655
+      },
+      "checkpoint_sha256": "b342fa18ec65fc6155f90a0e9b4972cce23487c6f964fc3454b44ac642966235"
+    },
+    {
+      "model": "jct",
+      "seed": 46,
+      "epoch": 30,
+      "saved_v1_validation_accuracy": 0.557800419845374,
+      "original_checkpoint_validation_accuracy": 0.557800419845374,
+      "diagnostic_train_only_bn_accuracy": 0.5487583841073166,
+      "diagnostic_change_percentage_points": -0.9042035738057397,
+      "original_validation_loss": 1.3493851827553394,
+      "diagnostic_validation_loss": 1.3819681885678137,
+      "max_bn_mean_error_in_train_std_units": 0.021931616589426994,
+      "validation_samples": 97655,
+      "trainable_parameters_unchanged": true,
+      "diagnostic_elapsed_seconds": 7.31372989800002,
+      "training_only_calibration": {
+        "training_activation_values_per_channel": 5468704,
+        "mean": [
+          -0.40166838734763355,
+          -0.28014113642716426,
+          0.3750364745394029,
+          0.18891027501149832,
+          0.4965464035408101,
+          0.5725327522121806,
+          0.3248848564932329,
+          0.5506230608698461
+        ],
+        "unbiased_variance": [
+          0.03238727022511799,
+          0.05693386743269649,
+          0.03430851976070817,
+          0.04167589846511049,
+          0.04610998957941198,
+          0.037109417498712736,
+          0.05474375814195212,
+          0.043326424159342986
+        ],
+        "method": "Exact full-training pre-BN moments; Chan/Welford merge; variance ddof=1",
+        "labels_used": false,
+        "validation_or_test_used": false
+      },
+      "original_bn_mean": [
+        -0.4003550112247467,
+        -0.2790622115135193,
+        0.37131303548812866,
+        0.18882130086421967,
+        0.4949628412723541,
+        0.5767582058906555,
+        0.3214580714702606,
+        0.5493466258049011
+      ],
+      "original_bn_variance": [
+        0.032815754413604736,
+        0.06043578311800957,
+        0.03519517928361893,
+        0.04153323546051979,
+        0.046169545501470566,
+        0.036844804883003235,
+        0.057556409388780594,
+        0.04600188881158829
+      ],
+      "original_validation_gate": {
+        "cnn_mean": 0.0012567907106131315,
+        "transformer_mean": 0.9987432360649109,
+        "cnn_min": 0.00042927637696266174,
+        "cnn_max": 0.003239277983084321,
+        "samples": 97655
+      },
+      "diagnostic_validation_gate": {
+        "cnn_mean": 0.0012955344282090664,
+        "transformer_mean": 0.9987044930458069,
+        "cnn_min": 0.00043455345439724624,
+        "cnn_max": 0.003275523893535137,
+        "samples": 97655
+      },
+      "checkpoint_sha256": "000fc38e8f7a89b5731a8753a7d38ada5d91137691aebc74a6b154c7a5ea245f"
+    }
+  ],
+  "summary": [
+    {
+      "model": "cnn",
+      "n": 5,
+      "original_mean_accuracy": 0.5797757411294865,
+      "diagnostic_mean_accuracy": 0.5802304029491577,
+      "mean_diagnostic_change_percentage_points": 0.045466181967128705
+    },
+    {
+      "model": "transformer",
+      "n": 5,
+      "original_mean_accuracy": 0.5920413701295376,
+      "diagnostic_mean_accuracy": 0.591179151093134,
+      "mean_diagnostic_change_percentage_points": -0.08622190364036664
+    },
+    {
+      "model": "jct",
+      "n": 5,
+      "original_mean_accuracy": 0.5802959397880293,
+      "diagnostic_mean_accuracy": 0.584271158670831,
+      "mean_diagnostic_change_percentage_points": 0.3975218882801679
+    }
+  ],
+  "original_file_hashes_reverified": {
+    "/content/figure8/v2_diagnostic_cache/36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c/inputs.npy": "c6f5a51f5aab7e6a77f9647adefa2fabb1c39b9e248231c97664f6e3cbde8750",
+    "/content/figure8/v2_diagnostic_cache/36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c/labels.npy": "b69f877b071e8e447b13a5e9e9a0c507967aaad980703d9161ac9bcce7b87809",
+    "/content/figure8/v2_diagnostic_cache/36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c/split_indices.npz": "45e0c474335ec677a488c7b3a7b4ac612e143fdd43b20a2f5c15629edc4dfb74",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_42/last.pt": "1e7a983028b6b59cbaf65f749157d4b551563e47e201799c90b44c12ca9bfc8a",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_43/last.pt": "98d9df379fd1b3972869f210f67c8524216ebe5e1cb59736d481c60441387d59",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_44/last.pt": "ab97a3db6aab267faee766d1745d615ed3fb7236367f554b20785706a5248781",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_45/last.pt": "f94f75915e7d6dce73e83541b6b48978554618419a3f82734d0e251b9c3c6814",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_46/last.pt": "b3ae453afd18d063dc188173788a884e371a68407526e5e5957dec7829ad865f",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_42/last.pt": "ef803e68a7397516c825f9c5b28cce74afec058d2e342e1dd9a5f8f6376782fa",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_43/last.pt": "90082e0b6177c829bea6106fdf2a579bc4cb62ca5d951b741b96d80904b7346a",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_44/last.pt": "c3528b2d0e3a2f74db6763dc794d2dde27ba8228d8badcc42e9a90c2313d2e6e",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_45/last.pt": "e2adcc69cecc2ff6506f760e455e23d2c34cc72451a49563010c3f2b549bf6fc",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_46/last.pt": "47bafc70f64227b828ccdd81222149f2a85ab9fb3bc4873e5130f9096135bf30",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_42/last.pt": "bcb8b3a9efe8fe553fac905401c9d253f7eef47fbcf3705291aa8aa4f87fbc54",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_43/last.pt": "93fa494d4ac3e74943be432a2a93672130347cfd5a0db373802d2f5694f73098",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_44/last.pt": "e8aa2eb946dc61ee8524dc5eae1f3d2eae5a935cf6a940dd74edd1c3af8643f5",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_45/last.pt": "b342fa18ec65fc6155f90a0e9b4972cce23487c6f964fc3454b44ac642966235",
+    "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_46/last.pt": "000fc38e8f7a89b5731a8753a7d38ada5d91137691aebc74a6b154c7a5ea245f"
+  },
+  "not_claimed": [
+    "Cause of every earlier epoch drop",
+    "Complete explanation of paper accuracy gap",
+    "Paper specifies this recalibration method",
+    "Successful reproduction"
+  ],
+  "restored_context": {
+    "mode": "FROZEN_V1_DEFINITIONS_AND_SAVED_ARTIFACTS",
+    "notebook_commit": "5581ce07e5a229c7000b4674b610f79b2fd1ef55",
+    "notebook_sha256": "451bc338950e7bd90ecc05db5ade84d7f8bc8b614fee31e6fed70ea24480954b",
+    "notebook_cells_executed": false,
+    "training_entry_points_loaded": false,
+    "dataset_generation": false,
+    "dependencies_installed": false,
+    "prepared_data_recovery": {
+      "method": "SELECTED_ORIGINAL_ZIP_MEMBERS_RESTORED",
+      "directory": "/content/figure8/v2_diagnostic_cache/36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c",
+      "members": [
+        "inputs.npy",
+        "labels.npy",
+        "split_indices.npz"
+      ],
+      "whole_archive_rehashed": false,
+      "member_size_crc_and_sha256_verified": true
+    }
+  },
+  "safety": {
+    "optimizer_created": false,
+    "trainable_weights_changed": false,
+    "test_loader_created": false,
+    "test_metrics_computed": false,
+    "original_checkpoints_or_results_written": false
+  }
+}

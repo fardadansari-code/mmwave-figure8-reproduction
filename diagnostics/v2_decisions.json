@@ -19,7 +19,22 @@
     "decision": "Restore checksum-verified frozen V1 definitions and three saved array/split files in a fresh kernel; no notebook execution, installation, generation or training.",
     "scientific_values_changed": false,
     "local_component_checks": "PASS",
-    "actual_colab_validation": "PENDING",
-    "record": "reports/v2_fresh_context_local_checks.json"
+    "actual_colab_validation": "PASS_ALL_15_FROZEN_BASELINES_REPRODUCED",
+    "record": "reports/v2_fresh_context_local_checks.json",
+    "actual_report": "reports/v2_bn_audit_20261212T183536Z_fe31ece6/v2_bn_audit_report.json"
+  },
+  "followup_diagnostics": {
+    "raw_data_transfer": "Three original hash-verified files obtained from a private small ZIP; stored outside Git.",
+    "input_information": "Exact 1-NN on fixed 16384 validation indices, training-only reference; no test metrics.",
+    "optimizer_steps_on_temporary_copies": 84,
+    "full_training_epochs": 0,
+    "disclosure": "Bounded SGD probes are actual diagnostic weight updates, not no-training tests or new production experiments.",
+    "positional_fixture": "Artificial unlabeled impulses only; no accuracy claim.",
+    "candidate": "Rebalance original final 32+2 to 17+17; reviewed standalone code and index tests; not adopted.",
+    "candidate_approval": "PENDING_USER_REVIEW_BEFORE_PRODUCTION_CHANGE",
+    "scientific_notebook_or_configuration_modified": false,
+    "test_examples_or_metrics_accessed": false,
+    "sources_unchanged": true,
+    "findings": "DIAGNOSIS_FINDINGS.md"
   }
 }

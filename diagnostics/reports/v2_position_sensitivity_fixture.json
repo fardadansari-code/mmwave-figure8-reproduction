@@ -1,0 +1,237 @@
+{
+  "record_type": "ARTIFICIAL_POSITIONAL_SENSITIVITY_FIXTURE_ONLY",
+  "torch": "2.11.0+cpu",
+  "device": "cpu",
+  "impulse_positions_zero_based": [
+    4,
+    6,
+    8,
+    10
+  ],
+  "fixture_shape": [
+    4,
+    1,
+    16
+  ],
+  "original_scientific_parameters_changed": false,
+  "optimizer_steps": 0,
+  "test_data_used": false,
+  "actual_beam_samples_or_accuracy": false,
+  "rows": [
+    {
+      "model": "cnn",
+      "seed": 42,
+      "checkpoint_sha256": "1e7a983028b6b59cbaf65f749157d4b551563e47e201799c90b44c12ca9bfc8a",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 8.344650268554688e-07,
+      "logit_max_difference": 3.814697265625e-06,
+      "predicted_classes_on_artificial_impulses": [
+        43,
+        43,
+        43,
+        43
+      ]
+    },
+    {
+      "model": "cnn",
+      "seed": 43,
+      "checkpoint_sha256": "98d9df379fd1b3972869f210f67c8524216ebe5e1cb59736d481c60441387d59",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 3.814697265625e-06,
+      "logit_max_difference": 1.52587890625e-05,
+      "predicted_classes_on_artificial_impulses": [
+        43,
+        43,
+        43,
+        43
+      ]
+    },
+    {
+      "model": "cnn",
+      "seed": 44,
+      "checkpoint_sha256": "ab97a3db6aab267faee766d1745d615ed3fb7236367f554b20785706a5248781",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 1.9073486328125e-06,
+      "logit_max_difference": 7.62939453125e-06,
+      "predicted_classes_on_artificial_impulses": [
+        43,
+        43,
+        43,
+        43
+      ]
+    },
+    {
+      "model": "cnn",
+      "seed": 45,
+      "checkpoint_sha256": "f94f75915e7d6dce73e83541b6b48978554618419a3f82734d0e251b9c3c6814",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 1.9073486328125e-06,
+      "logit_max_difference": 7.62939453125e-06,
+      "predicted_classes_on_artificial_impulses": [
+        43,
+        43,
+        43,
+        43
+      ]
+    },
+    {
+      "model": "cnn",
+      "seed": 46,
+      "checkpoint_sha256": "b3ae453afd18d063dc188173788a884e371a68407526e5e5957dec7829ad865f",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 3.814697265625e-06,
+      "logit_max_difference": 1.52587890625e-05,
+      "predicted_classes_on_artificial_impulses": [
+        43,
+        43,
+        43,
+        43
+      ]
+    },
+    {
+      "model": "transformer",
+      "seed": 42,
+      "checkpoint_sha256": "ef803e68a7397516c825f9c5b28cce74afec058d2e342e1dd9a5f8f6376782fa",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 3.814697265625e-06,
+      "logit_max_difference": 1.1444091796875e-05,
+      "predicted_classes_on_artificial_impulses": [
+        42,
+        42,
+        42,
+        42
+      ]
+    },
+    {
+      "model": "transformer",
+      "seed": 43,
+      "checkpoint_sha256": "90082e0b6177c829bea6106fdf2a579bc4cb62ca5d951b741b96d80904b7346a",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 4.291534423828125e-06,
+      "logit_max_difference": 7.62939453125e-06,
+      "predicted_classes_on_artificial_impulses": [
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "model": "transformer",
+      "seed": 44,
+      "checkpoint_sha256": "c3528b2d0e3a2f74db6763dc794d2dde27ba8228d8badcc42e9a90c2313d2e6e",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 1.9073486328125e-05,
+      "logit_max_difference": 2.86102294921875e-05,
+      "predicted_classes_on_artificial_impulses": [
+        42,
+        42,
+        42,
+        42
+      ]
+    },
+    {
+      "model": "transformer",
+      "seed": 45,
+      "checkpoint_sha256": "e2adcc69cecc2ff6506f760e455e23d2c34cc72451a49563010c3f2b549bf6fc",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 3.814697265625e-06,
+      "logit_max_difference": 5.7220458984375e-06,
+      "predicted_classes_on_artificial_impulses": [
+        42,
+        42,
+        42,
+        42
+      ]
+    },
+    {
+      "model": "transformer",
+      "seed": 46,
+      "checkpoint_sha256": "47bafc70f64227b828ccdd81222149f2a85ab9fb3bc4873e5130f9096135bf30",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 2.0265579223632812e-06,
+      "logit_max_difference": 2.86102294921875e-06,
+      "predicted_classes_on_artificial_impulses": [
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "model": "jct",
+      "seed": 42,
+      "checkpoint_sha256": "bcb8b3a9efe8fe553fac905401c9d253f7eef47fbcf3705291aa8aa4f87fbc54",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 9.5367431640625e-07,
+      "logit_max_difference": 3.814697265625e-06,
+      "predicted_classes_on_artificial_impulses": [
+        43,
+        43,
+        43,
+        43
+      ]
+    },
+    {
+      "model": "jct",
+      "seed": 43,
+      "checkpoint_sha256": "93fa494d4ac3e74943be432a2a93672130347cfd5a0db373802d2f5694f73098",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 9.5367431640625e-07,
+      "logit_max_difference": 3.814697265625e-06,
+      "predicted_classes_on_artificial_impulses": [
+        43,
+        43,
+        43,
+        43
+      ]
+    },
+    {
+      "model": "jct",
+      "seed": 44,
+      "checkpoint_sha256": "e8aa2eb946dc61ee8524dc5eae1f3d2eae5a935cf6a940dd74edd1c3af8643f5",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 5.7220458984375e-06,
+      "logit_max_difference": 6.198883056640625e-06,
+      "predicted_classes_on_artificial_impulses": [
+        42,
+        42,
+        42,
+        42
+      ]
+    },
+    {
+      "model": "jct",
+      "seed": 45,
+      "checkpoint_sha256": "b342fa18ec65fc6155f90a0e9b4972cce23487c6f964fc3454b44ac642966235",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 3.814697265625e-06,
+      "logit_max_difference": 1.1444091796875e-05,
+      "predicted_classes_on_artificial_impulses": [
+        42,
+        42,
+        42,
+        42
+      ]
+    },
+    {
+      "model": "jct",
+      "seed": 46,
+      "checkpoint_sha256": "000fc38e8f7a89b5731a8753a7d38ada5d91137691aebc74a6b154c7a5ea245f",
+      "stem_token_multiset_max_difference": 0.0,
+      "classifier_feature_max_difference": 3.814697265625e-06,
+      "logit_max_difference": 8.58306884765625e-06,
+      "predicted_classes_on_artificial_impulses": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "limits": [
+    "Artificial impulse inputs have no assigned DeepMIMO labels.",
+    "This exposes symmetry on a controlled family, not a measured error ceiling on real channels.",
+    "Table I uses GAP; replacing it or adding positional encoding would be an architectural assumption, not a confirmed paper correction."
+  ]
+}
