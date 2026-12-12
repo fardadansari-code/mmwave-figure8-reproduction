@@ -1,5 +1,12 @@
 # mmWave Figure 8 reproduction — version 1.0.0
 
+**On `v2/figure8-diagnosis`:** the approved one-seed V2 pilot is ready for Colab.
+Open `reproduce_figure8.ipynb`, scroll to **V2 - Single-seed validation pilot**,
+and follow V2.1-V2.4. Original cells/outputs are preserved. The new appendix is
+disabled until explicitly launched. See [V2 instructions](v2/README.md).
+The original byte-identical archive/notebook remain on main and v1.0.0; the V1
+verification script applies to that frozen snapshot. V2 research training is pending.
+
 This repository preserves the first completed independent PyTorch experiment
 for Figure 8 of **Wang et al., Deep Learning Assisted mmWave Beam Prediction
 With Flexible Network Architecture (2025)**. It includes the executed notebook,

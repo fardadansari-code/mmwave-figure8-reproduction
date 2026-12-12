@@ -700,5 +700,28 @@
   "stage3_runtime_finding": "User explicitly approved both two-line parameter API fixes; applied; values/mathematics/selection/preprocessing unchanged",
   "stage6": "Approved at implementation level; training code preserved, Torch runtime/real-data execution pending",
   "stage7": "Approved; scientific/statistical implementation retained; actual comparison pending",
-  "stage8": "Colab mode/storage/pilot/audit/package complete; local fixture/static verification only; target execution NOT_RUN"
+  "stage8": "Colab mode/storage/pilot/audit/package complete; local fixture/static verification only; target execution NOT_RUN",
+  "v2_approved_pilot": {
+    "client_date": "2026-12-12",
+    "approval": "User explicitly approved integration and one-seed pilot for all three architectures.",
+    "scientific_change": "Rebalance final 32+2 to17+17; retain every sample, order and update count.",
+    "plan": {
+      "models": [
+        "cnn",
+        "transformer",
+        "jct"
+      ],
+      "seeds": [
+        42
+      ],
+      "epochs": 30,
+      "test_evaluation": "disabled"
+    },
+    "preserved": "All existing notebook cells; original math, data, preprocessing, models, loss, optimizer and initialization policy. Main/v1 tag stay frozen.",
+    "implementation": "v2/pilot.py reuses frozen original definitions, adds a nonmutating gradient observer and one reporting-only fit insertion.",
+    "local_verification": "v2/local_verification.json",
+    "initialization_caveat": "Local CPU hashes differ from saved Colab hashes; reason undetermined. Exact original seed42 initial hashes are mandatory for GPU pilot.",
+    "actual_gpu_pilot": "NOT_RUN",
+    "documentation": "v2/README.md"
+  }
 }

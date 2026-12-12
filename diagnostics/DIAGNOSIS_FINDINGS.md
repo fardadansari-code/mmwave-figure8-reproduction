@@ -1,6 +1,11 @@
 # V2 diagnosis and proposed first controlled change
 
 Date: 2026-12-12. These are executed diagnostics and a candidate for review.
+
+**Follow-up approval:** the user approved the tail policy and one-seed,
+three-architecture pilot. The approved implementation and execution instructions
+are now in [../v2/README.md](../v2/README.md). The proposal below is retained as
+the evidence reviewed; actual V2 GPU pilot results remain pending.
 The approved notebook, data, V1 results/checkpoints, main branch and v1.0.0 tag
 are preserved. Numerical reproduction of the paper is not established.
 

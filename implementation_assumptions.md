@@ -403,3 +403,33 @@ remaining official-loader checks. This has not yet been executed on the actual
 scenario after the fix. Rerun S3.1 (configuration), S3.2, S3.3 (helpers), the intervening
 Stage8 cache-control cell, and S3.4, keeping dataset mode and training disabled.
 Do not restart the connected kernel or alter the scenario files for this fix.
+
+## V2-B01: approved tail rebalancing and validation pilot (2026-12-12)
+
+The user approved the proposed controlled V2 change after review of actual BN,
+input-information and short-minibatch sensitivity diagnostics. For the fixed
+341794-example training split, preserve nominal batch size 32, all examples,
+shuffled order and update count, while repartitioning only the final 32+2
+examples into 17+17. The general rule rebalances the final two batches when
+the last remainder is below half the nominal batch size. This rule is our
+implementation decision and is not reported in the paper.
+
+The approved pilot is CNN/Transformer/JCT, one paired seed 42, 30 epochs each
+from scratch, with the original saved split and initialization policy. Loss,
+SGD/lr/momentum/decay/scheduler, models, channel generation, physical labels and
+preprocessing are unchanged. No test Dataset/loader is constructed or evaluated.
+The V1 main/tag and artifacts remain fixed. A V2 appendix and distinct runtime,
+protocol/configuration, result and checkpoint paths prevent overwriting V1.
+
+Batch-size and maximum gradient-norm records are observational. No clipping,
+adaptive optimizer, early stopping, positional encoding or architectural change
+is introduced. Original training/checkpoint code is reused from frozen V1, with
+one reporting-only insertion in the fit routine. Current-runtime checks and
+disposable real-data smoke are required before the explicit pilot launch.
+
+Local CPU fixtures verify exact interruption/resume and monitoring equivalence.
+Six disposable actual-data SGD steps occur per smoke-verification invocation;
+no research epochs or test metrics have run locally. Local CPU initial hashes
+differ from saved Colab hashes for an undetermined reason. Actual GPU preparation
+requires exact V1 seed-42 initial hashes; this is pending Colab, not claimed passed.
+See `v2/local_verification.json` and `v2/README.md` for evidence and limits.

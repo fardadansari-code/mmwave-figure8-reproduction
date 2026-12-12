@@ -1,5 +1,10 @@
 # Google Colab execution guide
 
+**V2 pilot (approved 2026-12-12):** follow [v2/README.md](v2/README.md), using new
+V2.1-V2.4 cells at the bottom of `reproduce_figure8.ipynb`. Seed 42, CNN/Transformer/
+JCT, 30 epochs each, validation only. Do not change C8CFG or launch old Stage 6
+for this route. The guide below is historical V1 procedure.
+
 This guide applies to the final reproduce_figure8.ipynb. No actual original-data
 training or successful reproduction has been verified. Preserve executed outputs
 and errors for later review.

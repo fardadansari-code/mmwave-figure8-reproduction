@@ -31,10 +31,18 @@
     "disclosure": "Bounded SGD probes are actual diagnostic weight updates, not no-training tests or new production experiments.",
     "positional_fixture": "Artificial unlabeled impulses only; no accuracy claim.",
     "candidate": "Rebalance original final 32+2 to 17+17; reviewed standalone code and index tests; not adopted.",
-    "candidate_approval": "PENDING_USER_REVIEW_BEFORE_PRODUCTION_CHANGE",
+    "candidate_approval": "APPROVED_BY_USER_2026-12-12",
     "scientific_notebook_or_configuration_modified": false,
     "test_examples_or_metrics_accessed": false,
     "sources_unchanged": true,
     "findings": "DIAGNOSIS_FINDINGS.md"
+  },
+  "approved_pilot_implementation": {
+    "path": "../v2/README.md",
+    "approved_change": "tail_rebalance_only",
+    "notebook_changes": "New appendix only; original cells/outputs preserved.",
+    "training_plan": "seed42, three architectures,30epochs,validation only",
+    "actual_gpu_execution": "PENDING",
+    "local_checks": "../v2/local_verification.json"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "status": "PASS_V2_STATIC_NOTEBOOK_AND_PRESERVATION_CHECKS",
+  "original_cells_preserved_exactly_including_outputs": 178,
+  "new_markdown_cells": 5,
+  "new_code_cells": 4,
+  "new_cells_executed": false,
+  "launch_default": false,
+  "unchanged_v1_manifest_files_checked": 330,
+  "pinned_runtime_file_hashes": "PASS",
+  "approved_sampler_ast_identity": "PASS",
+  "notebook_sha256": "7c77180f6ba4fd95eb2c93bccb47476e59d2a51e5a5617627b7bf7efbd0fd3fb",
+  "pending": [
+    "V2 Colab GPU checks",
+    "Actual V2 single-seed pilot",
+    "Actual pilot comparison exports"
+  ]
+}
