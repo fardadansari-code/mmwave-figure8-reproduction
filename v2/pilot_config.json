@@ -1,0 +1,16 @@
+{
+  "drive_root": "/content/drive/MyDrive/mmwave_figure8",
+  "cache_root": "/content/figure8/v2_diagnostic_cache",
+  "prepared_run_dir": null,
+  "frozen_notebook_path": null,
+  "run_label": "pilot_seed42",
+  "epochs": 30,
+  "seed": 42,
+  "models": [
+    "cnn",
+    "transformer",
+    "jct"
+  ],
+  "require_cuda": true,
+  "device_index": 0
+}

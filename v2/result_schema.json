@@ -1,0 +1,22 @@
+{
+  "schema": "V2_VALIDATION_PILOT",
+  "models": [
+    "cnn",
+    "transformer",
+    "jct"
+  ],
+  "seed": 42,
+  "epochs_per_model": 30,
+  "planned_epoch_records": 90,
+  "accuracy_units": "fraction",
+  "checkpoint_selection": "validation_only",
+  "test_evaluation": "disabled",
+  "additional_epoch_fields": {
+    "max_gradient_l2_norm": "finite nonnegative float",
+    "train_batch_size_min": "positive integer",
+    "train_batch_size_max": "positive integer",
+    "train_batch_count": "positive integer",
+    "train_tail_batch_sizes_json": "JSON array of integers"
+  },
+  "no_multiseed_confidence_interval": true
+}

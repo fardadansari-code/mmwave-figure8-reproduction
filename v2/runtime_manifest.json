@@ -1,0 +1,24 @@
+{
+  "record_type": "PINNED_V2_PILOT_RUNTIME_FILES",
+  "frozen_v1_commit": "5581ce07e5a229c7000b4674b610f79b2fd1ef55",
+  "files": {
+    "v2/__init__.py": "8cf5e826501468d8377caa4d4343084912c4136400c0914b6ba3a099eb76872d",
+    "v2/pilot.py": "4da8dd9bbf7badf9fd51bf2315fee5f8f35c7a0de3df4c638410d0bb5ed2ef16",
+    "v2/sampler.py": "32f3981f03a91928aa63a956b804600b0e9770ba7c9dbb30a1cde62d594b3e3a",
+    "diagnostics/batchnorm_audit.py": "e2ac2d7b0770b43d4e5a0e19b5275e609f3b5426ba52fd40a82705f5e500f508",
+    "v2/pilot_config.json": "8124a7baeebc96125de6f289b9b045421a0a3f37d88ce746162cf3b891ccec8d"
+  },
+  "research_plan": {
+    "models": [
+      "cnn",
+      "transformer",
+      "jct"
+    ],
+    "seeds": [
+      42
+    ],
+    "epochs_per_model": 30,
+    "test_evaluation": "disabled"
+  },
+  "packages_installed_by_bootstrap": false
+}

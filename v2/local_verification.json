@@ -1,0 +1,165 @@
+{
+  "status": "PASS_LOCAL_V2_PILOT_COMPONENTS",
+  "device": "cpu",
+  "torch": "2.11.0+cpu",
+  "real_data_smoke": {
+    "status": "PASS_V2_CURRENT_RUNTIME_AND_REAL_DATA_SMOKE",
+    "protocol_id": "83c799c99168e1102f9964fc879a1fbcab8ffe335518441e2dd287f6af6b9dbc",
+    "experiment_id": "figure8_v2_tail_rebalanced_83c799c99168_d209d4990b42",
+    "hardware": {
+      "python": "3.13.16",
+      "torch": "2.11.0+cpu",
+      "numpy": "2.2.6",
+      "cuda_build": null,
+      "device_type": "cpu",
+      "cuda_name": null,
+      "cuda_capability": null,
+      "visible_cuda_count": 0,
+      "deterministic_algorithms": true,
+      "runtime_settings": {
+        "seed": 42,
+        "require_cuda": true,
+        "device_index": 0,
+        "deterministic_algorithms": true,
+        "allow_tf32": false,
+        "cublas_workspace_config": ":4096:8"
+      },
+      "local_disk_free_bytes": 252512460800,
+      "device_total_memory_bytes": null,
+      "system_ram_available_bytes": null
+    },
+    "saved_v1_evidence_sha256": {
+      "reports/stage2_20261210T144044Z_f2a2e050/environment_report.json": "913ee408e29d149594492ed91231517f8bb410fe2df911885a12612dee6f335c",
+      "reports/stage4_math_20261210T144633Z_d4459225.json": "881f47b39e9e32e7c8e174160c48a989a7000c24f8e4971b59177b8432f19dcc",
+      "reports/stage5_20261210T144044Z_f2a2e050/architecture_runtime_tests.json": "bcb3908940f59029cf59efe0c88c4dc44bfc85131ea8d9e7fe258c7e148d48d9",
+      "reports/stage6_unit_20261210T144044Z_f2a2e050/stage6_runtime_unit_tests.json": "aeb65831f347c3fe019daa926722e3d8e0c484726f18b7de5a19a90e5c6aef07",
+      "results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/locked_protocol_and_plan.json": "d46882b955b010db099dc80d0d2708e17681928a0ea5691693655b0ad9be9695",
+      "results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/experiment_manifest.json": "f0aee585d4b1b1a8eb17cc21d8fe6bbce04c45282b0c2204320d605b21b28aee"
+    },
+    "initialization_hash_comparison": {
+      "cnn": {
+        "current": "0ec2513b2c8841634c75a374aae64c7af5da8d25b50a1557ecd5346989c51198",
+        "v1_colab": "05adf54640dc56bea4e34e70ccf756fc57375fb4a8ebb0e10b4ac36b8c8b3c4d",
+        "exact_match": false
+      },
+      "transformer": {
+        "current": "fbef2ecfdf5e31b847d06c184c642164bf530625d1c4024e2c00267b363996dd",
+        "v1_colab": "01961d70a13cfb55b7d5ae7c3ce49c59977d7b50f292d43b9af253699364030a",
+        "exact_match": false
+      },
+      "jct": {
+        "current": "439d5705f1728009ae0dab21ee1401f33f5289d77cecd28ab535c220fc67a981",
+        "v1_colab": "a8bfbc3c39ff20bd3a080c1dfa49b3ad1fbf56613e8bf7d4daccb4303b7893ba",
+        "exact_match": false
+      }
+    },
+    "artificial_current_runtime_checks": {
+      "cnn": "PASS_CURRENT_FORWARD_GRADIENT_UPDATE_REPLAY_AND_MONITOR_EQUIVALENCE",
+      "transformer": "PASS_CURRENT_FORWARD_GRADIENT_UPDATE_REPLAY_AND_MONITOR_EQUIVALENCE",
+      "jct": "PASS_CURRENT_FORWARD_GRADIENT_UPDATE_REPLAY_AND_MONITOR_EQUIVALENCE"
+    },
+    "sampler_exact_order_coverage_and_17_17_tail": "PASS",
+    "artificial_checkpoint_and_next_update_on_current_device": "PASS",
+    "real_data_smoke": {
+      "cnn": {
+        "train": {
+          "loss": 4.250027656555176,
+          "accuracy": 0.0,
+          "samples": 64,
+          "top_k": {
+            "1": 0.0
+          },
+          "zero_gradient_batches": 0,
+          "max_gradient_l2_norm": 0.5021611638342852,
+          "train_batch_size_min": 32,
+          "train_batch_size_max": 32,
+          "train_batch_count": 2,
+          "train_tail_batch_sizes_json": "[32, 32]"
+        },
+        "validation": {
+          "loss": 4.2108564376831055,
+          "accuracy": 0.046875,
+          "samples": 64,
+          "top_k": {
+            "1": 0.046875,
+            "3": 0.0625,
+            "5": 0.09375
+          }
+        },
+        "disposable_model_not_reused_for_pilot": true
+      },
+      "transformer": {
+        "train": {
+          "loss": 4.272677659988403,
+          "accuracy": 0.0,
+          "samples": 64,
+          "top_k": {
+            "1": 0.0
+          },
+          "zero_gradient_batches": 0,
+          "max_gradient_l2_norm": 0.640069718891359,
+          "train_batch_size_min": 32,
+          "train_batch_size_max": 32,
+          "train_batch_count": 2,
+          "train_tail_batch_sizes_json": "[32, 32]"
+        },
+        "validation": {
+          "loss": 4.197101831436157,
+          "accuracy": 0.046875,
+          "samples": 64,
+          "top_k": {
+            "1": 0.046875,
+            "3": 0.0625,
+            "5": 0.09375
+          }
+        },
+        "disposable_model_not_reused_for_pilot": true
+      },
+      "jct": {
+        "train": {
+          "loss": 4.25864577293396,
+          "accuracy": 0.0,
+          "samples": 64,
+          "top_k": {
+            "1": 0.0
+          },
+          "zero_gradient_batches": 0,
+          "max_gradient_l2_norm": 0.5333215904685462,
+          "train_batch_size_min": 32,
+          "train_batch_size_max": 32,
+          "train_batch_count": 2,
+          "train_tail_batch_sizes_json": "[32, 32]"
+        },
+        "validation": {
+          "loss": 4.204333066940308,
+          "accuracy": 0.046875,
+          "samples": 64,
+          "top_k": {
+            "1": 0.046875,
+            "3": 0.0625,
+            "5": 0.09375
+          }
+        },
+        "disposable_model_not_reused_for_pilot": true
+      }
+    },
+    "real_data_smoke_optimizer_steps": 6,
+    "test_dataset_or_loader_created": false,
+    "pilot_training_started": false
+  },
+  "scientific_protocol_unchanged_except_batching_with_distinct_engine_scope_and_code_provenance": "PASS",
+  "unarmed_and_cpu_research_training_guards": "PASS",
+  "artificial_two_epoch_interruption_and_resume_exact_next_updates": [
+    "cnn",
+    "transformer",
+    "jct"
+  ],
+  "artificial_epoch_metrics_monitor_and_tail_fields": "PASS",
+  "real_pilot_training_epochs": 0,
+  "test_examples_or_metrics_accessed": false,
+  "pending": [
+    "Actual Colab GPU current-runtime checks and smoke",
+    "Actual 30-epoch single-seed V2 pilot",
+    "GPU session interruption/resume in Colab"
+  ]
+}
