@@ -1,0 +1,22 @@
+{
+  "record_type": "LOCAL_FRESH_KERNEL_BOOTSTRAP_COMPONENT_CHECKS",
+  "status": "PASS",
+  "torch": "2.11.0+cpu",
+  "numpy": "2.2.6",
+  "checks": {
+    "frozen_source_hash_and_required_definitions": "PASS",
+    "no_notebook_execution_or_training_entry_points": "PASS",
+    "restored_original_architecture_config_and_fixture_forwards": "PASS",
+    "changed_source_rejected": "PASS",
+    "selected_zip_members_only_size_crc_sha_and_reuse": "PASS",
+    "changed_cache_wrong_hash_and_path_traversal_rejected": "PASS",
+    "fresh_empty_namespace_context_wiring": "PASS",
+    "fp32_flags_restored_after_exception": "PASS"
+  },
+  "scope": "Actual frozen V1 definitions/manifest; tiny archive fixtures for extraction; cache selector mocked only for wiring test.",
+  "not_executed": [
+    "Original prepared archive extraction from mounted Colab Drive",
+    "Original-data validation or recalibration",
+    "Training"
+  ]
+}

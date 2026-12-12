@@ -13,5 +13,13 @@
     "Keep canonical approved notebook, scientific code and source artifacts unchanged pending evidence.",
     "Use existing Colab arrays because the connector has a verified 256MiB transfer limit."
   ],
-  "approval_policy": "Request approval before significant scientific/model/training changes; current work adds diagnostic files only."
+  "approval_policy": "Request approval before significant scientific/model/training changes; current work adds diagnostic files only.",
+  "runtime_recovery_fix": {
+    "trigger": "User diagnostic failed with all eight V1 globals missing before evaluation.",
+    "decision": "Restore checksum-verified frozen V1 definitions and three saved array/split files in a fresh kernel; no notebook execution, installation, generation or training.",
+    "scientific_values_changed": false,
+    "local_component_checks": "PASS",
+    "actual_colab_validation": "PENDING",
+    "record": "reports/v2_fresh_context_local_checks.json"
+  }
 }

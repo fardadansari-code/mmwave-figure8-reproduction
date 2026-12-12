@@ -103,12 +103,46 @@ three unchanged architectures, including exact moments, batch-partition and
 label independence, evaluation/gate-hook integration, and source-state and
 parameter preservation. It also strictly loaded all 15 actual frozen models.
 These are not new experimental accuracy results. Actual-data recalibration is
-pending in the user's connected Colab session.
+pending in the user's Colab session.
 
 The prepared ZIP is920926267bytes; the Drive connector rejected download with
 HTTP413 because its limit is268435456bytes. No different/synthetic scenario is
-substituted. The connected session already has the real prepared arrays, so the
-next cell uses those locally and saves only a small new diagnostic JSON/CSV.
+substituted. The diagnostic now supports a fresh kernel: it restores only the original inputs,
+labels and split indices from the mounted saved ZIP, or reuses matching cached
+arrays. It saves a small new diagnostic JSON/CSV.
 
 Run instructions are in `RUN_IN_EXISTING_COLAB.md`. Do not rerun Stages1–8 or
 start full training for this diagnostic.
+
+
+## Runtime fix: fresh-kernel restoration
+
+The first user execution stopped before evaluation because all eight required
+V1 globals were missing. A connected Colab kernel need not contain the state
+from the completed training notebook. That dependency has now been removed.
+
+The public entry point restores the exact SHA-256-verified V1 notebook source
+from immutable commit5581ce07e5a229c7000b4674b610f79b2fd1ef55. It loads only a
+whitelist of original model/Dataset/evaluation/split definitions; it never runs
+the notebook cells, package-install commands, generation or training entry points.
+It loads the completed manifest from configurable mounted Drive paths. Only
+inputs.npy, labels.npy and split_indices.npz (about46.9MB uncompressed total)
+are restored to a separate configurable local cache when absent, with exact
+member size/CRC/SHA-256 verification against frozen V1 records. The full original
+scenario is never read, downloaded or generated. Original ZIPs/results/checkpoints
+are not overwritten. The full archive checksum is not recomputed for this
+selected-member restore; individual selected-member hashes are checked.
+
+The full-precision TF32 policy matches V1 for the diagnostic call and is restored
+afterward, including on errors. No optimizer or test-evaluation entry point is
+loaded or run. Model/feature/training choices are unchanged.
+
+Local fresh-kernel component tests passed: exact source/config restoration,
+original model forwards, no training entry points, changed-source rejection,
+selected-only ZIP extraction and cache reuse, corrupted-member/cache and unsafe
+path rejection, empty-namespace wiring and numerical-flag restoration. Archive
+I/O tests use tiny labeled fixtures; the actual mounted Colab archive and real
+validation/recalibration still require user execution. The previous calibration
+fixtures and all15 actual checkpoint checks also pass again. See
+reports/v2_fresh_context_local_checks.json. This is a runtime recovery fix,
+not evidence that the underlying paper-accuracy gap is solved.

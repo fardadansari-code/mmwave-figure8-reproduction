@@ -1,13 +1,31 @@
 """Validation-only diagnosis of frozen V1 models; never optimize or write checkpoints."""
 import copy
+import ast
 import csv
 import hashlib
 import json
 import math
 import time
+import shutil
+import urllib.request
+import zipfile
+from contextlib import contextmanager
 from pathlib import Path
 from datetime import datetime, timezone
 from uuid import uuid4
+
+
+V1_COMMIT = '5581ce07e5a229c7000b4674b610f79b2fd1ef55'
+V1_NOTEBOOK_SHA256 = '451bc338950e7bd90ecc05db5ade84d7f8bc8b614fee31e6fed70ea24480954b'
+V1_PROTOCOL = '8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8'
+V1_DATASET_ID = '36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c'
+V1_PREPARATION_KEY = '212ee9a87bc85c3fddff6c69fd2308721fa6aa7b62a121b8d6ccf836c7c9b266'
+V1_INDEX_SHA256 = '48c9367d05e12756aba783a1a84c0742c2f809de6394b3ccf1c0bbc70d97f06c'
+V1_SELECTED_FILES = {
+    'inputs.npy': {'bytes': 31249920, 'sha256': 'c6f5a51f5aab7e6a77f9647adefa2fabb1c39b9e248231c97664f6e3cbde8750'},
+    'labels.npy': {'bytes': 3906352, 'sha256': 'b69f877b071e8e447b13a5e9e9a0c507967aaad980703d9161ac9bcce7b87809'},
+    'split_indices.npz': {'bytes': 11721516, 'sha256': '45e0c474335ec677a488c7b3a7b4ac612e143fdd43b20a2f5c15629edc4dfb74'},
+}
 
 
 def _sha(path):
@@ -87,7 +105,7 @@ def _evaluate_with_gate(model, loader, evaluator, criterion, torch, device):
     return metrics, gates
 
 
-def run_v2_bn_audit(namespace, *, evaluation_batch_size=512,
+def _run_v2_bn_audit_with_context(namespace, *, evaluation_batch_size=512,
                     calibration_batch_size=2048, baseline_tolerance=0.001):
     """Reuse the already loaded V1 model factory, Dataset and evaluator.
 
@@ -227,6 +245,7 @@ def run_v2_bn_audit(namespace, *, evaluation_batch_size=512,
               'rows': completed, 'summary': summaries, 'original_file_hashes_reverified': before,
               'not_claimed': ['Cause of every earlier epoch drop', 'Complete explanation of paper accuracy gap',
                               'Paper specifies this recalibration method', 'Successful reproduction'],
+              'restored_context': namespace.get('V2_BOOTSTRAP_PROVENANCE', {'mode': 'LIVE_CONTEXT'}),
               'safety': {'optimizer_created': False, 'trainable_weights_changed': False,
                          'test_loader_created': False, 'test_metrics_computed': False,
                          'original_checkpoints_or_results_written': False}}
@@ -237,3 +256,190 @@ def run_v2_bn_audit(namespace, *, evaluation_batch_size=512,
     print('Validation-only diagnostic report:', output / 'v2_bn_audit_report.json')
     print(json.dumps({'status': report['status'], 'summary': summaries}, indent=2))
     return report
+
+
+def load_frozen_v1_definitions(notebook_bytes):
+    """Restore only approved definitions, never run notebook cells or their calls."""
+    import numpy as np
+    import torch
+    from torch import nn
+    from torch.utils.data import Dataset, DataLoader
+    if hashlib.sha256(notebook_bytes).hexdigest() != V1_NOTEBOOK_SHA256:
+        raise ValueError('Frozen V1 notebook checksum mismatch; nothing executed')
+    notebook = json.loads(notebook_bytes.decode('utf-8'))
+    cells = {cell.get('id'): cell for cell in notebook['cells']}
+    namespace = {'__name__': 'frozen_v1_diagnostic_definitions', 'torch': torch,
+                 'nn': nn, 'np': np, 'Dataset': Dataset, 'DataLoader': DataLoader,
+                 'math': math, 'copy': copy, 'Path': Path, 'hashlib': hashlib, 'json': json}
+    selected = {
+        's5-config': ['validate_architecture_config'],
+        's5-cnn': ['CNNLocalFeatures'],
+        's5-transformer': ['ExplicitMultiHeadAttention', 'TransformerGlobalFeatures'],
+        's5-jct': ['AdaptiveFeatureGate', 'JointCNNTransformerFeatures'],
+        's5-models': ['Figure8Branch1', 'CNNBeamPredictor', 'TransformerBeamPredictor',
+                      'JCTBeamPredictor', 'build_figure8_models'],
+        's3-loaders': ['Branch1PowerDataset'],
+        's6-core': ['t6_checked_logits', 't6_batch_counts', 't6_finish_metrics', 't6_evaluate'],
+        's6-utilities': ['t6_json_hash', 't6_split_signature'],
+    }
+    for cell_id, names in selected.items():
+        tree = ast.parse(''.join(cells[cell_id]['source']))
+        if len(tree.body) != 1 or not isinstance(tree.body[0], ast.If):
+            raise ValueError('Unexpected frozen notebook wrapper: ' + cell_id)
+        guarded = tree.body[0].body
+        if len(guarded) != 1 or not isinstance(guarded[0], ast.Try):
+            raise ValueError('Unexpected frozen notebook error boundary: ' + cell_id)
+        body = guarded[0].body
+        definitions = [node for node in body if isinstance(node, (ast.FunctionDef, ast.ClassDef)) and node.name in names]
+        if {node.name for node in definitions} != set(names):
+            raise ValueError('Missing frozen definition: ' + cell_id)
+        for node in body:
+            if isinstance(node, ast.Assign):
+                targets = [target.id for target in node.targets if isinstance(target, ast.Name)]
+                if cell_id == 's5-config' and targets == ['S5CFG']:
+                    namespace['S5CFG'] = ast.literal_eval(node.value)
+                if cell_id == 's5-cnn' and targets == ['S5_FACTORY_KWARGS']:
+                    # This assignment is part of the checksum-verified original code.
+                    exec(compile(ast.Module(body=[node], type_ignores=[]), cell_id, 'exec'), namespace)
+        exec(compile(ast.Module(body=definitions, type_ignores=[]), cell_id, 'exec'), namespace)
+    namespace['validate_architecture_config'](namespace['S5CFG'])
+    if any(name in namespace for name in ('t6_train_epoch', 't6_fit_one', 'run_stage6_experiments')):
+        raise AssertionError('Bootstrap must not import training entry points')
+    return namespace
+
+
+def _selected_cache_matches(folder, expected_files):
+    folder = Path(folder)
+    return all((folder / name).is_file() and (folder / name).stat().st_size == item['bytes']
+               and _sha(folder / name) == item['sha256'] for name, item in expected_files.items())
+
+
+def restore_selected_archive_members(archive, destination, expected_files):
+    """Copy only explicitly named, size/hash-checked members to a new local cache."""
+    archive, destination = Path(archive), Path(destination)
+    if _selected_cache_matches(destination, expected_files):
+        return {'method': 'VERIFIED_EXISTING_SELECTED_CACHE', 'directory': str(destination)}
+    destination.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(archive) as source:
+        for name, expected in expected_files.items():
+            if Path(name).name != name or '/' in name or '\\' in name or name in ('.', '..'):
+                raise ValueError('Only simple selected member filenames are allowed')
+            path = destination / name
+            if path.exists():
+                if path.stat().st_size == expected['bytes'] and _sha(path) == expected['sha256']:
+                    continue
+                raise FileExistsError('Existing diagnostic cache differs; choose another cache_root: ' + str(path))
+            info = source.getinfo(name)
+            if info.is_dir() or info.file_size != expected['bytes'] or info.file_size > 128 * 1024**2:
+                raise ValueError('Unexpected selected ZIP member size/type: ' + name)
+            temporary = path.with_name(path.name + '.partial_' + uuid4().hex)
+            with source.open(info) as inp, temporary.open('xb') as out:
+                shutil.copyfileobj(inp, out, length=1024**2)
+            if temporary.stat().st_size != expected['bytes'] or _sha(temporary) != expected['sha256']:
+                raise ValueError('Selected member checksum mismatch; original archive unchanged: ' + name)
+            temporary.rename(path)
+            print('Restored and verified diagnostic input:', name, flush=True)
+    if not _selected_cache_matches(destination, expected_files):
+        raise AssertionError('Selected diagnostic cache verification failed')
+    return {'method': 'SELECTED_ORIGINAL_ZIP_MEMBERS_RESTORED', 'directory': str(destination),
+            'members': sorted(expected_files), 'whole_archive_rehashed': False,
+            'member_size_crc_and_sha256_verified': True}
+
+
+def prepare_v1_diagnostic_context(namespace=None, *, drive_root=None, cache_root=None,
+                                   frozen_notebook_path=None):
+    """Recover inference prerequisites in a fresh Colab kernel, without training."""
+    prior = namespace or {}
+    persistent = Path(drive_root or prior.get('T8_PERSIST_ROOT') or '/content/drive/MyDrive/mmwave_figure8')
+    if not persistent.is_dir():
+        raise FileNotFoundError('Mount the original Google Drive first, or configure drive_root: ' + str(persistent))
+    cache = Path(cache_root or '/content/figure8/v2_diagnostic_cache')
+    cache.mkdir(parents=True, exist_ok=True)
+    if frozen_notebook_path is not None:
+        source_bytes = Path(frozen_notebook_path).read_bytes()
+    else:
+        source_path = cache / ('frozen_v1_' + V1_COMMIT + '.ipynb')
+        if source_path.is_file():
+            source_bytes = source_path.read_bytes()
+        else:
+            url = ('https://raw.githubusercontent.com/fardadansari-code/'
+                   'mmwave-figure8-reproduction/' + V1_COMMIT + '/reproduce_figure8.ipynb')
+            with urllib.request.urlopen(url, timeout=60) as response:
+                source_bytes = response.read()
+            if hashlib.sha256(source_bytes).hexdigest() != V1_NOTEBOOK_SHA256:
+                raise ValueError('Downloaded frozen notebook checksum mismatch')
+            with source_path.open('xb') as handle:
+                handle.write(source_bytes)
+    restored = load_frozen_v1_definitions(source_bytes)
+    print('Frozen V1 inference definitions restored; no notebook cells executed.', flush=True)
+    relative = Path('stage6') / 'figure8_v1' / V1_PROTOCOL / 'full' / 'c919a9cd261f'
+    result_root, checkpoint_root = persistent / 'results' / relative, persistent / 'models' / relative
+    manifest_path = result_root / 'experiment_manifest.json'
+    if not manifest_path.is_file():
+        raise FileNotFoundError('Completed V1 results missing in the mounted Drive: ' + str(manifest_path))
+    experiment = json.loads(manifest_path.read_text(encoding='utf-8'))
+    if (experiment.get('experiment_id') != 'figure8_v1_8c1051061b4d_c919a9cd261f'
+            or experiment.get('status') != 'COMPLETE' or experiment.get('execution_mode') != 'full'):
+        raise ValueError('Expected the frozen complete V1 experiment manifest')
+    # Rebase paths rather than trusting stale absolute /content paths in the JSON.
+    experiment = copy.deepcopy(experiment)
+    experiment['result_root'], experiment['checkpoint_root'] = str(result_root), str(checkpoint_root)
+    candidates = []
+    if prior.get('S3_RUN_DIR') is not None:
+        candidates.append(Path(prior['S3_RUN_DIR']))
+    candidates.extend([cache / V1_DATASET_ID,
+                       Path('/content/figure8/restored_prepared') / V1_DATASET_ID])
+    prepared = next((path for path in candidates if _selected_cache_matches(path, V1_SELECTED_FILES)), None)
+    if prepared is None:
+        index_path = persistent / 'prepared' / V1_PREPARATION_KEY / 'index.json'
+        if not index_path.is_file() or _sha(index_path) != V1_INDEX_SHA256:
+            raise ValueError('Original prepared-data index missing or changed: ' + str(index_path))
+        index = json.loads(index_path.read_text(encoding='utf-8'))
+        if index.get('dataset_id') != V1_DATASET_ID:
+            raise ValueError('Prepared-data index belongs to another dataset')
+        bundle = index['bundle']
+        if any(bundle['files'].get(name) != expected for name, expected in V1_SELECTED_FILES.items()):
+            raise ValueError('Selected member fingerprints differ from frozen V1')
+        archive = index_path.parent / Path(bundle['archive']).name
+        if not archive.is_file() or archive.stat().st_size != bundle['bytes']:
+            raise FileNotFoundError('Original prepared ZIP missing or incomplete: ' + str(archive))
+        prepared = cache / V1_DATASET_ID
+        recovery = restore_selected_archive_members(archive, prepared, V1_SELECTED_FILES)
+    else:
+        recovery = {'method': 'VERIFIED_EXISTING_SELECTED_CACHE', 'directory': str(prepared)}
+    restored.update(S3_RUN_DIR=prepared, STAGE6_EXPERIMENT=experiment, T8_PERSIST_ROOT=persistent,
+                    V2_BOOTSTRAP_PROVENANCE={
+                        'mode': 'FROZEN_V1_DEFINITIONS_AND_SAVED_ARTIFACTS',
+                        'notebook_commit': V1_COMMIT, 'notebook_sha256': V1_NOTEBOOK_SHA256,
+                        'notebook_cells_executed': False, 'training_entry_points_loaded': False,
+                        'dataset_generation': False, 'dependencies_installed': False,
+                        'prepared_data_recovery': recovery})
+    print('Diagnostic context ready:', prepared, flush=True)
+    return restored
+
+
+@contextmanager
+def _fp32_diagnostic_math():
+    """Match V1's full-precision policy for this call, then restore caller flags."""
+    import torch
+    old = (torch.backends.cuda.matmul.allow_tf32, torch.backends.cudnn.allow_tf32)
+    try:
+        torch.backends.cuda.matmul.allow_tf32 = False
+        torch.backends.cudnn.allow_tf32 = False
+        yield
+    finally:
+        torch.backends.cuda.matmul.allow_tf32, torch.backends.cudnn.allow_tf32 = old
+
+
+def run_v2_bn_audit(namespace=None, *, evaluation_batch_size=512,
+                    calibration_batch_size=2048, baseline_tolerance=0.001,
+                    drive_root=None, cache_root=None, frozen_notebook_path=None):
+    """Run in a fresh or existing kernel; restore exact saved prerequisites first."""
+    context = prepare_v1_diagnostic_context(namespace, drive_root=drive_root,
+                                            cache_root=cache_root,
+                                            frozen_notebook_path=frozen_notebook_path)
+    with _fp32_diagnostic_math():
+        return _run_v2_bn_audit_with_context(context,
+            evaluation_batch_size=evaluation_batch_size,
+            calibration_batch_size=calibration_batch_size,
+            baseline_tolerance=baseline_tolerance)
