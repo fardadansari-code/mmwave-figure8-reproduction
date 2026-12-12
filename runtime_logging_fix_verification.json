@@ -1,0 +1,22 @@
+{
+  "scope": "Runtime logging regression on artificial error/filesystem fixtures only; no dependency installation, dataset or training",
+  "reported_original_failure": {
+    "numpy": "2.4.6",
+    "deepmimo_requirement": "numpy>=1.19.5,<2.3",
+    "logger_error": "NameError: T8_PERSIST_ROOT not defined"
+  },
+  "notebook_sha256": "d4ff38badc1075d33b279a75feed35ed4593c0745dc9febdb22f481e4f9ac873",
+  "changed_cell_ids": [
+    "s8-resources-helpers"
+  ],
+  "checks_executed": {
+    "missing_storage_RUN_ID_and_mode_globals_do_not_mask_primary": "PASS",
+    "initialized_storage_uses_persistent_report_directory": "PASS",
+    "persistent_write_failure_falls_back_to_local_temp": "PASS",
+    "all_log_destinations_unwritable_still_preserve_original_exception": "PASS",
+    "only_failure_logger_changed_all_other_cells_and_resource_functions_preserved": "PASS",
+    "all71_code_cells_compile": "PASS"
+  },
+  "scientific_changes": false,
+  "actual_compatible_Colab_execution": "PENDING_USER_RESTART_AND_RUNTIME_SELECTION"
+}

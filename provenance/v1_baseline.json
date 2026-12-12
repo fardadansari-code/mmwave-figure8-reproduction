@@ -1,0 +1,99 @@
+{
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "status": "FIRST_COMPLETE_EXPERIMENT_BASELINE; NUMERICAL_REPRODUCTION_NOT_ACHIEVED",
+  "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+  "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+  "full_results_repository_path": "drive_artifacts/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f",
+  "figures_repository_path": "drive_artifacts/figures/stage7/figure8_v1_8c1051061b4d_c919a9cd261f",
+  "plan": {
+    "mode": "full",
+    "models": [
+      "cnn",
+      "transformer",
+      "jct"
+    ],
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "epochs": 30,
+    "batch_caps": null
+  },
+  "primary_metric": "Epoch-30 validation top-1 accuracy",
+  "comparison": [
+    {
+      "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+      "model": "cnn",
+      "epoch": "30",
+      "reproduced_split": "validation",
+      "published_approx_accuracy": "0.705",
+      "published_visual_reading_tolerance_fraction": "0.002",
+      "reproduced_mean_accuracy": "0.5797757411294864",
+      "reproduced_sample_std": "0.008145176244285287",
+      "reproduced_ci_lower": "0.5696621690279328",
+      "reproduced_ci_upper": "0.58988931323104",
+      "confidence": "0.95",
+      "n": "5",
+      "signed_difference_percentage_points": "-12.522425887051359",
+      "absolute_difference_percentage_points": "12.522425887051359",
+      "relative_difference_percent": "-17.762306222767887",
+      "absolute_relative_difference_percent": "17.762306222767887",
+      "published_evidence": "APPROXIMATE_VISUAL_READINGS_NOT_EXACT_REPORTED_NUMBERS",
+      "published_split": "UNSPECIFIED_IN_FIGURE8_CAPTION_AND_DISCUSSION",
+      "comparison_limit": "Descriptive only: approximate paper values, unresolved paper split, current dataset numerical equivalence unverified."
+    },
+    {
+      "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+      "model": "transformer",
+      "epoch": "30",
+      "reproduced_split": "validation",
+      "published_approx_accuracy": "0.722",
+      "published_visual_reading_tolerance_fraction": "0.002",
+      "reproduced_mean_accuracy": "0.5920413701295376",
+      "reproduced_sample_std": "0.040686883175570676",
+      "reproduced_ci_lower": "0.5415219320913089",
+      "reproduced_ci_upper": "0.6425608081677663",
+      "confidence": "0.95",
+      "n": "5",
+      "signed_difference_percentage_points": "-12.995862987046236",
+      "absolute_difference_percentage_points": "12.995862987046236",
+      "relative_difference_percent": "-17.999810231365977",
+      "absolute_relative_difference_percent": "17.999810231365977",
+      "published_evidence": "APPROXIMATE_VISUAL_READINGS_NOT_EXACT_REPORTED_NUMBERS",
+      "published_split": "UNSPECIFIED_IN_FIGURE8_CAPTION_AND_DISCUSSION",
+      "comparison_limit": "Descriptive only: approximate paper values, unresolved paper split, current dataset numerical equivalence unverified."
+    },
+    {
+      "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+      "model": "jct",
+      "epoch": "30",
+      "reproduced_split": "validation",
+      "published_approx_accuracy": "0.772",
+      "published_visual_reading_tolerance_fraction": "0.002",
+      "reproduced_mean_accuracy": "0.5802959397880293",
+      "reproduced_sample_std": "0.042941416355256765",
+      "reproduced_ci_lower": "0.5269771290678286",
+      "reproduced_ci_upper": "0.63361475050823",
+      "confidence": "0.95",
+      "n": "5",
+      "signed_difference_percentage_points": "-19.170406021197074",
+      "absolute_difference_percentage_points": "19.170406021197074",
+      "relative_difference_percent": "-24.83213215180968",
+      "absolute_relative_difference_percent": "24.83213215180968",
+      "published_evidence": "APPROXIMATE_VISUAL_READINGS_NOT_EXACT_REPORTED_NUMBERS",
+      "published_split": "UNSPECIFIED_IN_FIGURE8_CAPTION_AND_DISCUSSION",
+      "comparison_limit": "Descriptive only: approximate paper values, unresolved paper split, current dataset numerical equivalence unverified."
+    }
+  ],
+  "notes": [
+    "Published values are approximate visual readings, not exact author numbers.",
+    "Paper Figure8 evaluation split is unspecified; this baseline uses validation.",
+    "Current o1b_28 versus legacy scenario numerical identity is unverified.",
+    "Pointwise intervals measure initialization-seed variability conditional on the fixed split.",
+    "Preserve this baseline before any proposed version2 implementation or scientific changes."
+  ]
+}

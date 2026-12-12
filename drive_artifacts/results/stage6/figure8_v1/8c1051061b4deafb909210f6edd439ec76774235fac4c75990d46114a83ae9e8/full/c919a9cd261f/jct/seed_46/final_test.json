@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+    "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+    "mode": "full",
+    "model": "jct",
+    "seed": 46,
+    "planned_epochs": 30,
+    "initial_state_hash": "6e940c972a18d04bf634d2b21481b186bb2b20b15a6a49ab34dfd47e26e8824f",
+    "runtime": {
+      "torch": "2.11.0+cu130",
+      "numpy": "2.2.6",
+      "cuda_build": "13.0",
+      "device_type": "cuda",
+      "cuda_name": "Tesla T4",
+      "cuda_capability": [
+        7,
+        5
+      ],
+      "visible_cuda_count": 1,
+      "deterministic_algorithms": true,
+      "runtime_settings": {
+        "seed": 42,
+        "require_cuda": true,
+        "device_index": 0,
+        "deterministic_algorithms": true,
+        "allow_tf32": false,
+        "cublas_workspace_config": ":4096:8"
+      }
+    }
+  },
+  "selected_epoch": 29,
+  "selected_state_hash": "fd59fd860ac70721e53df959cf2440748c8d5fe38934443da2b8d7595eb6b8ff",
+  "selection_policy": "best_validation",
+  "metrics": {
+    "loss": 1.220811627352513,
+    "accuracy": 0.6136926826271273,
+    "samples": 48829,
+    "top_k": {
+      "1": 0.6136926826271273,
+      "3": 0.8341354522926949,
+      "5": 0.8967416903889083
+    }
+  },
+  "used_for_selection": false
+}

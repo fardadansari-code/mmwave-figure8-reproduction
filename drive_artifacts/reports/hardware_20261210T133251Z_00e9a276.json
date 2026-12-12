@@ -1,0 +1,43 @@
+{
+  "record_type": "OBSERVED_RUNTIME_HARDWARE",
+  "utc": "2026-12-10T13:34:12.524081+00:00",
+  "on_colab": true,
+  "python": "3.13.16",
+  "RAM": {
+    "source": "psutil",
+    "total_bytes": 54750392320,
+    "available_bytes": 47547981824
+  },
+  "disks": {
+    "local": {
+      "path": "/content/figure8",
+      "total_bytes": 253055008768,
+      "used_bytes": 57326702592,
+      "free_bytes": 195711528960,
+      "limit": "Observed local filesystem capacity"
+    },
+    "persistent": {
+      "path": "/content/drive/MyDrive/mmwave_figure8",
+      "total_bytes": 253055008768,
+      "used_bytes": 67129057280,
+      "free_bytes": 185925951488,
+      "limit": "DriveFS reports are filesystem observations, not authoritative account storage quota."
+    }
+  },
+  "GPU": {
+    "status": "CUDA_AVAILABLE",
+    "torch": "2.11.0+cu130",
+    "cuda_build": "13.0",
+    "devices": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "free_bytes": 15369830400,
+        "total_bytes": 15637086208,
+        "allocated_bytes": 68198400,
+        "reserved_bytes": 69206016
+      }
+    ]
+  },
+  "no_resource_guarantee": "This observation applies only to the current runtime; no GPU type/RAM/session duration is assumed."
+}

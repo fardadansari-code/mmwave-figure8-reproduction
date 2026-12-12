@@ -1,0 +1,16 @@
+{
+  "status": "PASS_ARTIFICIAL_TRAINING_PROTOCOL_FIXTURES_ONLY",
+  "checks": {
+    "raw_logit_cross_entropy_softmax_and_known_gradient": "PASS",
+    "top1_topk_ties_and_sample_weighted_metrics": "PASS",
+    "known_scalar_SGD_parameter_update": "PASS",
+    "architecture_gradients_updates_train_eval_BN_and_no_eval_mutation": "PASS",
+    "checkpoint_weights_optimizer_scheduler_RNG_roundtrip_and_resumed_next_update": "PASS",
+    "initialization_seed_replay_and_distinct_seed": "PASS",
+    "disjoint_split_guard_fixed_split_and_order_seed_policy": "PASS"
+  },
+  "torch_version": "2.11.0+cu130",
+  "test_device": "cpu",
+  "seed": 2026,
+  "disclosure": "Only tiny analytical/protocol fixtures; optimizer steps are unit tests, not a DeepMIMO experiment. GPU resume and full data remain separate pending checks."
+}

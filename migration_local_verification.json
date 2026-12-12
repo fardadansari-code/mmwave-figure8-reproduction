@@ -1,0 +1,106 @@
+{
+  "scope": "Approved Stage 2/3 current-API migration; no original scenario data or model experiments",
+  "checked_at_utc": "2026-12-09T14:46:59.859375+00:00",
+  "notebook_sha256": "9467b2bbe78155f706292a2dd4abbd7e4e2ffbecdc177a4b8474aedfda4a895e",
+  "runtime": {
+    "python": "3.15.2",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "deepmimo": "4.0.5 extracted from official wheel into isolated tmp validation tree; not globally installed",
+    "supported_dependency_environment": false,
+    "limitation": "Local NumPy is outside wheel requirement <2.3. These source/API/math tests do not certify supported installation or Kaggle compatibility."
+  },
+  "checks": [
+    {
+      "check": "Notebook schema, 30 code-cell compilation, Markdown guides and empty outputs",
+      "status": "PASS"
+    },
+    {
+      "check": "Unchanged approved math/split/normalization/plot/loader helpers and every existing Stage 4 cell",
+      "status": "PASS"
+    },
+    {
+      "check": "Embedded Stage 2 and Stage 3 defaults match external configurable JSON",
+      "status": "PASS"
+    },
+    {
+      "check": "Scenario, static-channel and split configuration rejection guards",
+      "status": "PASS"
+    },
+    {
+      "check": "Exact released 4.0.5 API and all explicit ChannelParameters fields; unsupported local NumPy detected",
+      "status": "PASS"
+    },
+    {
+      "check": "Current native y-axis steering vs unchanged codebook; Hermitian gain, power, labels and pooling arithmetic",
+      "status": "PASS"
+    },
+    {
+      "check": "Row/column fixtures: full, reordered, active-only, 1-based conversion, duplicates and non-lattice rejection",
+      "status": "PASS"
+    },
+    {
+      "check": "Metadata fixtures: physical BS3 resolves to set 2, set 3 is rejected, wrong frequency/ID/name rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "Official downloader/extractor with mocked HTTP ZIP, corrupt ZIP, HTTP429, token redaction, no retry, incomplete-copy rejection and local-copy reuse",
+      "status": "PASS"
+    },
+    {
+      "check": "Official public compute_channels/trim on declared tiny math fixtures: complex TD shape, NaN padding, zero rays, rotations, conjugation and gain",
+      "status": "PASS"
+    },
+    {
+      "check": "Unchanged split/normalization helpers: seeded replay, overlap rejection, frozen training statistics and index-file roundtrip",
+      "status": "PASS"
+    }
+  ],
+  "preserved_cell_ids": [
+    "s2-torch-policy",
+    "s2-paths",
+    "s2-seeds",
+    "s2-gpu",
+    "s3-math",
+    "s3-preprocessing-definitions",
+    "s3-verification",
+    "s3-plots",
+    "s3-loaders",
+    "s4-introduction",
+    "s4-setup-guide",
+    "s4-setup",
+    "s4-steering-guide",
+    "s4-steering",
+    "s4-channel-guide",
+    "s4-channel",
+    "s4-received-guide",
+    "s4-received",
+    "s4-codebook-guide",
+    "s4-codebook",
+    "s4-directions-guide",
+    "s4-directions",
+    "s4-optimal-guide",
+    "s4-optimal",
+    "s4-coordinates-guide",
+    "s4-coordinates",
+    "s4-pooling-guide",
+    "s4-pooling",
+    "s4-report-guide",
+    "s4-report",
+    "s4-source-followup",
+    "s4-checkpoint"
+  ],
+  "fixture_disclosure": "Arithmetic vectors, small coordinate/metadata fixtures, mocked downloads and three artificial links used solely for unit tests. None are experimental datasets or outputs.",
+  "not_executed": [
+    "Complete official o1b_28 download",
+    "Real params.json BS/receiver metadata and position validation",
+    "Real ray loading and generation",
+    "Real retained/sample/LOS/label/power statistics and plots",
+    "Kaggle PyTorch/CUDA imports, DataLoader and GPU checks",
+    "Supported full dependency installation",
+    "Full notebook end-to-end execution",
+    "Legacy/current numerical equivalence",
+    "Model training or Figure 8 reproduction"
+  ],
+  "official_wheel_sha256": "4470cd17654eccfe8ec837e987ee89ad516ee94acfd7a86ee6066738df12e035"
+}

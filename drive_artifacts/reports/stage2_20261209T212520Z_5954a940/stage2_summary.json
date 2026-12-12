@@ -1,0 +1,15 @@
+{
+  "run_id": "20261209T212520Z_5954a940",
+  "execution_location": "COLAB",
+  "environment_status": "GPU_ENVIRONMENT_CHECKS_PASSED",
+  "dependency_status": "PASS",
+  "freeze_status": "PASS",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "cuda_build": "13.0",
+  "selected_device": "cuda:0",
+  "deepmimo": "DeepMIMO==4.0.5",
+  "dataset_status": "NOT_CONFIGURED",
+  "execution_workflow": "COLAB_EXECUTION_AFTER_ALL_IMPLEMENTATION_STAGES",
+  "run_log_dir": "/content/drive/MyDrive/mmwave_figure8/reports/stage2_20261209T212520Z_5954a940"
+}

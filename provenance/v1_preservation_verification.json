@@ -1,0 +1,22 @@
+{
+  "record_type": "ACTUAL_ARCHIVE_READBACK_VERIFICATION",
+  "client_date": "2026-12-12",
+  "status": "PASS",
+  "checks": {
+    "268_downloaded_files_size_and_local_sha256": "PASS",
+    "23_exported_files_match_saved_export_hashes": "PASS",
+    "50_full_training_source_files_match_saved_plotting_metadata_hashes": "PASS",
+    "15_complete_runs_with_450_unique_expected_epochs": "PASS",
+    "epoch30_means_and_sample_SD_match_exported_comparison_csv": "PASS",
+    "30_full_best_and_last_checkpoints_present_without_unpickling": "PASS",
+    "executed_notebook_is_byte_identical_to_local_source": "PASS",
+    "notebook_python_portions_compile_no_cells_executed": "PASS",
+    "two_external_archives_listed_with_saved_hashes_and_size": "PASS"
+  },
+  "limits": [
+    "Large archive bytes were not downloaded or independently rehashed locally.",
+    "No cells, channel generation, training or model loading were executed for archiving.",
+    "Repository and release publication require authenticated GitHub access."
+  ],
+  "notebook_sha256": "451bc338950e7bd90ecc05db5ade84d7f8bc8b614fee31e6fed70ea24480954b"
+}

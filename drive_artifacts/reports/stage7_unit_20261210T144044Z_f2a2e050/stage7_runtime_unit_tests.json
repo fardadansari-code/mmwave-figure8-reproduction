@@ -1,0 +1,19 @@
+{
+  "status": "PASS_MATHEMATICAL_PLOTTING_FIXTURES_ONLY",
+  "checks": {
+    "known_five_value_mean_sample_SD_and_95percent_t4_interval": "PASS",
+    "missing_epochs_duplicate_records_units_NaN_inf_counts_and_paired_plan_rejections": "PASS",
+    "percentage_point_vs_relative_percent_comparison_and_approximate_provenance": "PASS",
+    "saved_final_test_policy_validation_only_earliest_tie_and_wrong_checkpoint_rejection": "PASS",
+    "missing_files_failed_or_fixture_manifest_and_malformed_file_rejections": "PASS",
+    "plotted_line_CI_vertices_CSV_roundtrip_and_300DPI_PNG_PDF_unit_exports": "PASS",
+    "untruncated_CI_and_adaptive_axis_no_hidden_values": "PASS",
+    "six_supplementary_renderers_final_seed_validation_and_reused_analytical_counts": "PASS",
+    "pending_results_create_no_outputs_and_unit_figures_never_use_final_names": "PASS"
+  },
+  "fixture_only": true,
+  "numpy": "2.2.6",
+  "matplotlib": "3.10.0",
+  "backend": "module://matplotlib_inline.backend_inline",
+  "scope": "Executed deterministic mathematical/file/rendering fixtures only. No real Stage6 results, training, test evaluation or scientific comparison was executed."
+}

@@ -1,0 +1,6 @@
+{
+  "record_type": "ACTUAL_RUNTIME_FAILURE",
+  "cell": "s3-source",
+  "mode": "dataset",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_865/1043578598.py\", line 35, in <cell line: 0>\n    SELECTED_STORAGE_IDS, SELECTED_RAW_IDS, GRID_REPORT = map_paper_rows(source_positions, S3CFG[\"source\"])\n                                                          ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/ipykernel_865/1235989664.py\", line 189, in map_paper_rows\n    raise ValueError(\"User heights differ from official UG1 1.5 m.\")\nValueError: User heights differ from official UG1 1.5 m.\n"
+}

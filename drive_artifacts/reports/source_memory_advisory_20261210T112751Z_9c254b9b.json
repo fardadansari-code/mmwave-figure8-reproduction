@@ -1,0 +1,9 @@
+{
+  "record_type": "DIMENSIONAL_ADVISORY_FROM_ACTUAL_SOURCE_SHAPES",
+  "stored_receivers": 497931,
+  "source_path_columns": 25,
+  "eight_float64_ray_matrices_bytes": 796689600,
+  "raw_array_payload_bytes": 833536494,
+  "returned_complex64_channel_chunk_bytes": 13107200,
+  "limits": "Not measured peak RAM/disk: native loading/trimming, additional arrays, matrix dtype, file headers and archive staging add overhead. Chunking does not eliminate full source-ray RAM."
+}

@@ -1,0 +1,65 @@
+{
+  "branch": 1,
+  "input_channels": 1,
+  "input_length": 16,
+  "classes": 64,
+  "width": 8,
+  "heads": 4,
+  "stem": {
+    "kernel": 3,
+    "stride": 1,
+    "padding": 1,
+    "pool_kernel": 2,
+    "pool_stride": 2
+  },
+  "local": {
+    "kernel": 3,
+    "stride": 1,
+    "padding": 1,
+    "activation": "identity"
+  },
+  "post": {
+    "kernel": 1,
+    "stride": 1,
+    "padding": 0,
+    "activation": "identity"
+  },
+  "transformer": {
+    "mlp_ratio": 1,
+    "residual_layout": "figure2_single_norm",
+    "positional_encoding": "none",
+    "dropout": 0.0,
+    "gelu_approximate": "none"
+  },
+  "gate": {
+    "expansion_ratio": 1,
+    "ordering": [
+      "cnn",
+      "transformer"
+    ]
+  },
+  "layers": {
+    "conv_bias": true,
+    "linear_bias": true,
+    "batchnorm_eps": 1e-05,
+    "batchnorm_momentum": 0.1,
+    "batchnorm_affine": true,
+    "batchnorm_track_running_stats": true,
+    "layernorm_eps": 1e-05,
+    "layernorm_affine": true
+  },
+  "initialization": {
+    "seed": 42,
+    "policy": "pytorch_defaults_with_matched_ablation_components"
+  },
+  "verification": {
+    "batch_size": 3,
+    "seed": 2026,
+    "atol": 1e-06,
+    "rtol": 1e-05,
+    "device": "cpu",
+    "cuda_smoke_if_available": true,
+    "temp_root": null,
+    "report_dir": null
+  }
+}

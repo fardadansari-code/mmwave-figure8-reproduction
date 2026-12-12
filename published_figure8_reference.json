@@ -1,0 +1,144 @@
+{
+  "record_type": "PUBLISHED_REFERENCE_ONLY_NOT_OUR_EXPERIMENTAL_RESULTS",
+  "evidence": "APPROXIMATE_VISUAL_READINGS_NOT_EXACT_REPORTED_NUMBERS",
+  "source_pdf": "Deep_Learning_Assisted_mmWave_Beam_Prediction_With_Flexible_Network_Architecture.pdf",
+  "source_pdf_sha256": "8aa676b36dfa3d99b6d489fa0c517b6f078a1f8f03cd3ae545e86d37510aa68e",
+  "source_location": "Figure8, printed p.9443; supplied rendered page tmp/pdfs/paper-09.png, upper-left panel",
+  "method": "Manual visual inspection against the displayed y-axis ticks; no author data or automatic pixel digitization used.",
+  "reading_tolerance_fraction": 0.002,
+  "tolerance_meaning": "Conservative visual reading tolerance of about +/-0.2 percentage points; subjective, not a calibrated confidence interval.",
+  "exact_axis_information": {
+    "x_label": "Epoch",
+    "x_range": [
+      1,
+      30
+    ],
+    "x_major_ticks": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "y_label": "Accuracy",
+    "y_unit": "dimensionless fraction",
+    "y_range": [
+      0.6,
+      0.8
+    ],
+    "y_tick_step": 0.02
+  },
+  "styles": {
+    "cnn": "CNN[23]: black solid line, open square markers",
+    "transformer": "Transformer[41]: green solid line, open diamond markers",
+    "jct": "Proposed JCT: cyan solid line, open circle markers"
+  },
+  "presentation": "Serif text, boxed axes, inward ticks on all sides, no grid, legend at lower right.",
+  "split": "Not explicitly named in Figure8 caption/discussion; Figure7 prose explicitly mentions test samples but does not resolve Figure8.",
+  "exact_accuracy_values_reported_for_these_points": false,
+  "limitations": [
+    "Sparse visual readings only; do not interpolate them into a purported published full curve.",
+    "No run count, seed dispersion or numerical source table is provided for these Figure8 points.",
+    "Compare epoch30 with our epoch30 validation mean, not our best epoch or final held-out test.",
+    "Current o1b_28 versus legacy numerical identity remains unverified."
+  ],
+  "points": [
+    {
+      "model": "cnn",
+      "epoch": 5,
+      "accuracy_fraction": 0.678,
+      "evidence": "APPROXIMATE_VISUAL_READING",
+      "source": "Wang et al. Figure8 p9443",
+      "not_our_experiment": true
+    },
+    {
+      "model": "transformer",
+      "epoch": 5,
+      "accuracy_fraction": 0.674,
+      "evidence": "APPROXIMATE_VISUAL_READING",
+      "source": "Wang et al. Figure8 p9443",
+      "not_our_experiment": true
+    },
+    {
+      "model": "jct",
+      "epoch": 5,
+      "accuracy_fraction": 0.72,
+      "evidence": "APPROXIMATE_VISUAL_READING",
+      "source": "Wang et al. Figure8 p9443",
+      "not_our_experiment": true
+    },
+    {
+      "model": "cnn",
+      "epoch": 10,
+      "accuracy_fraction": 0.687,
+      "evidence": "APPROXIMATE_VISUAL_READING",
+      "source": "Wang et al. Figure8 p9443",
+      "not_our_experiment": true
+    },
+    {
+      "model": "transformer",
+      "epoch": 10,
+      "accuracy_fraction": 0.688,
+      "evidence": "APPROXIMATE_VISUAL_READING",
+      "source": "Wang et al. Figure8 p9443",
+      "not_our_experiment": true
+    },
+    {
+      "model": "jct",
+      "epoch": 10,
+      "accuracy_fraction": 0.744,
+      "evidence": "APPROXIMATE_VISUAL_READING",
+      "source": "Wang et al. Figure8 p9443",
+      "not_our_experiment": true
+    },
+    {
+      "model": "cnn",
+      "epoch": 20,
+      "accuracy_fraction": 0.695,
+      "evidence": "APPROXIMATE_VISUAL_READING",
+      "source": "Wang et al. Figure8 p9443",
+      "not_our_experiment": true
+    },
+    {
+      "model": "transformer",
+      "epoch": 20,
+      "accuracy_fraction": 0.71,
+      "evidence": "APPROXIMATE_VISUAL_READING",
+      "source": "Wang et al. Figure8 p9443",
+      "not_our_experiment": true
+    },
+    {
+      "model": "jct",
+      "epoch": 20,
+      "accuracy_fraction": 0.762,
+      "evidence": "APPROXIMATE_VISUAL_READING",
+      "source": "Wang et al. Figure8 p9443",
+      "not_our_experiment": true
+    },
+    {
+      "model": "cnn",
+      "epoch": 30,
+      "accuracy_fraction": 0.705,
+      "evidence": "APPROXIMATE_VISUAL_READING",
+      "source": "Wang et al. Figure8 p9443",
+      "not_our_experiment": true
+    },
+    {
+      "model": "transformer",
+      "epoch": 30,
+      "accuracy_fraction": 0.722,
+      "evidence": "APPROXIMATE_VISUAL_READING",
+      "source": "Wang et al. Figure8 p9443",
+      "not_our_experiment": true
+    },
+    {
+      "model": "jct",
+      "epoch": 30,
+      "accuracy_fraction": 0.772,
+      "evidence": "APPROXIMATE_VISUAL_READING",
+      "source": "Wang et al. Figure8 p9443",
+      "not_our_experiment": true
+    }
+  ]
+}

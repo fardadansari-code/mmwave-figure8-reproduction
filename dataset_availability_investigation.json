@@ -1,0 +1,170 @@
+{
+  "record_type": "Official access investigation; legacy probes preserved historically; current migration approved",
+  "checked_client_date": "2026-12-09",
+  "required_legacy_scenario": "Historical requirement superseded by explicit user-approved o1b_28 migration",
+  "legacy_availability_status": "UNRESOLVED",
+  "stage3_approval": "CURRENT_API_MIGRATION_APPROVED; actual scenario access and verification remain pending",
+  "official_documentation": "https://www.deepmimo.net/docs/api/database.html",
+  "official_download_implementation": "https://github.com/DeepMIMO/DeepMIMO/blob/main/deepmimo/api/download.py",
+  "official_api_base_source": "https://github.com/DeepMIMO/DeepMIMO/blob/main/deepmimo/api/_common.py",
+  "catalog_entry_evidence": [
+    {
+      "title": "O1 Blockage (Outdoor 1 Blockage)",
+      "storage": "v2",
+      "entry_id": "6725c23718e910fcd1fb4a27",
+      "download": [
+        {
+          "_id": "6725c23718e910fcd1fb4a28",
+          "zip": "https://www.dropbox.com/s/9jmbqums3siw2f3/O1_28B.zip?dl=0",
+          "folder": "https://www.dropbox.com/sh/j37769fvla7mjhk/AAAzP_kFpBSWWrCUcoAreMfza?dl=0",
+          "version": "28 GHz",
+          "description": "‘O1_28B’ scenario"
+        },
+        {
+          "_id": "6725c23718e910fcd1fb4a29",
+          "zip": "https://www.dropbox.com/s/33lux1kxpf8czmc/O1_3p5B.zip?dl=0",
+          "folder": "https://www.dropbox.com/sh/hj2arxyk1a3d10w/AACCzap6sl7p7cDgQNfGTAVia?dl=0",
+          "version": "3.5 GHz",
+          "description": " ‘O1_3p5B’ scenario"
+        }
+      ],
+      "has_rt_source": 0,
+      "features": {
+        "bands": [
+          "sub6",
+          "mmW"
+        ],
+        "numRx": 1,
+        "environment": "outdoor",
+        "raytracerName": "Insite",
+        "maxReflections": 1
+      }
+    },
+    {
+      "title": "o1b_28",
+      "storage": "v4",
+      "entry_id": "67ca6183cc1000e4456180d9",
+      "download": [
+        {
+          "zip": "o1b_28.zip",
+          "fileId": "4_zfd1a05f3643d1ff69a530515_f104f3c1a9ffa0ac1_d20250303_m181916_c005_v0501026_t0010_u01741025956553",
+          "folder": "",
+          "version": "v4.0.0a2",
+          "description": "Initial version"
+        }
+      ],
+      "has_rt_source": 0,
+      "features": {
+        "bands": [
+          "mmW"
+        ],
+        "numRx": 484276,
+        "environment": "outdoor",
+        "raytracerName": "Insite",
+        "maxReflections": 8
+      }
+    }
+  ],
+  "read_only_probes": [
+    {
+      "url": "https://www.dropbox.com/s/9jmbqums3siw2f3/O1_28B.zip?dl=1",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_length": null,
+      "starts_with_zip_signature": false,
+      "html_title": "Dropbox - Link Temporarily Disabled - Simplify your life",
+      "mentions_requested_archive": false
+    },
+    {
+      "url": "https://www.dropbox.com/sh/j37769fvla7mjhk/AAAzP_kFpBSWWrCUcoAreMfza?dl=0",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_length": null,
+      "starts_with_zip_signature": false,
+      "html_title": "Dropbox - Link Temporarily Disabled - Simplify your life",
+      "mentions_requested_archive": false
+    },
+    {
+      "url": "https://www.dropbox.com/sh/j37769fvla7mjhk/AAAzP_kFpBSWWrCUcoAreMfza?dl=1",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_length": null,
+      "starts_with_zip_signature": false,
+      "html_title": "Dropbox - Link Temporarily Disabled - Simplify your life",
+      "mentions_requested_archive": false
+    },
+    {
+      "url": "https://deepmimo.net/api/download/secure?filename=O1_28B.zip",
+      "status": 403,
+      "error": "HTTP Error 403: Forbidden",
+      "starts_with_zip_signature": false
+    },
+    {
+      "url": "https://deepmimo.net/api/download/secure?filename=o1b_28.zip",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "content_length": "147",
+      "starts_with_zip_signature": false,
+      "json_keys": [
+        "downloadId",
+        "expiry",
+        "fileSize",
+        "redirectUrl"
+      ],
+      "error_response": null,
+      "download_redirect_provided": true,
+      "redirect_probe": {
+        "status": null,
+        "content_type": null,
+        "starts_with_zip_signature": false
+      }
+    }
+  ],
+  "official_package_flow_probes": [
+    {
+      "requested_name": "O1_28B",
+      "official_package_request_headers_used": true,
+      "secure_status": 403,
+      "server_error": "Scenario not approved for download"
+    },
+    {
+      "requested_name": "o1b_28",
+      "official_package_request_headers_used": true,
+      "secure_status": 200,
+      "response_keys": [
+        "downloadId",
+        "expiry",
+        "fileSize",
+        "redirectUrl"
+      ],
+      "advertised_archive_bytes": 1185115745,
+      "file_error": "URLError: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+    }
+  ],
+  "alternative_method": {
+    "official_scene_listing": "https://www.deepmimo.net/scenarios/v4/o1b_28",
+    "documented_current_package_call": "deepmimo.download('o1b_28')",
+    "scene_name": "O1 Blockage, 28 GHz",
+    "storage_release": "v4.0.0a2",
+    "legacy_ray_file_user_equivalence": "NOT_VERIFIED",
+    "full_archive_download": "NOT_COMPLETED",
+    "adopted_by_project": true,
+    "pinned_legacy_package_changed": true,
+    "migration_requirement": "Approval obtained; Stage2/3 migrated to4.0.5, actual-data identity/ray/user validation still pending"
+  },
+  "official_next_route": "Use notebook dm.download once in Kaggle or attach a complete official extracted o1b_28 copy; wait for quota reset on429. No unofficial or alternate scenario.",
+  "message_or_issue_sent": false,
+  "different_scenario_substituted": false,
+  "data_installed_or_generated": false,
+  "ephemeral_redirect_tokens_persisted": false,
+  "latest_current_api_probe": {
+    "scenario": "o1b_28",
+    "status": 429,
+    "public_error": "Download would exceed daily limit",
+    "source_record": "tmp/current_api_review/findings.json",
+    "full_archive_download": false
+  },
+  "current_official_next_route": "Use notebook dm.download once in Kaggle or attach a complete official extracted o1b_28 copy; wait for quota reset on429. No unofficial or alternate scenario.",
+  "migration_local_checks": "migration_local_verification.json; fixture/API tests only, no new live scenario-download probe",
+  "historical_official_next_route": "Request restored legacy O1_28B access or an approved equivalent legacy release through https://github.com/DeepMIMO/DeepMIMO/issues"
+}

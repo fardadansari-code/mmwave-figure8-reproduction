@@ -1,0 +1,71 @@
+{
+  "scope": "Stage7 deterministic mathematics/file/Matplotlib rendering tests ONLY; no actual saved Stage6 full experiment",
+  "checked_at_utc": "2026-12-09T18:15:07.212129+00:00",
+  "notebook_sha256": "82ce60c8b1d67a9ea8284e9c6f641adfa2ef2a97196a57ac0f9ae40ae26c3776",
+  "preserved_previous_notebook_sha256": "71b8b70b84876be0a60f6af8c7f78f5acd50865b8271200cb5a47348c4edc64e",
+  "runtime": {
+    "python": "3.15.2",
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2",
+    "backend": "Agg",
+    "torch_available": false
+  },
+  "checks_executed": {
+    "all_47_previously_approved_code_cells_and_all_prior_cells_exactly_preserved": "PASS",
+    "schema_55_cells_compile_empty_outputs_guides_and_no_Torch_training_Stage8_calls": "PASS",
+    "known_five_value_mean_sample_SD_and_95percent_t4_interval": "PASS",
+    "missing_epochs_duplicate_records_units_NaN_inf_counts_and_paired_plan_rejections": "PASS",
+    "percentage_point_vs_relative_percent_comparison_and_approximate_provenance": "PASS",
+    "saved_final_test_policy_validation_only_earliest_tie_and_wrong_checkpoint_rejection": "PASS",
+    "missing_files_failed_or_fixture_manifest_and_malformed_file_rejections": "PASS",
+    "plotted_line_CI_vertices_CSV_roundtrip_and_300DPI_PNG_PDF_unit_exports": "PASS",
+    "untruncated_CI_and_adaptive_axis_no_hidden_values": "PASS",
+    "six_supplementary_renderers_final_seed_validation_and_reused_analytical_counts": "PASS",
+    "pending_results_create_no_outputs_and_unit_figures_never_use_final_names": "PASS",
+    "all_eight_Stage7_cells_executed_without_Torch_or_dataset_and_return_pending": "PASS",
+    "embedded_configs_published_reference_PDF_hash_and_consolidated_plan_match": "PASS",
+    "eight_invalid_plot_configuration_guards": "PASS",
+    "no_final_experimental_figures_or_comparison_files_exist": "PASS"
+  },
+  "runtime_unit_report": {
+    "status": "PASS_MATHEMATICAL_PLOTTING_FIXTURES_ONLY",
+    "checks": {
+      "known_five_value_mean_sample_SD_and_95percent_t4_interval": "PASS",
+      "missing_epochs_duplicate_records_units_NaN_inf_counts_and_paired_plan_rejections": "PASS",
+      "percentage_point_vs_relative_percent_comparison_and_approximate_provenance": "PASS",
+      "saved_final_test_policy_validation_only_earliest_tie_and_wrong_checkpoint_rejection": "PASS",
+      "missing_files_failed_or_fixture_manifest_and_malformed_file_rejections": "PASS",
+      "plotted_line_CI_vertices_CSV_roundtrip_and_300DPI_PNG_PDF_unit_exports": "PASS",
+      "untruncated_CI_and_adaptive_axis_no_hidden_values": "PASS",
+      "six_supplementary_renderers_final_seed_validation_and_reused_analytical_counts": "PASS",
+      "pending_results_create_no_outputs_and_unit_figures_never_use_final_names": "PASS"
+    },
+    "fixture_only": true,
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2",
+    "backend": "Agg",
+    "scope": "Executed deterministic mathematical/file/rendering fixtures only. No real Stage6 results, training, test evaluation or scientific comparison was executed."
+  },
+  "execution_result": {
+    "status": "PENDING_EXPERIMENTAL_EXECUTION",
+    "reason": "No complete full-mode Stage6 experiment selected. Run actual Kaggle experiments later, or configure a saved full results directory.",
+    "figure8_reproduction": "NOT_ESTABLISHED",
+    "figures_or_comparison_rows_generated": false
+  },
+  "visual_review_artifacts": "tmp/stage7/unit_fixture_visual_review.png and .pdf; explicitly artificial, not final output",
+  "pending": [
+    "Actual complete Stage6 saved-results integration",
+    "Actual empirical seed statistics and published comparison",
+    "Actual final Figure8/diagnostic bundle and regeneration identity checks",
+    "End-to-end Kaggle execution",
+    "Scientific discrepancy analysis after training"
+  ],
+  "training_or_test_execution_performed": false,
+  "reproduction_success_claimed": false,
+  "visual_review": {
+    "unit_PNG": "Inspected directly: axes, labels, legend, marker styles and artificial-fixture banner visible; no clipping observed.",
+    "unit_PDF": "Rendered page1 to PNG using pdftoppm and inspected: text/axes/legend visible; no clipping observed.",
+    "renderer_note": "MiKTeX emitted a log-file access warning but returned0 and produced the inspected raster. No escalation or package installation was needed.",
+    "artifacts": "tmp/stage7/unit_fixture_visual_review.png/.pdf and unit_fixture_pdf_render.png; all explicitly artificial."
+  }
+}

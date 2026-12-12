@@ -1,0 +1,358 @@
+{
+  "scope": "Stage 4 current DeepMIMO4.0.5 communication mathematics; artificial unit fixtures only",
+  "checked_at_utc": "2026-12-09T15:50:15.046897+00:00",
+  "paper_source": "Original supplied PDF page 3, printed p.9437, Section II Eqs.(1)-(6), visually rereviewed",
+  "paper_sha256": "8aa676b36dfa3d99b6d489fa0c517b6f078a1f8f03cd3ae545e86d37510aa68e",
+  "notebook_sha256": "7eb04f0557412ac29d04458ff49b16ded56a6a7bf070e9011dcc1e85d65610fa",
+  "runtime": {
+    "python": "3.15.2",
+    "numpy": "2.5.4",
+    "deepmimo": "4.0.5",
+    "dependency_installation": "Official 4.0.5 wheel extracted into isolated validation tree, not globally installed",
+    "supported_dependency_environment": false,
+    "limitation": "Local NumPy2.5.4 violates pinned wheel <2.3 bound; source/API/math tests do not certify a supported installation or Kaggle"
+  },
+  "checks_executed": {
+    "19_stage2_stage3_code_cells_preserved_generation_only_two_approved_substitutions": "PASS",
+    "notebook_schema_31_code_cells_compile_unique_ids_empty_outputs_markdown_math": "PASS",
+    "no_duplicate_canonical_helpers_no_legacy_stage4_imports_no_stage5": "PASS",
+    "all_11_stage4_code_cells_executed_with_13_math_native_groups": "PASS",
+    "pinned_public_steering_and_public_native_td_api_on_fixture_links": "PASS",
+    "sixteen_additional_invalid_input_guards": "PASS",
+    "native_absence_not_run_and_required_dependency_fail_closed": "PASS",
+    "mathematical_json_report_written_and_roundtripped": "PASS"
+  },
+  "negative_input_cases": [
+    "steering_nonfinite",
+    "steering_invalid_spacing",
+    "negative_pathloss",
+    "empty_channel_invalid_spacing",
+    "missing_lu",
+    "cluster_dimension_mismatch",
+    "nonunit_pilot",
+    "wrong_noise_shape",
+    "negative_transmit_power",
+    "nonfinite_gain",
+    "negative_gain",
+    "zero_channel_label",
+    "python_index_outside",
+    "paper_index_outside",
+    "pool_length_mismatch",
+    "pool_nonfinite"
+  ],
+  "stage4_code_cells_executed": 11,
+  "mathematical_check_groups": 13,
+  "mathematical_results": {
+    "record_type": "ARTIFICIAL_MATHEMATICAL_UNIT_TESTS_ONLY",
+    "source": "Supplied Wang et al. PDF, Section II, printed p. 9437, Eqs. (1)-(6)",
+    "status": "CORE_AND_NATIVE_FIXTURE_CHECKS_PASSED",
+    "native_coordinate_comparison": "PASS",
+    "native_channel_comparison": "PASS",
+    "deepmimo_version": "4.0.5",
+    "numpy_version": "2.5.4",
+    "tests": {
+      "eq2_steering_phase_units_and_norm": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "shape": [
+          4,
+          4
+        ],
+        "wavelength_at_28ghz_m": 0.0107068735,
+        "half_wavelength_m": 0.00535343675,
+        "normalized_spacing": 0.5,
+        "unit_norm_max_error": 0.0
+      },
+      "eq1_complex_los_nlos_and_cancellation": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "channel_shape": [
+          4,
+          1
+        ],
+        "channel_real": [
+          1.0,
+          0.9999999999999999,
+          1.0,
+          0.9999999999999998
+        ],
+        "channel_imaginary": [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "fixture_normalizer_interpretation": "l_u=L_u=2 explicitly supplied for this test only",
+        "missing_normalizer_rejected": true
+      },
+      "eq3_hermitian_vs_transpose": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "hermitian_response": {
+          "real": 0.0,
+          "imaginary": 0.7071067811865475
+        },
+        "incorrect_transpose_response": {
+          "real": 1.414213562373095,
+          "imaginary": 2.1213203435596424
+        },
+        "clean_gain": 0.4999999999999999
+      },
+      "eq3_received_signal_power_and_noise_scaling": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "explicit_signal": {
+          "real": -1.164213562373095,
+          "imaginary": -0.5
+        },
+        "explicit_signal_power": 1.605393218813452,
+        "noiseless_power": 1.9999999999999996,
+        "controlled_x1_noise_power": 0.8982864376269049,
+        "seeded_noise_replay": true
+      },
+      "eq4_codebook_reuses_stage3_and_matches_eq2": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "fixture_shape": [
+          4,
+          4
+        ],
+        "primary_shape": [
+          64,
+          64
+        ],
+        "primary_norm_max_error": 0.0
+      },
+      "eq5_midpoint_angles_and_indexing": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "four_beam_angles_deg": [
+          -67.5,
+          -22.5,
+          22.5,
+          67.5
+        ],
+        "assumed_span_deg": 180.0,
+        "max_off_diagonal_gram_magnitude": 0.8625237894131706,
+        "interpretation": "Printed uniform-angle equations; orthogonality not assumed"
+      },
+      "eq6_matched_gain_bound_and_optimal_beam": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "python_index": 2,
+        "paper_index": 3,
+        "maximum_clean_gain": 4.0,
+        "channel_energy": 4.0,
+        "incorrect_no_conjugation_index": 1,
+        "exact_tie_lowest_index": true,
+        "zero_channel_rejected": true
+      },
+      "paper_python_beam_and_row_index_conversions": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "beam_endpoints_python": [
+          0,
+          63
+        ],
+        "beam_endpoints_paper": [
+          1,
+          64
+        ],
+        "paper_rows": [
+          1,
+          2751
+        ],
+        "python_rows": [
+          0,
+          2750
+        ]
+      },
+      "coordinate_direction_cosine_and_native_array_convention": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "native_comparison": "PASS",
+        "deepmimo_version": "4.0.5",
+        "native_max_error": 2.2887833992611187e-16,
+        "public_api": "steering_vec([K,1], phi=azimuth_deg, theta=90-zenith_deg, spacing=0.5)",
+        "effective_angles_deg": [
+          -59.99999999999999,
+          0.0,
+          33.825844970569705,
+          48.59037789072916
+        ],
+        "declared_primary_bs_rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_scope": "Native unrotated y-axis mathematical fixtures; production orientation remains disclosed"
+      },
+      "native405_time_domain_shape_padding_and_path_sum": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "native_comparison": "PASS",
+        "fixtures": [
+          {
+            "antennas": 4,
+            "rotation_deg": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": [
+              3,
+              1,
+              4,
+              2
+            ],
+            "dtype": "complex64",
+            "path_reference_max_error": 3.5475081121366726e-08,
+            "coherent_reference_max_error": 4.698797283091413e-08,
+            "retained_unit_fixture_labels_zero_based": [
+              1,
+              2
+            ]
+          },
+          {
+            "antennas": 64,
+            "rotation_deg": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shape": [
+              3,
+              1,
+              64,
+              2
+            ],
+            "dtype": "complex64",
+            "path_reference_max_error": 5.7089847945699565e-08,
+            "coherent_reference_max_error": 7.481994506251269e-08,
+            "retained_unit_fixture_labels_zero_based": [
+              41,
+              42
+            ]
+          },
+          {
+            "antennas": 4,
+            "rotation_deg": [
+              10.0,
+              20.0,
+              30.0
+            ],
+            "shape": [
+              3,
+              1,
+              4,
+              2
+            ],
+            "dtype": "complex64",
+            "path_reference_max_error": 3.749075909463628e-08,
+            "coherent_reference_max_error": 4.402089930616927e-08,
+            "retained_unit_fixture_labels_zero_based": [
+              1,
+              2
+            ]
+          }
+        ],
+        "fixture_only": true,
+        "conventions": "TD [B,1,K,P]; unnormalized native per-element response; coherent complex128 sum then complex64 storage"
+      },
+      "native405_rotated_frame_and_td_reference": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "native_comparison": "PASS",
+        "independent_rotation": "Rx(-alpha) @ Ry(-beta) @ Rz(-gamma)",
+        "td_delay_and_bookkeeping_bandwidth_invariance": "PASS",
+        "scope": "Static t=0, isotropic single-UE-element mathematical fixtures only"
+      },
+      "native405_canonical_gain_power_labels_and_pooling": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "native_comparison": "PASS",
+        "canonical_helpers_reused": true,
+        "independent_scalar_gain_check": true,
+        "direct_matched_fixture_python_index": 42,
+        "interpretation": "No actual o1b_28 channels or statistics; approved Stage 3 convention unchanged"
+      },
+      "branch1_power_pooling_not_complex_amplitude_pooling": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "measured_powers": 64,
+        "neural_features": 16,
+        "first_mean": 2.5,
+        "last_mean": 62.5,
+        "cancellation_fixture_mean_power": 1.0,
+        "cancellation_fixture_power_of_mean": 0.0
+      }
+    },
+    "test_configuration": {
+      "atol": 1e-12,
+      "rtol": 1e-10,
+      "noise_seed": 2026,
+      "write_report": true,
+      "report_dir": "C:\\Users\\suuser\\Documents\\Mahcine Learning for Communication\\Assignements\\Term Project\\tmp\\stage4_current\\math_reports",
+      "require_deepmimo": true,
+      "native_rtol": 2e-05,
+      "native_atol": 2e-06,
+      "rotation_fixture_deg": [
+        10.0,
+        20.0,
+        30.0
+      ]
+    },
+    "stage3_consistency": "No algebraic inconsistency found under the declared native-positive-sequence-as-h convention; Stage 2/3 mathematical helpers unchanged; two approved Stage 3 parameter API fixes applied",
+    "stage3_runtime_compatibility_finding": "User-approved two-line correction applied in s3-generation: .to_dict() for JSON export and native .deepcopy() for ChannelParameters; see stage3_parameter_fix_verification.json",
+    "unresolved_paper_notation": "Eq. (1) prints undefined lowercase l_u; reference function requires an explicit value",
+    "assumptions": [
+      "Coherent TD sum is a narrowband reference, not an asserted paper OFDM configuration",
+      "Native coefficient sequence is mapped to paper h under the previously approved convention; no direct native Hf equivalence claimed",
+      "Production orientation, 180-degree span, measurement SNR/power, normalization and seeds remain disclosed choices"
+    ],
+    "pending": [
+      "Complete official o1b_28 acquisition and actual metadata/BS3/user-row validation",
+      "Actual-ray channel reconstruction, powers, beam labels, LOS/NLOS counts, distributions and split checks",
+      "Supported dependency installation, Kaggle/PyTorch/CUDA execution and full notebook run",
+      "Legacy/current numerical equivalence and experimental Figure 8 comparison"
+    ],
+    "not_claimed": "Actual DeepMIMO samples/statistics, trained-model accuracy or Figure 8 reproduction"
+  },
+  "approved_code_hashes": {
+    "s2-config": "66d226f79ad910ac6cb75184d0193757bbfbc4e40eb4827ed1fea07972d91cba",
+    "s2-inventory": "e50260921f458bbe45f7e75917a6cfc8c51b76f768e8cc087b38254f08204478",
+    "s2-torch-policy": "5756811e526283e60bfc4feb11f318a8e9b1641a76d2d64524c61458597424fb",
+    "s2-deepmimo-install": "62b0d5b325388f8cf5aa58fb880fd38924c12b11c29269ebef5bd551ea9b6d5e",
+    "s2-imports": "b3c45d689a27061b9981c5dc769e2cd536698e65b89d4c10087974e07549bf17",
+    "s2-paths": "6b40f31abf8ba637ae3b3193c223e1df0c7f8a37b535c57cb3e592f4cb58c734",
+    "s2-seeds": "3bc7528053e4f3617656cb8cab11cb9306df8e8d793ec2b8ec67eee442443e1f",
+    "s2-gpu": "4335a23d27f4786859a971cbbfded889a715bcf70f80dc1aeedd82ef1854687a",
+    "s2-report": "b10daae6a483dd39335edd494b635e03a2ae333495753e2315eaaaf72d9629fd",
+    "s3-config": "76c071eb5e523a02355f5e76a84c96b0adad97f55af1bc228335844be39f9cc3",
+    "s3-math": "4baf4d3050d9a933d8158903645024004c6f8485450b68d4c2da63b87159d245",
+    "s3-reader": "1e5e353a08b85435181cc5636db5a58bf17489b71697823e72028498626beffa",
+    "s3-source": "ad3e35d4c5bb762bb5c14a9ac6978fe7aa84275138bba5eadc38cf2d66f77694",
+    "s3-generation": "eb5069fb9d7fec7e974bb8de28fa987b8ae9f5c86f7b7e8189848c3f28ca2fc1",
+    "s3-preprocessing-definitions": "c63ce1c920c6f34985cbe5d458fbe7c418d9a99e4eadd5924506223e4d2e923e",
+    "s3-preprocessing": "bd4ede393c0baa11596956bead8ff48d2f16ade239cb3380ee061ea61fa65fa0",
+    "s3-verification": "e62443cd6cf5ecea2ce50ffaa293ab51c2f599ed58447258715b4a8f7ca49aee",
+    "s3-plots": "76a7635d9d7e9df2f408cf2be52bd00cf8bdb1aca28a7e89022b641bc50b56db",
+    "s3-loaders": "8a221954911209a0bc2d4936a950af33f8cf8835cf11a0bf8c64e44bfce1cb18",
+    "s3-manifest": "315d22879a17bccd712ffae4c4a89d889d99763aa9bb364f36a10bcce8ef6c3a"
+  },
+  "consistency_finding": "No algebraic inconsistency found under the declared positive-TX sequence mapped to h; only the two explicitly approved Stage3 parameter-copy/JSON substitutions applied. Native direct Hf equivalence/authors mapping remains unverified.",
+  "source_inspection_findings": [
+    "Eq.(1) printed lowercase l_u is undefined; explicit reference normalizer retained",
+    "Public steering_vec theta is elevation whereas stored native *_el ray fields are zenith; convert 90-zenith only at steering_vec call",
+    "Printed uniform-angle beam codebook need not be orthogonal despite DFT terminology",
+    "Native TD coefficients are unnormalized by sqrt(K); current code coherently sums the path axis"
+  ],
+  "not_executed": [
+    "Complete official o1b_28 acquisition and real metadata/BS3/user-row mapping",
+    "Actual scenario rays, labels, LOS distributions, sample plots or real-data manifests",
+    "Supported package installation, PyTorch/CUDA, Kaggle GPU or end-to-end notebook execution",
+    "Legacy/current numerical equivalence, neural architectures, training or Figure8 reproduction"
+  ],
+  "fixture_disclosure": "Small arithmetic/steering/noise fixtures and three in-memory artificial links only for mathematical compatibility; no fixture becomes a scenario substitute, training data or experimental result.",
+  "stage5_status": "AWAITING_EXPLICIT_USER_APPROVAL"
+}

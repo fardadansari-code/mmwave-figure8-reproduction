@@ -1,0 +1,6 @@
+# Inspect the current Colab runtime using Stage2 before installation.
+# Reuse existing PyTorch/CUDA/NumPy/SciPy/Matplotlib; no automatic core repair.
+# Python >=3.11; DeepMIMO4.0.5 requires numpy>=1.19.5,<2.3,
+# scipy>=1.6.2, matplotlib>=3.8.2, tqdm>=4.59.0 and requests.
+# After notebook prerequisite checks only: python -m pip install --no-deps --only-binary=:all: -r requirements.txt
+DeepMIMO==4.0.5

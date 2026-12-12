@@ -1,0 +1,247 @@
+{
+  "record_type": "BYTE_PRESERVING_LOCAL_PROJECT_SNAPSHOT",
+  "client_date": "2026-12-12",
+  "files": [
+    {
+      "source": "ai_assisted_decisions.json",
+      "repository_path": "ai_assisted_decisions.json",
+      "sha256": "2a1d1a42e36bfba5ff18ee3290ef7c36cd3f9a9b11553633c393fbe9bef1402c"
+    },
+    {
+      "source": "architecture_analytical_counts.csv",
+      "repository_path": "architecture_analytical_counts.csv",
+      "sha256": "410e8aa810fc5720ae8c331062a96e29c6b51531741f385f58b5ef44103631ca"
+    },
+    {
+      "source": "architecture_analytical_spec.json",
+      "repository_path": "architecture_analytical_spec.json",
+      "sha256": "a386024a53973c826257d813d2ce97595fd38ac8e5e4c34bc462290314df0256"
+    },
+    {
+      "source": "architecture_config.json",
+      "repository_path": "architecture_config.json",
+      "sha256": "b617f21b15f2f95efde41cd2b9b5beab9fe27d47b6f64de614a035bf24a83fe1"
+    },
+    {
+      "source": "architecture_parameter_table.csv",
+      "repository_path": "architecture_parameter_table.csv",
+      "sha256": "d974ecdd56e7fe07afce884d32a1dda2f884a9f177ed65a378def754a2bf85b0"
+    },
+    {
+      "source": "bs3_metadata_fix_verification.json",
+      "repository_path": "bs3_metadata_fix_verification.json",
+      "sha256": "c2613003e649e944d9febd5f0d8bf81630c19d727475436d01d49964a78bad07"
+    },
+    {
+      "source": "colab_compatibility_record.json",
+      "repository_path": "colab_compatibility_record.json",
+      "sha256": "5143e1410254e24f546fa431792c455a5c11d10b73ab25b9798368cb891ae5a2"
+    },
+    {
+      "source": "colab_config.json",
+      "repository_path": "colab_config.json",
+      "sha256": "a9223512f02756b1ef7cbd946838334be2c4e590d2715b6b2d163def7d9b3d96"
+    },
+    {
+      "source": "COLAB_EXECUTION_GUIDE.md",
+      "repository_path": "COLAB_EXECUTION_GUIDE.md",
+      "sha256": "b3c00e82992fb7f1647b1eaae77542575e974040f53174e172eb6c272130a4a6"
+    },
+    {
+      "source": "dataset_availability_investigation.json",
+      "repository_path": "dataset_availability_investigation.json",
+      "sha256": "598c7e468127a0cdbd14e6ef8bc05e58175f93c5d6e4759b10bf491e5937c6a6"
+    },
+    {
+      "source": "dataset_config.json",
+      "repository_path": "dataset_config.json",
+      "sha256": "963f027f0ed69df099c3268ed6a0e0891d0841b71f8486947bdf68200f1ed7ec"
+    },
+    {
+      "source": "dataset_source_manifest.json",
+      "repository_path": "dataset_source_manifest.json",
+      "sha256": "ef2fee25d3a4e29be9004a6206bf9aebbd6eb2a8364e02fc2b9bdd1b9c464871"
+    },
+    {
+      "source": "experiment_config.json",
+      "repository_path": "experiment_config.json",
+      "sha256": "b45beda5c0070c3d9602cb5a8238a204aced085f63206031f2f60456c0b3ea5a"
+    },
+    {
+      "source": "experiment_plan.json",
+      "repository_path": "experiment_plan.json",
+      "sha256": "096dfd261954a798c53e128c9f864115f277b8f0d8501a288d42fffc058d2dfc"
+    },
+    {
+      "source": "implementation_assumptions.md",
+      "repository_path": "implementation_assumptions.md",
+      "sha256": "fd3196ac88df83fe9833ac977e4c1c48664bbcd36104646336f5f90a035de8e6"
+    },
+    {
+      "source": "migration_local_verification.json",
+      "repository_path": "migration_local_verification.json",
+      "sha256": "6fcb9c68bedfb31782d0850d75889218c2668abfc6835597ff58f053fcc44ea3"
+    },
+    {
+      "source": "migration_verification_report.md",
+      "repository_path": "migration_verification_report.md",
+      "sha256": "dbeb511ca08b09ca20b37320916d593d4a8c6257fcc13400d01b7eb7b5318124"
+    },
+    {
+      "source": "package_manifest.json",
+      "repository_path": "documentation/history/pre_execution_package_manifest.json",
+      "sha256": "67db67bb0cd38a525e9fc0deea75a9992444be56ce2e126173415ba5cbb3aa9e"
+    },
+    {
+      "source": "plotting_config.json",
+      "repository_path": "plotting_config.json",
+      "sha256": "8b9b0eb7b5c287fdd4fdc189af65fb3e83e7fd917e365c9c01e60f833142b1fb"
+    },
+    {
+      "source": "published_figure8_reference.json",
+      "repository_path": "published_figure8_reference.json",
+      "sha256": "d96ee4ae87a36d04e91206e71966c8f3c759a7f41731c4ff3c36179d34ed84f1"
+    },
+    {
+      "source": "published_figure8_visual_readings.csv",
+      "repository_path": "published_figure8_visual_readings.csv",
+      "sha256": "662bffaea9138ab62af0df5f148f2bcea45720102b5dbed2108ae1003631eaab"
+    },
+    {
+      "source": "README.md",
+      "repository_path": "documentation/history/IMPLEMENTATION_README.md",
+      "sha256": "c10dcead959c73acbc079dfda98533e50c8216499473d7f06d65566ae2b1c6b1"
+    },
+    {
+      "source": "receiver_height_fix_verification.json",
+      "repository_path": "receiver_height_fix_verification.json",
+      "sha256": "d33e829a0ab7922ad11a7209957a0d4525b52ff851d02719e820458574b584c4"
+    },
+    {
+      "source": "reproduce_figure8.ipynb",
+      "repository_path": "reproduce_figure8.ipynb",
+      "sha256": "451bc338950e7bd90ecc05db5ade84d7f8bc8b614fee31e6fed70ea24480954b"
+    },
+    {
+      "source": "requirements.txt",
+      "repository_path": "requirements.txt",
+      "sha256": "74cd206b9ef3e745719930f651a95dec8875332fdae649b23655d2db8958ff2c"
+    },
+    {
+      "source": "runtime_failure_evidence.json",
+      "repository_path": "runtime_failure_evidence.json",
+      "sha256": "8b18c48703343ed05684d5d668b3388caf4bd47a2bbffc857779f2c6af1287f7"
+    },
+    {
+      "source": "runtime_logging_fix_verification.json",
+      "repository_path": "runtime_logging_fix_verification.json",
+      "sha256": "bdd979b6fefe113224ed976dc0e41a8147091b0ac45fde978cfdd83d13871fbb"
+    },
+    {
+      "source": "stage2_local_verification.json",
+      "repository_path": "stage2_local_verification.json",
+      "sha256": "a8782ee0110b4fce8b4199b79d32dbb9109fa944533f3da6e108a65b048376bf"
+    },
+    {
+      "source": "stage3_compatibility_findings.json",
+      "repository_path": "stage3_compatibility_findings.json",
+      "sha256": "f8b03d8d0acde148c23f9b052db4f9cefcbb47153c189ea39aec45c269270ab1"
+    },
+    {
+      "source": "stage3_local_verification.json",
+      "repository_path": "stage3_local_verification.json",
+      "sha256": "1d246cbd267351b721039c6108817c2038062c714ae7e494dbbd43c5086d47ca"
+    },
+    {
+      "source": "stage3_parameter_fix_verification.json",
+      "repository_path": "stage3_parameter_fix_verification.json",
+      "sha256": "e0e8afd6212a17cc71e4e20bbc193e0056c2b0c73215448b4ecabbe09314d4d6"
+    },
+    {
+      "source": "stage4_current_local_verification.json",
+      "repository_path": "stage4_current_local_verification.json",
+      "sha256": "66d452a9be5cf1073f30f2eceb774129b7c35112e5044bff744e6cbe8a6e23e9"
+    },
+    {
+      "source": "stage4_local_verification.json",
+      "repository_path": "stage4_local_verification.json",
+      "sha256": "5029164703e556961f3d608a4573be2b6549b743a7d5d05e6dd567360af15888"
+    },
+    {
+      "source": "stage4_verification_report.md",
+      "repository_path": "stage4_verification_report.md",
+      "sha256": "8bc9f23b55c05d269430a8c53d3d6e5a162a30f59300ab8797fe8cdfc6097b1f"
+    },
+    {
+      "source": "stage5_architecture_report.md",
+      "repository_path": "stage5_architecture_report.md",
+      "sha256": "49d3e8887d210a7430cee87348d50b24348373334fbe3370d311f8a08bbafb6a"
+    },
+    {
+      "source": "stage5_local_verification.json",
+      "repository_path": "stage5_local_verification.json",
+      "sha256": "7ff2109a7ec2a3fb7a013ceb3d67547147cfd7c15abf20d5f70fa361cedf495b"
+    },
+    {
+      "source": "stage6_implementation_report.md",
+      "repository_path": "stage6_implementation_report.md",
+      "sha256": "a66f3c6aaf4a3cf315c855f0198d9efe865087d267897dcdee0d4bc2cd630a9d"
+    },
+    {
+      "source": "stage6_local_verification.json",
+      "repository_path": "stage6_local_verification.json",
+      "sha256": "7ff7be3ca421773bed0e71a2f88398db83ad4089c09a6962a351890e9305e8ad"
+    },
+    {
+      "source": "stage7_implementation_report.md",
+      "repository_path": "stage7_implementation_report.md",
+      "sha256": "2c36419a34e78b465e6d694d7f7eb58c4978f3413b91be672e87779eae9d987d"
+    },
+    {
+      "source": "stage7_local_verification.json",
+      "repository_path": "stage7_local_verification.json",
+      "sha256": "9fdeb89ea2ae2937db41589c59e12517b58395602436a43967697732b51c03e5"
+    },
+    {
+      "source": "stage8_final_report.md",
+      "repository_path": "stage8_final_report.md",
+      "sha256": "f670495dbe6fa9f3d08162adb5721998bbd1b6779f62c5c28a338dbfe631b8df"
+    },
+    {
+      "source": "stage8_final_verification.json",
+      "repository_path": "stage8_final_verification.json",
+      "sha256": "e40fc770c1aa3d120a2b6ce31b25fee4b1ef3696e55d6c5382bace431cf32eee"
+    },
+    {
+      "source": "stage8_package_verification.json",
+      "repository_path": "stage8_package_verification.json",
+      "sha256": "ac43011736049147ce626c433d2eaba2613cc5848980abce892f7cee9d5b2ffe"
+    },
+    {
+      "source": "stage8_preservation_audit.json",
+      "repository_path": "stage8_preservation_audit.json",
+      "sha256": "d05fcb3f05fa87578f7eca448eb7f362fab829448f4033efdb3a49ff5caa5384"
+    },
+    {
+      "source": "stage8_runtime_changes.diff",
+      "repository_path": "stage8_runtime_changes.diff",
+      "sha256": "e3a01da5d98813463eb0efb5cc21ef7e1cc8b44b78ca2d2770f822c37206b62a"
+    },
+    {
+      "source": "training_config.json",
+      "repository_path": "training_config.json",
+      "sha256": "b3def4efe006bd5e259879b2fe88b683b3f73624b59a80ac13070d625acf4759"
+    },
+    {
+      "source": "training_parameter_table.csv",
+      "repository_path": "training_parameter_table.csv",
+      "sha256": "a061ed91289b0ea0af007c2d194849b9a7766386bde88ff6c91c0b79b5c14712"
+    },
+    {
+      "source": "training_result_schema.json",
+      "repository_path": "training_result_schema.json",
+      "sha256": "7cbcaf7f28baa9075658e20d684b489714c22d426ee5d761820949e6abf42521"
+    }
+  ],
+  "excluded": "Temporary authoring/vendor directories, transfer tickets, older generated ZIP and supplied copyrighted research PDF. Paper citation and PDF hash remain in the published-reference records."
+}

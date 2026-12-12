@@ -1,0 +1,13 @@
+model,epoch,accuracy_fraction,evidence,source,not_our_experiment
+cnn,5,0.678,APPROXIMATE_VISUAL_READING,Wang et al. Figure8 p9443,True
+transformer,5,0.674,APPROXIMATE_VISUAL_READING,Wang et al. Figure8 p9443,True
+jct,5,0.72,APPROXIMATE_VISUAL_READING,Wang et al. Figure8 p9443,True
+cnn,10,0.687,APPROXIMATE_VISUAL_READING,Wang et al. Figure8 p9443,True
+transformer,10,0.688,APPROXIMATE_VISUAL_READING,Wang et al. Figure8 p9443,True
+jct,10,0.744,APPROXIMATE_VISUAL_READING,Wang et al. Figure8 p9443,True
+cnn,20,0.695,APPROXIMATE_VISUAL_READING,Wang et al. Figure8 p9443,True
+transformer,20,0.71,APPROXIMATE_VISUAL_READING,Wang et al. Figure8 p9443,True
+jct,20,0.762,APPROXIMATE_VISUAL_READING,Wang et al. Figure8 p9443,True
+cnn,30,0.705,APPROXIMATE_VISUAL_READING,Wang et al. Figure8 p9443,True
+transformer,30,0.722,APPROXIMATE_VISUAL_READING,Wang et al. Figure8 p9443,True
+jct,30,0.772,APPROXIMATE_VISUAL_READING,Wang et al. Figure8 p9443,True

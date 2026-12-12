@@ -1,0 +1,37 @@
+{
+  "scope": "Extracted deliverable candidate file integrity, compilation and actual CPU fixture execution; not Colab/Drive/data/GPU certification",
+  "checked_at_utc": "2026-12-09T20:32:25.495109+00:00",
+  "package_verifier": {
+    "status": "PACKAGE_CHECKSUMS_AND_COMPILATION_PASS",
+    "files": 47,
+    "code_cells": 71,
+    "scope": "No dependencies, Drive, data, GPU or experiments executed."
+  },
+  "cpu_fixture_runner": {
+    "status": "CPU_STORAGE_AND_PLOTTING_FIXTURES_PASS",
+    "storage_checks": {
+      "versioned_archive_copy_CRC_hash_safe_restore_and_reuse": "PASS",
+      "writable_reverification_reports_do_not_change_sealed_cache": "PASS",
+      "modified_cache_bad_hash_and_zip_slip_rejected": "PASS",
+      "training_arm_chunk_size_and_single_seed_pilot_guards": "PASS",
+      "prepared_cache_key_ignores_paths_chunks_but_tracks_scientific_preprocessing": "PASS"
+    },
+    "plot_checks": {
+      "known_five_value_mean_sample_SD_and_95percent_t4_interval": "PASS",
+      "missing_epochs_duplicate_records_units_NaN_inf_counts_and_paired_plan_rejections": "PASS",
+      "percentage_point_vs_relative_percent_comparison_and_approximate_provenance": "PASS",
+      "saved_final_test_policy_validation_only_earliest_tie_and_wrong_checkpoint_rejection": "PASS",
+      "missing_files_failed_or_fixture_manifest_and_malformed_file_rejections": "PASS",
+      "plotted_line_CI_vertices_CSV_roundtrip_and_300DPI_PNG_PDF_unit_exports": "PASS",
+      "untruncated_CI_and_adaptive_axis_no_hidden_values": "PASS",
+      "six_supplementary_renderers_final_seed_validation_and_reused_analytical_counts": "PASS",
+      "pending_results_create_no_outputs_and_unit_figures_never_use_final_names": "PASS"
+    },
+    "scope": "Only deterministic fixtures; no original data, Torch/GPU, Drive authentication or research experiment."
+  },
+  "tested_notebook_sha256": "d4ff38badc1075d33b279a75feed35ed4593c0745dc9febdb22f481e4f9ac873",
+  "tested_verifier_sha256": "a35c90681dbeabece7f66d5c7cdb2d4defbce3e64ee9dc27664f7d0739834492",
+  "tested_cpu_runner_sha256": "2873d74c46b267145d63d0e59e72083c8f3231aa51a8fb59de1ccea0b01b159b",
+  "final_archive_note": "This report is added to the final ZIP; final CRC/extracted checksum verification is then performed again. ZIP checksum is external to avoid self-reference.",
+  "actual_experiments_performed": false
+}

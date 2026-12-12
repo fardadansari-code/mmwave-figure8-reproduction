@@ -1,0 +1,26 @@
+id,parameter,value,classification,paper_location,implementation_notes
+S5-P01,Evaluated branch,MSN Branch 1,Reported,IV-C pp.9442-9443 / Figure 8,"Only Branch1 is built; M=3 is context, not implemented."
+S5-P02,Input beam candidates / classes,64,Reported,IV-A p.9442,Same 0..63 clean labels for all models.
+S5-P03,Branch1 input length,NTx/4 = 16,Reported + arithmetic,IV-A p.9442,"PyTorch input B,1,16; no 64-vector side channel."
+S5-P04,Shared stem,"Conv(1,8,3)+BN+ReLU+AP(2)",Reported,Table I Branch1 p.9442,1-D convolution along power/feature positions.
+S5-P05,Local path,"one Conv(8,8,3)",Reported table; generic diagram depth ambiguous,Table I Branch1; Eq.(12); Fig.2 schematic,"Use the single explicit table convolution, not three blocks inferred from a schematic."
+S5-P06,Global path width / heads,C=8; h=4,Reported,Table I / IV-C p.9442,"No patch embedding, CLS token or extra encoder stack."
+S5-P07,Token count / head width,L=8; d=C/h=2,Derived under declared stem geometry,Table I + Eq.(9) C-by-C projection,8 post-stem positions; hd=C for concatenation.
+S5-P08,"Q,K,V and head projection","C->C each, split into h heads; output C->C",Derived from reported equations,Eqs.(8)-(10) p.9439,Each head uses C-by-d slices; softmax on key positions.
+S5-P09,MLP activation and two layers,C->rC->C with GELU,Reported,Eq.(11) p.9439,"Biases omitted in equation notation, not stated to be absent."
+S5-P10,MLP ratio r,1 default,Unreported; conditional inference used as assumption,Eq.(16) vs Eqs.(8)-(11),4LC^2 projections +2rLC^2 MLP +2L^2C matches 6LC^2+2L^2C if r=1. This does not prove the authors used r=1; configurable.
+S5-P11,Adaptive weighting,"GAP(C)->Linear(C,gamma*C)->ReLU->Linear(...,2)->softmax",Reported,Eq.(13) p.9439,"Two sample-level scalar weights, not per-channel/per-token weights."
+S5-P12,Gate expansion gamma,1 default,Unreported; implementation assumption,Eq.(13) gives symbol but no value,Hidden width 8; configurable positive integer.
+S5-P13,Fusion,eta*CNN + (1-eta)*Transformer,Reported,Eq.(14) p.9439,First gate output is CNN eta; no concatenation or extra alignment layer.
+S5-P14,Shared post/classifier,"Conv(8,8,1); GAP; FC(64)",Reported,Table I Branch1 p.9442,No unreported extra activation/BN after local or post conv.
+S5-P15,Conv strides / padding / groups,"stride1; pads1/1/0; groups1, dilation1, zeros",Unreported; explicit geometry assumption,Eq.(15) equal-size assumption supports local alignment,Stem same padding makes 16->16->8; local preserves 8 for fusion; post kernel1 preserves length.
+S5-P16,Residual / normalization topology,U=Z+MSA(Z); T=U+MLP(LN(U)),Figure-derived interpretation; exact topology unspecified in equations,Fig.2 plus Eq.(11),Use the two shown skips and single Norm before MLP. Norm chosen as LayerNorm over channels; no second unshown norm.
+S5-P17,Positional encoding / dropout,none / 0,Unreported; minimal implementation assumptions,Not specified in Fig.2/Table I/Eqs.(8)-(14),"No learned/sinusoidal positions, patch or class token. Core is permutation equivariant; stem supplies local ordered features. This may affect reproduction."
+S5-P18,Bias policy,all Conv/Linear biases enabled,Unreported; implementation assumption,Eq.(11) explicitly says bias terms omitted for simplicity,"Includes the redundant possible bias before BN; flag is configurable, applied consistently."
+S5-P19,BN settings,"eps1e-5, momentum0.1, affine+running stats",BN reported; numerical settings assumed,Table I + explicit framework choices,Buffers excluded from trainable parameter counts.
+S5-P20,LayerNorm / GELU settings,"eps1e-5, affine; exact GELU",Norm class/eps/affine and GELU approximation assumed,Fig.2; Eq.(11) names GELU,One channel-wise LN and GELU approximate=none.
+S5-P21,Baseline deletion rule,remove unused path and gate; retain surviving path unscaled,Prose-derived ablation; gate-removal choice disclosed,IV-C continuing p.9443,No unused branch parameters and no artificial 1/2 attenuation for a single path.
+S5-P22,Initialization / precision,float32 PyTorch defaults; seed42; matched common/local/global starting values,Unreported; reproducibility/fairness decision,Implementation choice,load_state_dict copies values into independent models; counts need not be equal.
+S5-P23,Classifier interface,64 raw logits; softmax only when probabilities needed,Derived PyTorch loss interface,"Eq.(7), Table I FC(64), IV-A cross-entropy",No output softmax before future CrossEntropyLoss; does not change optimal argmax.
+S5-P24,Figure8 context,7:2:1 split; batch32; max30 epochs; SGD; LR0.001; cross-entropy,"Reported, deferred",IV-A p.9442 / Fig.8 p.9443,Epoch plot uses overall accuracy unless otherwise stated. Stage6 will implement training/evaluation; momentum/weight decay etc remain unreported.
+S5-P25,Complexity convention,2 FLOPs/MAC for Conv/Linear/QK/AV only,Declared accounting choice,Eqs.(15)-(16) used for comparison,Other scalar/nonlinear operations disclosed separately; no full hardware FLOP or latency claim.

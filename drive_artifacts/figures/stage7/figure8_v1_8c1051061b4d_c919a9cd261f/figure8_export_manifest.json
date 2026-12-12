@@ -1,0 +1,32 @@
+{
+  "status": "EXPORTS_COMPLETE_REPRODUCTION_NOT_ASSESSED",
+  "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+  "export_id": "50e59d19be2461e3ab05254fd657570a255b4db068b37c1b29ead3d627ea6692",
+  "source_id": "c2949b23df2db992029abe741adb2ac0ff93c737077ea3b76c117947adcfe1f1",
+  "exported_file_sha256": {
+    "diagnostic_analytical_complexity.csv": "c709b37864bbde56ababb3bbe17d8d62c49c242b48c035283a04ccb503f015f0",
+    "diagnostic_analytical_complexity.pdf": "1f1db2124d81ec55f50765f827f29e46c2f299c118d68034fd68af91dd192422",
+    "diagnostic_analytical_complexity.png": "5ad6ad34ff3950389f3ebfbdaee0edeb82157886a2f91b460b841b1a4cceee83",
+    "diagnostic_epoch_statistics.csv": "65002c9c5a9f051bd0d27c6274076073142679513a903f3eadcda3ec6f78cc8d",
+    "diagnostic_final_held_out_test.pdf": "8c2e0902b28d0d9159e83b9dec477b73926ed14afeb6c9632c9d07a6d8aba8b2",
+    "diagnostic_final_held_out_test.png": "4e2bc138b68fbc57d55c350d4720aa656906a7af9ac8653cd1bef91467cd610c",
+    "diagnostic_final_test_statistics.csv": "4b586428dd0a01753546e6ac18678fbb7b62a30b439bb8409f89a6664e612eae",
+    "diagnostic_seed_variability.pdf": "834a209d43e0b00d7a66d3072d5ff4898d9fda2f21479f0e9afe776c9efb7019",
+    "diagnostic_seed_variability.png": "6208dd260d9046038283903ff352dd86c59ff6248ffee244c5d1556569a1447d",
+    "diagnostic_train_validation_accuracy.pdf": "73380f9796c58e5ed0833167bc4dd0b48a7a141e01949178594967e432f42898",
+    "diagnostic_train_validation_accuracy.png": "ec11da4df3258561a4c223b7b54064f5874f2796247c68f0212b778c18b61371",
+    "diagnostic_training_loss.pdf": "0f6ec2ab64077199bfc0ab3f839f1de30b91e3912a929bbf1a0318d952583451",
+    "diagnostic_training_loss.png": "5a6490e467e55b69cc8b65d6073bfc2609be54d56acddf5a6e2a1b4e6b3e87ca",
+    "diagnostic_validation_loss.pdf": "2f687e2ebddae62fa62d029653c1027d6f91697473d3e1d0b110d0f8ce5b3dcc",
+    "diagnostic_validation_loss.png": "290fe45c868c8243f53d73f19ff98da8be0e9e14698ac07520ac2aa47a54985b",
+    "figure8_comparison.csv": "ca66041957fdfa8994055507cae98868264dfb4c8356b09ac2e1479b38d3988c",
+    "figure8_epoch_statistics.csv": "abed3e1acc8acfd6b6abcc8d935ddf80776dd451262b0b408622601199c02c9a",
+    "figure8_experiment_metadata.json": "0718ff8af4c721d513307cd87c6f54f6acc3d4fbc41ef70ccca87cc41947f1f4",
+    "figure8_reproduced.pdf": "965c5d66f001bda1bbaca86ca71c1f46345ef89a8d0a33f2e07552747eebb719",
+    "figure8_reproduced.png": "c802afa4be07e254219bb2d81f98952ddbeec4ddad7e1aa1e76a72b41b1d91ae",
+    "published_figure8_provenance.json": "9600b48572af8cb60fcc87c187efa6c1ef220f22d3cf17f5e4bb733d38211110",
+    "published_figure8_visual_readings.csv": "662bffaea9138ab62af0df5f148f2bcea45720102b5dbed2108ae1003631eaab"
+  },
+  "output_dir": "/content/drive/MyDrive/mmwave_figure8/figures/stage7/figure8_v1_8c1051061b4d_c919a9cd261f",
+  "reproduction_status": "Pending scientific interpretation/comparison after actual experiments; exports alone are not proof."
+}

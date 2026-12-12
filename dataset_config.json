@@ -1,0 +1,116 @@
+{
+  "source": {
+    "scenario_name": "o1b_28",
+    "scenario_dir": null,
+    "allow_download": true,
+    "download_root": null,
+    "official_page": "https://www.deepmimo.net/scenarios",
+    "official_catalog": "https://www.deepmimo.net/api/scenarios",
+    "official_api_docs": "https://www.deepmimo.net/docs/api/database.html",
+    "catalog_release": "v4.0.0a2",
+    "frequency_hz": 28000000000.0,
+    "frequency_atol_hz": 1.0,
+    "bs_id": 3,
+    "bs_position_m": [
+      235.504,
+      489.504,
+      6.0
+    ],
+    "bs_position_atol_m": 0.01,
+    "rx_set_name": "RX_1",
+    "rx_original_id": 1,
+    "rows_one_based": [
+      1,
+      2751
+    ],
+    "expected_grid": [
+      1,
+      2751,
+      181
+    ],
+    "grid_spacing_m": 0.2,
+    "grid_position_atol_m": 0.001,
+    "user_height_m": 2.0
+  },
+  "channel": {
+    "bs_shape": [
+      64,
+      1
+    ],
+    "ue_shape": [
+      1,
+      1
+    ],
+    "spacing_wavelengths": 0.5,
+    "bs_rotation_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ue_rotation_deg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "radiation_pattern": "isotropic",
+    "fov_deg": [
+      360.0,
+      180.0
+    ],
+    "max_paths": null,
+    "chunk_size": 1024,
+    "max_chunk_channel_gib": 1.0,
+    "convention": "paper_h_from_positive_tx_coefficients",
+    "freq_domain": false,
+    "doppler": false,
+    "time_seconds": 0.0,
+    "td_api_bookkeeping_ofdm": {
+      "subcarriers": 1,
+      "selected_subcarriers": [
+        0
+      ],
+      "bandwidth": 1000000000.0,
+      "rx_filter": false
+    }
+  },
+  "beam": {
+    "count": 64,
+    "angular_span_deg": 180.0
+  },
+  "measurement": {
+    "physical_measurement_count": 64,
+    "transmit_reference_power": 1.0,
+    "noise_variance": 0.0,
+    "noise_seed": 12345
+  },
+  "preprocessing": {
+    "pool_factors": [
+      2,
+      2
+    ],
+    "normalization": "per_sample_max",
+    "invalid_policy": "error_nonfinite_drop_zero",
+    "split_ratios": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "split_seed": 42,
+    "reuse_split_file": null
+  },
+  "loader": {
+    "batch_size": 32,
+    "num_workers": 0,
+    "pin_memory": true
+  },
+  "verification": {
+    "example_count": 3,
+    "finite_chunk_size": 8192,
+    "near_tie_rtol": 1e-07,
+    "figure_dpi": 150,
+    "plot_floor_db": -60.0,
+    "histogram_bins": 120,
+    "reference_users": 32,
+    "channel_reference_rtol": 2e-05
+  }
+}

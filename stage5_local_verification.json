@@ -1,0 +1,87 @@
+{
+  "scope": "Stage5 local static checks and NumPy equation unit fixtures ONLY; no executed PyTorch architecture",
+  "checked_at_utc": "2026-12-09T16:16:45.965743+00:00",
+  "notebook_sha256": "62f5b135b294050d5453e21450ec40edd2c67c7d94e91d65550631fd3241b677",
+  "paper_sha256": "8aa676b36dfa3d99b6d489fa0c517b6f078a1f8f03cd3ae545e86d37510aa68e",
+  "paper_review": "Visual review Fig1/Fig2 pp9438, Eqs7-16 p9439, TableI/IV-A,C p9442, Fig8 and continuation p9443",
+  "runtime": {
+    "python": "3.15.2",
+    "numpy": "2.5.4",
+    "torch_available": false
+  },
+  "checks_executed": {
+    "all_31_approved_previous_code_cells_and_other_prior_cells_except_roadmap_preserved": "PASS",
+    "notebook_schema_39_code_cells_compile_empty_outputs_markdown_guides": "PASS",
+    "pure_python_config_and_analytical_cells_executed_external_config_matches": "PASS",
+    "ten_invalid_configuration_guards": "PASS",
+    "analytical_shapes_parameter_tensor_sums_and_independent_MAC_formulas": "PASS",
+    "AST_inspection_only_declared_layer_families_raw_logits_no_extra_PE_or_dropout_no_training": "PASS",
+    "numpy_only_attention_head_concat_norm_gelu_gate_and_convex_fusion_equation_fixtures": "PASS"
+  },
+  "analytical_model_counts_not_observed_pytorch_counts": {
+    "cnn": {
+      "trainable_parameters": 896,
+      "macs_per_sample": 2944,
+      "multiply_add_flops_per_sample": 5888
+    },
+    "transformer": {
+      "trainable_parameters": 1144,
+      "macs_per_sample": 5504,
+      "multiply_add_flops_per_sample": 11008
+    },
+    "jct": {
+      "trainable_parameters": 1434,
+      "macs_per_sample": 7120,
+      "multiply_add_flops_per_sample": 14240
+    }
+  },
+  "previous_stage_code_hashes": {
+    "s2-config": "66d226f79ad910ac6cb75184d0193757bbfbc4e40eb4827ed1fea07972d91cba",
+    "s2-inventory": "e50260921f458bbe45f7e75917a6cfc8c51b76f768e8cc087b38254f08204478",
+    "s2-torch-policy": "5756811e526283e60bfc4feb11f318a8e9b1641a76d2d64524c61458597424fb",
+    "s2-deepmimo-install": "62b0d5b325388f8cf5aa58fb880fd38924c12b11c29269ebef5bd551ea9b6d5e",
+    "s2-imports": "b3c45d689a27061b9981c5dc769e2cd536698e65b89d4c10087974e07549bf17",
+    "s2-paths": "6b40f31abf8ba637ae3b3193c223e1df0c7f8a37b535c57cb3e592f4cb58c734",
+    "s2-seeds": "3bc7528053e4f3617656cb8cab11cb9306df8e8d793ec2b8ec67eee442443e1f",
+    "s2-gpu": "4335a23d27f4786859a971cbbfded889a715bcf70f80dc1aeedd82ef1854687a",
+    "s2-report": "b10daae6a483dd39335edd494b635e03a2ae333495753e2315eaaaf72d9629fd",
+    "s3-config": "76c071eb5e523a02355f5e76a84c96b0adad97f55af1bc228335844be39f9cc3",
+    "s3-math": "4baf4d3050d9a933d8158903645024004c6f8485450b68d4c2da63b87159d245",
+    "s3-reader": "1e5e353a08b85435181cc5636db5a58bf17489b71697823e72028498626beffa",
+    "s3-source": "ad3e35d4c5bb762bb5c14a9ac6978fe7aa84275138bba5eadc38cf2d66f77694",
+    "s3-generation": "c52d32d3bfd37eb088d5a539c21ba1d2656a46d41d950e99556a0eefb076788d",
+    "s3-preprocessing-definitions": "c63ce1c920c6f34985cbe5d458fbe7c418d9a99e4eadd5924506223e4d2e923e",
+    "s3-preprocessing": "bd4ede393c0baa11596956bead8ff48d2f16ade239cb3380ee061ea61fa65fa0",
+    "s3-verification": "e62443cd6cf5ecea2ce50ffaa293ab51c2f599ed58447258715b4a8f7ca49aee",
+    "s3-plots": "76a7635d9d7e9df2f408cf2be52bd00cf8bdb1aca28a7e89022b641bc50b56db",
+    "s3-loaders": "8a221954911209a0bc2d4936a950af33f8cf8835cf11a0bf8c64e44bfce1cb18",
+    "s3-manifest": "315d22879a17bccd712ffae4c4a89d889d99763aa9bb364f36a10bcce8ef6c3a",
+    "s4-setup": "86a98d07329209cb91bdb75e3a40a41ce7220eb29f7f930ba49575abe3fb47b5",
+    "s4-steering": "5d5e87eed074ef0c086fdf38ccbd596f893351e7430ffce67f35bbc90c623dcb",
+    "s4-channel": "288a383ee451c8ff6c36591bfdfb9cdb6e60347a83e98e1e86e8c18b1a6b5880",
+    "s4-received": "c74ec9043280af21303479ac7156e9f8c19636d90970ba7278b1174fbf18c9e2",
+    "s4-codebook": "4b9a57ca03b70d81f6dd1a2b1502b149823b1bab80f6f98d805b3aff05c2a0c6",
+    "s4-directions": "80c0ab226bc8ae3bb2f26aebd17de12078a203879f5ee21ccf9f870b4ffe7404",
+    "s4-optimal": "af7fd797c104be35b1e4ebd15b3851184f29c45e245a2f57800d863fa7dfda92",
+    "s4-coordinates": "620088a9b3a1441a11fedffb96f041200d0d793806fa3031d2afeb6d9f08934b",
+    "s4-native-channels": "75cd4293048d626671521cb9a68787b464b193144205c5df121db85906a66eaf",
+    "s4-pooling": "d33a90edebcc09c104dbbe6fe83379d982f22b7828932c52ebfce73369e8d22f",
+    "s4-report": "929bf00959145790b5f1aa0ffd73195c4eddee14fce20c6c836f597f56c88347"
+  },
+  "not_run": {
+    "model_instantiation": "NOT_RUN_PYTORCH_UNAVAILABLE",
+    "forward_passes": "NOT_RUN_PYTORCH_UNAVAILABLE",
+    "intermediate_torch_shapes": "NOT_RUN_PYTORCH_UNAVAILABLE",
+    "raw_logits_execution": "NOT_RUN_PYTORCH_UNAVAILABLE",
+    "actual_parameter_enumeration": "NOT_RUN_PYTORCH_UNAVAILABLE",
+    "runtime_MAC_hooks": "NOT_RUN_PYTORCH_UNAVAILABLE",
+    "gradient_propagation": "NOT_RUN_PYTORCH_UNAVAILABLE",
+    "adaptive_gate_behavior_in_pytorch": "NOT_RUN_PYTORCH_UNAVAILABLE",
+    "existing_dataset_dataloader_execution": "NOT_RUN_PYTORCH_UNAVAILABLE",
+    "CPU_GPU_comparison": "NOT_RUN_PYTORCH_UNAVAILABLE"
+  },
+  "fixture_disclosure": "Small deterministic NumPy arrays used only to verify equations/shape arithmetic. No torch stub, model training, original dataset substitute or empirical accuracy.",
+  "training_performed": false,
+  "accuracy_generated": false,
+  "stage6_status": "AWAITING_EXPLICIT_USER_APPROVAL"
+}

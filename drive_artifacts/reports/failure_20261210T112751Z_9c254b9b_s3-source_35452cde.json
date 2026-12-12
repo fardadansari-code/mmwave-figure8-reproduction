@@ -1,0 +1,6 @@
+{
+  "record_type": "ACTUAL_RUNTIME_FAILURE",
+  "cell": "s3-source",
+  "mode": "dataset",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_865/2897582732.py\", line 10, in <cell line: 0>\n    SCENARIO_DIR, ACQUISITION = acquire_scenario(S3CFG, CFG, dm, DIRS[\"cache\"], S3_RUN_DIR)\n                                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/ipykernel_865/2704139640.py\", line 143, in acquire_scenario\n    scenario_layout(folder, source, api)\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/ipykernel_865/2704139640.py\", line 65, in scenario_layout\n    tx_id, rx_id, info = identify_sets(params, source)\n                         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/tmp/ipykernel_865/2704139640.py\", line 42, in identify_sets\n    tx_id, tx = select(f\"TX_{source['bs_id']}\", source[\"bs_id\"], \"is_tx\")\n                ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/ipykernel_865/2704139640.py\", line 40, in select\n    raise ValueError(f\"Need one metadata match for {name}, original ID {original_id}; got {len(candidates)}.\")\nValueError: Need one metadata match for TX_3, original ID 3; got 0.\n"
+}

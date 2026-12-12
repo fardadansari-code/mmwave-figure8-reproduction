@@ -1,0 +1,38 @@
+{
+  "record_type": "AI_ASSISTED_ARCHIVING_DECISIONS",
+  "client_date": "2026-12-12",
+  "authorization": "User requested a GitHub repository preserving the first completed version before version-two work.",
+  "version": "1.0.0",
+  "decisions": [
+    {
+      "id": "ARCHIVE-01",
+      "decision": "Preserve the executed notebook as exact bytes, including actual outputs. Copy project sources and all 268 smaller Drive artifacts into a separate repository directory.",
+      "limit": "The active original notebook and original Google Drive files are not modified. No training or scientific changes performed."
+    },
+    {
+      "id": "ARCHIVE-02",
+      "decision": "Keep both large dataset ZIPs in private Google Drive, with versioned locations, saved checksum indexes and explicit mounted-Drive verification/copy instructions.",
+      "limit": "Their bytes are not included in Git or the release ZIP and were not locally rehashed. GitHub rejects ordinary Git blobs above 100 MiB; the original scenario also exceeds the 2 GiB release-asset limit. No Git LFS billing enabled."
+    },
+    {
+      "id": "ARCHIVE-03",
+      "decision": "Prepare private GitHub repository publication and annotated v1.0.0 baseline tag. Never label publication complete until remote readback.",
+      "limit": "GitHub authentication is an external prerequisite; local preparation is distinct from remote creation and release."
+    },
+    {
+      "id": "ARCHIVE-04",
+      "decision": "Use the transparent local Git identity AI-assisted archive <archive@localhost> when no user Git identity is configured.",
+      "limit": "This is an archival commit identity, not a claim about the user's name, email or paper authorship."
+    },
+    {
+      "id": "ARCHIVE-05",
+      "decision": "Exclude temporary signed download tickets, vendor/authoring directories, the stale package ZIP and supplied copyrighted PDF; retain paper citation/hash and all relevant provenance records.",
+      "limit": "No new code license or dataset redistribution permission is inferred. No private sharing settings are changed."
+    },
+    {
+      "id": "ARCHIVE-06",
+      "decision": "Record actual accuracy discrepancies and a version-two investigation backlog without modifying models, data or curves.",
+      "limit": "Numerical reproduction is not achieved; no exact future match is promised."
+    }
+  ]
+}

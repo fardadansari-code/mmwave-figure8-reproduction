@@ -1,0 +1,6 @@
+{
+  "record_type": "ACTUAL_RUNTIME_FAILURE",
+  "cell": "s2-deepmimo-install",
+  "mode": "environment",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_1075/420117587.py\", line 29, in <cell line: 0>\n    raise RuntimeError(f\"DeepMIMO 4.0.5 needs {text}; found {existing}. \"\n                       \"No automatic downgrade/repair is performed. Use a compatible image or review a targeted repair.\")\nRuntimeError: DeepMIMO 4.0.5 needs numpy>=1.19.5,<2.3; found 2.4.6. No automatic downgrade/repair is performed. Use a compatible image or review a targeted repair.\n"
+}

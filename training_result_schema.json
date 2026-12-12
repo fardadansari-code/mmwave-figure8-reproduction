@@ -1,0 +1,22 @@
+{
+  "record_type": "PLANNED_RESULT_FILE_CONTRACTS_NOT_EXPERIMENTAL_RESULTS",
+  "per_seed/epochs.csv": "One row per completed epoch: model, paired seed, initialization/split/order seeds, train/validation loss+accuracy+sample counts, validation top-k, LR, elapsed seconds, GPU peaks.",
+  "per_seed/epoch_test_diagnostics.csv": "Optional full-mode epoch test diagnostics only; separate from selection.",
+  "per_seed/final_test.json": "One selected fixed checkpoint held-out evaluation in full mode; reused on exact-match resume.",
+  "per_seed/run_summary.json": "Actual completion, selected validation epoch, seed identities, timing scope and artifact paths.",
+  "checkpoint/last.pt": "Canonical model, optimizer, scheduler, RNG, best state, metadata and full epoch history; saved atomically each complete epoch.",
+  "checkpoint/best_validation.pt": "Derived validation-selected model state; last.pt contains its canonical recovery state.",
+  "all_epoch_metrics.csv": "All completed architectures/seeds, training and validation only.",
+  "per_epoch_seed_summary.csv": "Per-model/epoch/split/metric mean, sample std(ddof1), Student-t CI and seed count.",
+  "all_epoch_test_diagnostics.csv": "Separate optional diagnostic test histories, used_for_selection=False.",
+  "epoch_test_diagnostic_seed_summary.csv": "Separate optional diagnostic curve accuracy across seeds.",
+  "final_test_per_seed.csv": "Actual per-seed final held-out CE, top1/top-k, selected epoch and policy.",
+  "final_test_seed_summary.csv": "Mean/sample SD/t CI for actual full-run final test loss/accuracy.",
+  "locked_protocol_and_plan.json": "Immutable data/model/training protocol plus mode/seed/epoch plan.",
+  "invocation_*.json": "Actual runtime/environment, all effective configs, source artifact path and preflight evidence.",
+  "experiment_manifest.json": "Written only after every planned job completes; smoke/full and Stage7 eligibility explicit.",
+  "accuracy_definition": "Overall top1 exact clean beam-label classification; Python labels0..63, prediction from raw logits.",
+  "paper_figure8_curve_split": "Unresolved in caption/discussion; validation is primary here, epoch-test diagnostic is optional predeclared interpretation.",
+  "uncertainty_scope": "Across paired initialization seeds on one fixed split; default fixed batch order. Not population/spatial uncertainty.",
+  "checkpoint_resume_scope": "Complete epoch boundaries; partial epoch replay; exact protocol/data/initialization/runtime identity required."
+}

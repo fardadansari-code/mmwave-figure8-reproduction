@@ -1,0 +1,32 @@
+{
+  "packages": {
+    "deepmimo_distribution": "DeepMIMO",
+    "deepmimo_module": "deepmimo",
+    "deepmimo_version": "4.0.5",
+    "allow_deepmimo_install": true,
+    "wheelhouse_dir": null,
+    "torch_install_spec": null,
+    "torch_index_url": null,
+    "command_timeout_seconds": 180
+  },
+  "paths": {
+    "input_root": "/content/figure8/input",
+    "dataset_dir": null,
+    "output_root": "/content/figure8/working",
+    "output_subdirs": {
+      "models": "models",
+      "figures": "figures",
+      "results": "results",
+      "logs": "logs",
+      "cache": "cache"
+    }
+  },
+  "runtime": {
+    "seed": 42,
+    "require_cuda": true,
+    "device_index": 0,
+    "deterministic_algorithms": true,
+    "allow_tf32": false,
+    "cublas_workspace_config": ":4096:8"
+  }
+}

@@ -1,0 +1,4 @@
+model,trainable_parameters,dominant_MACs_per_sample,dominant_2MAC_FLOPs_per_sample,evidence,counting_convention
+cnn,896,2944,5888,ANALYTICAL_DERIVATION_FROM_SAVED_EFFECTIVE_ARCHITECTURE,"Conv/Linear/QK/AV only: one multiply plus one accumulation counted as 2 FLOPs per MAC; bias, normalization, activation, softmax, pooling, residual/fusion and validation costs excluded and separately disclosed"
+transformer,1144,5504,11008,ANALYTICAL_DERIVATION_FROM_SAVED_EFFECTIVE_ARCHITECTURE,"Conv/Linear/QK/AV only: one multiply plus one accumulation counted as 2 FLOPs per MAC; bias, normalization, activation, softmax, pooling, residual/fusion and validation costs excluded and separately disclosed"
+jct,1434,7120,14240,ANALYTICAL_DERIVATION_FROM_SAVED_EFFECTIVE_ARCHITECTURE,"Conv/Linear/QK/AV only: one multiply plus one accumulation counted as 2 FLOPs per MAC; bias, normalization, activation, softmax, pooling, residual/fusion and validation costs excluded and separately disclosed"

@@ -1,0 +1,31 @@
+{
+  "record_type": "LOCAL_FIXTURE_AND_STATIC_VERIFICATION",
+  "client_date": "2026-12-10",
+  "status": "PASS",
+  "checks": [
+    "Python portions of all notebook code cells compile; user IPython installation magic excluded; no runtime execution implied.",
+    "Only two approved runtime cell sources changed; every original output, other cell and cell metadata preserved.",
+    "Metadata fixture resolves TX_3 to set 2 while preserving independent original ID 6; RX check retained.",
+    "Wrong frequency, wrong TX name/role, duplicate name and wrong RX original ID rejected.",
+    "Pinned official position-file helper used on a deterministic geometry fixture; correct position accepted, wrong/nonfinite positions rejected.",
+    "Complete existing-layout fixture reused without any download call.",
+    "S3.4 retry creates independent evidence directory, preserving the first attempt and RUN_ID."
+  ],
+  "user_reported_runtime_evidence": {
+    "tx_name": "TX_3",
+    "set_id": 2,
+    "id_orig": 6,
+    "position_m": [
+      235.504,
+      489.504,
+      6.0
+    ],
+    "position_check": "PASS"
+  },
+  "limitations": [
+    "No local original scenario data loaded.",
+    "No real channels, labels, training or accuracy generated.",
+    "Actual S3.4 loading and subsequent dataset generation require user execution."
+  ],
+  "notebook_sha256": "9149cc8279eda51ee1ac4e4077e99461b915fd9d7d528a6f2b13017140af29cb"
+}

@@ -1,0 +1,129 @@
+{
+  "protocol": {
+    "engine": "figure8_training_v1",
+    "architecture": {
+      "branch": 1,
+      "input_channels": 1,
+      "input_length": 16,
+      "classes": 64,
+      "width": 8,
+      "heads": 4,
+      "stem": {
+        "kernel": 3,
+        "stride": 1,
+        "padding": 1,
+        "pool_kernel": 2,
+        "pool_stride": 2
+      },
+      "local": {
+        "kernel": 3,
+        "stride": 1,
+        "padding": 1,
+        "activation": "identity"
+      },
+      "post": {
+        "kernel": 1,
+        "stride": 1,
+        "padding": 0,
+        "activation": "identity"
+      },
+      "transformer": {
+        "mlp_ratio": 1,
+        "residual_layout": "figure2_single_norm",
+        "positional_encoding": "none",
+        "dropout": 0.0,
+        "gelu_approximate": "none"
+      },
+      "gate": {
+        "expansion_ratio": 1,
+        "ordering": [
+          "cnn",
+          "transformer"
+        ]
+      },
+      "layers": {
+        "conv_bias": true,
+        "linear_bias": true,
+        "batchnorm_eps": 1e-05,
+        "batchnorm_momentum": 0.1,
+        "batchnorm_affine": true,
+        "batchnorm_track_running_stats": true,
+        "layernorm_eps": 1e-05,
+        "layernorm_affine": true
+      }
+    },
+    "initialization_policy": "pytorch_defaults_with_matched_ablation_components",
+    "dataset": {
+      "dataset_id": "36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c",
+      "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+      "split_seed": 42,
+      "input_sha256": "c6f5a51f5aab7e6a77f9647adefa2fabb1c39b9e248231c97664f6e3cbde8750",
+      "label_sha256": "b69f877b071e8e447b13a5e9e9a0c507967aaad980703d9161ac9bcce7b87809",
+      "normalizer": {
+        "mode": "per_sample_max",
+        "fit_subset": "train_only",
+        "training_samples": 341794
+      },
+      "loader_settings": {
+        "batch_size": 32,
+        "num_workers": 0,
+        "pin_memory": true
+      },
+      "scenario": "o1b_28",
+      "physical_bs": 3
+    },
+    "optimizer": {
+      "name": "SGD",
+      "learning_rate": 0.001,
+      "momentum": 0.0,
+      "dampening": 0.0,
+      "weight_decay": 0.0,
+      "nesterov": false,
+      "foreach": false
+    },
+    "scheduler": {
+      "name": "none",
+      "step_size": 10,
+      "gamma": 0.1
+    },
+    "loss": {
+      "name": "cross_entropy",
+      "label_smoothing": 0.0
+    },
+    "batch_size": 32,
+    "reproducibility": {
+      "shuffle_policy": "fixed_across_seeds",
+      "order_seed": 31415,
+      "split_policy": "reuse_saved_stage3_split"
+    },
+    "evaluation": {
+      "selection_metric": "validation_accuracy",
+      "test_checkpoint": "best_validation",
+      "record_epoch_test_diagnostics": false,
+      "top_k": [
+        1,
+        3,
+        5
+      ],
+      "confidence_level": 0.95
+    },
+    "numerics": {
+      "amp": false,
+      "gradient_clip_norm": null,
+      "finite_check_every_batch": true
+    }
+  },
+  "plan": {
+    "mode": "pilot",
+    "models": [
+      "cnn",
+      "transformer",
+      "jct"
+    ],
+    "seeds": [
+      42
+    ],
+    "epochs": 3,
+    "batch_caps": null
+  }
+}

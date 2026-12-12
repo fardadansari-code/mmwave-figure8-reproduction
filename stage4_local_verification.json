@@ -1,0 +1,221 @@
+{
+  "scope": "Stage 4 communication mathematics and deterministic artificial-vector unit tests only",
+  "local_python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+  "numpy_version": "2.5.4",
+  "deepmimo_version": "0.2.9",
+  "notebook_sha256": "62fb02cea5a8f56e957189c81f64efeff8744a3a123f4f9a0d64f2c8224eb5c8",
+  "paper_sha256": "8aa676b36dfa3d99b6d489fa0c517b6f078a1f8f03cd3ae545e86d37510aa68e",
+  "source_location": "Original PDF page 3, printed p. 9437, visually reviewed Eqs. (1)-(6)",
+  "checks_executed": {
+    "official_notebook_schema_all_python_cells_compile": "PASS",
+    "all_20_approved_stage2_stage3_code_cells_unchanged": "PASS",
+    "delivered_outputs_empty_and_cell_ids_unique": "PASS",
+    "stage3_canonical_math_helpers_not_redefined": "PASS",
+    "all_ten_stage4_code_cells_executed_locally": "PASS",
+    "all_ten_mathematical_check_groups": "PASS",
+    "optional_pinned_native_coordinate_comparison": "PASS",
+    "eight_additional_invalid_input_guards": "PASS",
+    "mathematical_report_written_and_roundtripped": "PASS",
+    "six_labeled_math_blocks_and_no_corrupt_markdown_control_characters": "PASS",
+    "no_stage5_cells": "PASS"
+  },
+  "mathematical_results": {
+    "record_type": "ARTIFICIAL_MATHEMATICAL_UNIT_TESTS_ONLY",
+    "source": "Supplied Wang et al. PDF, printed p. 9437, Eqs. (1)\u2013(6)",
+    "status": "DETERMINISTIC_CORE_MATH_CHECKS_PASSED",
+    "native_coordinate_comparison": "PASS",
+    "tests": {
+      "eq2_steering_phase_units_and_norm": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "shape": [
+          4,
+          4
+        ],
+        "wavelength_at_28ghz_m": 0.0107068735,
+        "half_wavelength_m": 0.00535343675,
+        "unit_norm_max_error": 0.0
+      },
+      "eq1_complex_los_nlos_and_cancellation": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "channel_shape": [
+          4,
+          1
+        ],
+        "channel_real": [
+          1.0,
+          0.9999999999999999,
+          1.0,
+          0.9999999999999998
+        ],
+        "channel_imaginary": [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "fixture_normalizer_interpretation": "l_u=L_u=2 explicitly supplied for this test only",
+        "missing_normalizer_rejected": true
+      },
+      "eq3_hermitian_vs_transpose": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "hermitian_response": {
+          "real": 0.0,
+          "imaginary": 0.7071067811865475
+        },
+        "incorrect_transpose_response": {
+          "real": 1.414213562373095,
+          "imaginary": 2.1213203435596424
+        },
+        "clean_gain": 0.4999999999999999
+      },
+      "eq3_received_signal_power_and_noise_scaling": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "explicit_signal": {
+          "real": -1.164213562373095,
+          "imaginary": -0.5
+        },
+        "explicit_signal_power": 1.605393218813452,
+        "noiseless_power": 1.9999999999999996,
+        "controlled_x1_noise_power": 0.8982864376269049,
+        "seeded_noise_replay": true
+      },
+      "eq4_codebook_reuses_stage3_and_matches_eq2": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "fixture_shape": [
+          4,
+          4
+        ],
+        "primary_shape": [
+          64,
+          64
+        ],
+        "primary_norm_max_error": 0.0
+      },
+      "eq5_midpoint_angles_and_indexing": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "four_beam_angles_deg": [
+          -67.5,
+          -22.5,
+          22.5,
+          67.5
+        ],
+        "assumed_span_deg": 180.0,
+        "max_off_diagonal_gram_magnitude": 0.8625237894131706,
+        "interpretation": "Printed uniform-angle equations; orthogonality not assumed"
+      },
+      "eq6_matched_gain_bound_and_optimal_beam": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "python_index": 2,
+        "paper_index": 3,
+        "maximum_clean_gain": 4.0,
+        "channel_energy": 4.0,
+        "incorrect_no_conjugation_index": 1,
+        "exact_tie_lowest_index": true,
+        "zero_channel_rejected": true
+      },
+      "paper_python_beam_and_row_index_conversions": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "beam_endpoints_python": [
+          0,
+          63
+        ],
+        "beam_endpoints_paper": [
+          1,
+          64
+        ],
+        "paper_rows": [
+          1,
+          2751
+        ],
+        "python_rows": [
+          0,
+          2750
+        ]
+      },
+      "coordinate_direction_cosine_and_native_array_convention": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "native_comparison": "PASS",
+        "native_max_error": 0.0,
+        "effective_angles_deg": [
+          -59.99999999999999,
+          0.0,
+          33.825844970569705,
+          48.59037789072916
+        ],
+        "declared_primary_bs_rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orientation_scope": "Unrotated native-frame mathematical fixtures; real rays and alternative rotations not certified"
+      },
+      "branch1_power_pooling_not_complex_amplitude_pooling": {
+        "status": "PASS",
+        "evidence_type": "ARTIFICIAL_MATH_FIXTURE_ONLY",
+        "measured_powers": 64,
+        "neural_features": 16,
+        "first_mean": 2.5,
+        "last_mean": 62.5,
+        "cancellation_fixture_mean_power": 1.0,
+        "cancellation_fixture_power_of_mean": 0.0
+      }
+    },
+    "test_configuration": {
+      "atol": 1e-12,
+      "rtol": 1e-10,
+      "noise_seed": 2026,
+      "write_report": true,
+      "report_dir": "C:\\Users\\suuser\\Documents\\Mahcine Learning for Communication\\Assignements\\Term Project\\tmp\\stage4\\math_run_outputs"
+    },
+    "stage3_consistency": "No mathematical inconsistency found under the declared positive-phase h convention; approved code unchanged",
+    "unresolved_paper_notation": "Eq. (1) prints undefined lowercase l_u; reference function requires an explicit value",
+    "pending": [
+      "Original legacy O1_28B archive availability and metadata/header validation",
+      "Real-ray channel reconstruction and physical coordinate verification",
+      "Actual dataset labels, powers, LOS/NLOS counts and split checks",
+      "Kaggle/GPU execution and experimental results"
+    ],
+    "not_claimed": "DeepMIMO sample generation, dataset verification, trained-model accuracy or Figure 8 reproduction"
+  },
+  "approved_code_cell_hashes": {
+    "s2-config": "1bf2fa9b504cc4e83ee334910fe43a4116ca634f07fa53dfb1f2da07b55d5f3f",
+    "s2-inventory": "8847c7c8ff1cf0795045634d53ceeb3bd993bcc28d4d474b78b3b5caaece828b",
+    "s2-torch-policy": "5756811e526283e60bfc4feb11f318a8e9b1641a76d2d64524c61458597424fb",
+    "s2-deepmimo-install": "c7743d88064bbc37e7a283b521be21158e61a7837cd2bf5ab113ea229f6a1d78",
+    "s2-imports": "396fe97f826b6989081ba817a323834116ff54c025da365d954d6f54e2f83e6b",
+    "s2-paths": "6b40f31abf8ba637ae3b3193c223e1df0c7f8a37b535c57cb3e592f4cb58c734",
+    "s2-seeds": "3bc7528053e4f3617656cb8cab11cb9306df8e8d793ec2b8ec67eee442443e1f",
+    "s2-gpu": "4335a23d27f4786859a971cbbfded889a715bcf70f80dc1aeedd82ef1854687a",
+    "s2-report": "3332889c06973fc82737768d97b68cfe983ff78f21ca442ae800faddbb690af0",
+    "s3-config": "97230b4b5c7d03e41c4db517fbca9101b05c26ac1db40d7f5a6efaff4b622f40",
+    "s3-math": "4baf4d3050d9a933d8158903645024004c6f8485450b68d4c2da63b87159d245",
+    "s3-reader": "72a3cce497f5150af7e34e0cc4bba50aee0f21e6ad9d3f00b6d0858afa53bbe4",
+    "s3-source": "f9cdf0af6f0d701216022df30292816b3ce6f719f122ce29c7bbf4cbc44ba6ca",
+    "s3-generation": "4051cf3e0c5112c23a6a812faa8b96c713603e874038046080bb95ed18019bf4",
+    "s3-preprocessing-definitions": "c63ce1c920c6f34985cbe5d458fbe7c418d9a99e4eadd5924506223e4d2e923e",
+    "s3-preprocessing": "71ae2eeb4dde771f392cfca9643f30984fe014b154a662bae8548d8b533e9596",
+    "s3-verification": "e62443cd6cf5ecea2ce50ffaa293ab51c2f599ed58447258715b4a8f7ca49aee",
+    "s3-plots": "76a7635d9d7e9df2f408cf2be52bd00cf8bdb1aca28a7e89022b641bc50b56db",
+    "s3-loaders": "8a221954911209a0bc2d4936a950af33f8cf8835cf11a0bf8c64e44bfce1cb18",
+    "s3-manifest": "7cb462e0bd42664449ac7bd728a4f4dbbeb2089ca9ef3943a0edcdbb275a9217"
+  },
+  "consistency_finding": "No mathematical inconsistency found under the previously declared h/coordinate convention. No approved code changes requested or made.",
+  "not_executed": [
+    "Loading original DeepMIMO O1_28B MAT files or authenticating original archive equivalence",
+    "Native channel reconstruction from real ray records, actual dataset statistics, labels, LOS fractions or sample plots",
+    "Kaggle/PyTorch/CUDA execution or model training",
+    "Complete original-scenario archive download or adoption of the v4 release"
+  ],
+  "fixture_disclosure": "All artificial channels/vectors in Stage 4 are unit tests only and are not exported as dataset samples, training data or experimental results.",
+  "stage3_approval": "CONDITIONAL_LEGACY_DATASET_AVAILABILITY_UNRESOLVED",
+  "stage5_status": "AWAITING_EXPLICIT_USER_APPROVAL"
+}

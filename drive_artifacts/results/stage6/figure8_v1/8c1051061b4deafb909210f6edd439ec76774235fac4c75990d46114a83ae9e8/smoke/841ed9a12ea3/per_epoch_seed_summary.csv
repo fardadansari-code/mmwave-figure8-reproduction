@@ -1,0 +1,13 @@
+experiment_id,mode,model,epoch,split,metric,n,mean,sample_std,ci_lower,ci_upper,confidence
+figure8_v1_8c1051061b4d_841ed9a12ea3,smoke,cnn,1,training_online,loss,1,4.250028133392334,,,,0.95
+figure8_v1_8c1051061b4d_841ed9a12ea3,smoke,cnn,1,training_online,accuracy,1,0.0,,,,0.95
+figure8_v1_8c1051061b4d_841ed9a12ea3,smoke,cnn,1,validation,loss,1,4.210856676101685,,,,0.95
+figure8_v1_8c1051061b4d_841ed9a12ea3,smoke,cnn,1,validation,accuracy,1,0.046875,,,,0.95
+figure8_v1_8c1051061b4d_841ed9a12ea3,smoke,transformer,1,training_online,loss,1,4.2726781368255615,,,,0.95
+figure8_v1_8c1051061b4d_841ed9a12ea3,smoke,transformer,1,training_online,accuracy,1,0.0,,,,0.95
+figure8_v1_8c1051061b4d_841ed9a12ea3,smoke,transformer,1,validation,loss,1,4.197101831436157,,,,0.95
+figure8_v1_8c1051061b4d_841ed9a12ea3,smoke,transformer,1,validation,accuracy,1,0.046875,,,,0.95
+figure8_v1_8c1051061b4d_841ed9a12ea3,smoke,jct,1,training_online,loss,1,4.258646011352539,,,,0.95
+figure8_v1_8c1051061b4d_841ed9a12ea3,smoke,jct,1,training_online,accuracy,1,0.0,,,,0.95
+figure8_v1_8c1051061b4d_841ed9a12ea3,smoke,jct,1,validation,loss,1,4.204333305358887,,,,0.95
+figure8_v1_8c1051061b4d_841ed9a12ea3,smoke,jct,1,validation,accuracy,1,0.046875,,,,0.95

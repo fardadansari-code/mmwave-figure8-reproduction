@@ -1,0 +1,11 @@
+{
+  "status": "PASS_TINY_STORAGE_CONTROL_FIXTURES_ONLY",
+  "checks": {
+    "versioned_archive_copy_CRC_hash_safe_restore_and_reuse": "PASS",
+    "writable_reverification_reports_do_not_change_sealed_cache": "PASS",
+    "modified_cache_bad_hash_and_zip_slip_rejected": "PASS",
+    "training_arm_chunk_size_and_single_seed_pilot_guards": "PASS",
+    "prepared_cache_key_ignores_paths_chunks_but_tracks_scientific_preprocessing": "PASS"
+  },
+  "scope": "No Google Drive mount, actual data archive, GPU, training, test evaluation or measured Colab resources tested."
+}

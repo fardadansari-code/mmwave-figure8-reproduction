@@ -1,0 +1,49 @@
+{
+  "scope": "Stage 2 only; no Kaggle or CUDA execution by assistant",
+  "local_python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+  "local_platform": "Windows-11-10.0.26300-SP0",
+  "local_torch": null,
+  "checks_executed": {
+    "official_nbformat_v4_5_schema_validation": "PASS",
+    "all_nine_python_cells_compile": "PASS",
+    "unique_ids_and_empty_execution_outputs": "PASS",
+    "markdown_contract_for_every_code_cell": "PASS",
+    "no_deepmimo_generation_or_default_parameter_calls": "PASS",
+    "config_and_inventory_cells_executed_locally": "PASS",
+    "missing_torch_guard": "PASS",
+    "config_override_and_unknown_key_guard": "PASS",
+    "directory_creation_and_write_probes": "PASS",
+    "input_output_overlap_and_path_escape_guards": "PASS",
+    "deepmimo_wheel_sha256_matches_pypi": "PASS",
+    "deepmimo_0_2_9_import_and_callable_api_surface": "PASS",
+    "deepmimo_declared_dependencies_satisfied_locally": "PASS",
+    "external_config_matches_kaggle_defaults": "PASS",
+    "revised_workflow_and_no_intermediate_kaggle_gate": "PASS",
+    "numpy_reference_for_smoke_product_and_finite_difference_gradient": "PASS"
+  },
+  "not_executed": [
+    "Any Kaggle cell execution or verification of Kaggle versions",
+    "PyTorch installation/import, seed replay, CUDA arithmetic/autograd, GPU RNG replay",
+    "Full notebook execution in its target Kaggle runtime",
+    "DeepMIMO installation via pip in Kaggle (local wheel extracted only for import validation)",
+    "Notebook final report cell with a real torch/GPU runtime",
+    "Dataset download/loading, channel generation, labels, models, training, or Figure 8 reproduction"
+  ],
+  "deepmimo_wheel_sha256": "b4fd35dcdc0cfc49d5de4d1dfcbe5749036baf642d150947e0d8a8e88da22d46",
+  "local_validation_tools": [
+    {
+      "distribution": "fastjsonschema",
+      "version": "2.21.2",
+      "sha256": "1c797122d0a86c5cace2e54bf4e819c36223b552017172f32c5c024a6b77e463",
+      "scope": "workspace-local validation dependency; not a notebook requirement"
+    },
+    {
+      "distribution": "tqdm",
+      "version": "4.67.1",
+      "sha256": "26445eca388f82e72884e0d580d5464cd801a3ea01e63e5601bdff9ba6a48de2",
+      "scope": "workspace-local validation dependency; not a notebook requirement"
+    }
+  ],
+  "stage3": "WAITING_FOR_EXPLICIT_IMPLEMENTATION_APPROVAL_ONLY",
+  "kaggle_execution_timing": "AFTER_ALL_IMPLEMENTATION_STAGES_ARE_COMPLETE"
+}

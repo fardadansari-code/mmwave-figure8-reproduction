@@ -1,0 +1,120 @@
+{
+  "status": "COMPLETE",
+  "record_type": "REAL_DATA_TRAINING_EXPERIMENT",
+  "experiment_id": "figure8_v1_8c1051061b4d_841ed9a12ea3",
+  "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+  "execution_mode": "smoke",
+  "plan": {
+    "mode": "smoke",
+    "models": [
+      "cnn",
+      "transformer",
+      "jct"
+    ],
+    "seeds": [
+      42
+    ],
+    "epochs": 1,
+    "batch_caps": {
+      "train": 2,
+      "validation": 2
+    }
+  },
+  "runs": [
+    {
+      "status": "COMPLETE",
+      "execution_mode": "smoke",
+      "model": "cnn",
+      "seed": 42,
+      "initialization_seed": 42,
+      "initial_state_hash": "05adf54640dc56bea4e34e70ccf756fc57375fb4a8ebb0e10b4ac36b8c8b3c4d",
+      "split_seed": 42,
+      "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+      "epochs_completed": 1,
+      "best_validation_epoch": 1,
+      "selected_test_epoch": null,
+      "test_status": "NOT_RUN_NON_FULL_MODE_PROTECTS_TEST_HOLDOUT",
+      "final_test": null,
+      "figure8_eligible_full_run": false,
+      "cumulative_epoch_seconds_excluding_checkpoint_io": 1.941599559999304,
+      "current_invocation_wall_seconds": 2.052411274999031,
+      "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+      "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/smoke/841ed9a12ea3/cnn/seed_42",
+      "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/smoke/841ed9a12ea3/cnn/seed_42"
+    },
+    {
+      "status": "COMPLETE",
+      "execution_mode": "smoke",
+      "model": "transformer",
+      "seed": 42,
+      "initialization_seed": 42,
+      "initial_state_hash": "01961d70a13cfb55b7d5ae7c3ce49c59977d7b50f292d43b9af253699364030a",
+      "split_seed": 42,
+      "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+      "epochs_completed": 1,
+      "best_validation_epoch": 1,
+      "selected_test_epoch": null,
+      "test_status": "NOT_RUN_NON_FULL_MODE_PROTECTS_TEST_HOLDOUT",
+      "final_test": null,
+      "figure8_eligible_full_run": false,
+      "cumulative_epoch_seconds_excluding_checkpoint_io": 0.06048088900024595,
+      "current_invocation_wall_seconds": 0.13308485099878453,
+      "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+      "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/smoke/841ed9a12ea3/transformer/seed_42",
+      "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/smoke/841ed9a12ea3/transformer/seed_42"
+    },
+    {
+      "status": "COMPLETE",
+      "execution_mode": "smoke",
+      "model": "jct",
+      "seed": 42,
+      "initialization_seed": 42,
+      "initial_state_hash": "a8bfbc3c39ff20bd3a080c1dfa49b3ad1fbf56613e8bf7d4daccb4303b7893ba",
+      "split_seed": 42,
+      "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+      "epochs_completed": 1,
+      "best_validation_epoch": 1,
+      "selected_test_epoch": null,
+      "test_status": "NOT_RUN_NON_FULL_MODE_PROTECTS_TEST_HOLDOUT",
+      "final_test": null,
+      "figure8_eligible_full_run": false,
+      "cumulative_epoch_seconds_excluding_checkpoint_io": 0.06350827700043737,
+      "current_invocation_wall_seconds": 0.1394512830011081,
+      "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+      "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/smoke/841ed9a12ea3/jct/seed_42",
+      "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/smoke/841ed9a12ea3/jct/seed_42"
+    }
+  ],
+  "dataset": {
+    "dataset_id": "36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c",
+    "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+    "split_seed": 42,
+    "input_sha256": "c6f5a51f5aab7e6a77f9647adefa2fabb1c39b9e248231c97664f6e3cbde8750",
+    "label_sha256": "b69f877b071e8e447b13a5e9e9a0c507967aaad980703d9161ac9bcce7b87809",
+    "normalizer": {
+      "mode": "per_sample_max",
+      "fit_subset": "train_only",
+      "training_samples": 341794
+    },
+    "loader_settings": {
+      "batch_size": 32,
+      "num_workers": 0,
+      "pin_memory": true
+    },
+    "scenario": "o1b_28",
+    "physical_bs": 3
+  },
+  "aggregation": {
+    "per_epoch_rows": 12,
+    "final_seed_rows": 0,
+    "diagnostic_rows": 0
+  },
+  "result_root": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/smoke/841ed9a12ea3",
+  "checkpoint_root": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/smoke/841ed9a12ea3",
+  "figure8_eligible_full_experiment": false,
+  "paper_figure8_curve_split": "NOT_EXPLICITLY_IDENTIFIED_BY_FIGURE8_CAPTION_OR_DISCUSSION",
+  "checkpoint_selection": "VALIDATION_ONLY",
+  "epoch_test_diagnostics_enabled": false,
+  "seed_uncertainty_scope": "Fixed saved split; initialization varies, batch order fixed across seeds by default. CI is conditional across seeds, not population/spatial uncertainty.",
+  "reproduction_status": "NOT_ESTABLISHED_PENDING_ACTUAL_EXPERIMENTAL_COMPARISON"
+}

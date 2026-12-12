@@ -1,0 +1,351 @@
+--- s2-config_approved
++++ s2-config_colab
+@@ -6,8 +6,8 @@
+ from pathlib import Path
+ from uuid import uuid4
+ 
+-CONFIG_JSON_PATH = None  # Example: "/kaggle/input/my-config/experiment_config.json"
+-_on_kaggle = Path("/kaggle/working").is_dir()
++CONFIG_JSON_PATH = None  # Example: "/content/drive/MyDrive/mmwave_figure8/package/experiment_config.json"
++_on_colab = T8_ON_COLAB
+ CFG = {
+     "packages": {
+         "deepmimo_distribution": "DeepMIMO",
+@@ -20,9 +20,9 @@
+         "command_timeout_seconds": 180,
+     },
+     "paths": {
+-        "input_root": "/kaggle/input" if _on_kaggle else "./data",
++        "input_root": "/content/figure8/input" if _on_colab else "./data",
+         "dataset_dir": None,
+-        "output_root": "/kaggle/working/figure8" if _on_kaggle else "./figure8_outputs",
++        "output_root": "/content/figure8/working" if _on_colab else "./figure8_outputs",
+         "output_subdirs": {
+             "models": "models", "figures": "figures", "results": "results",
+             "logs": "logs", "cache": "cache",
+
+--- s2-torch-policy_approved
++++ s2-torch-policy_colab
+@@ -6,7 +6,7 @@
+     print("Keeping installed PyTorch:", torch.__version__)
+ elif BEFORE_VERSIONS["torch"] is not None:
+     raise RuntimeError(
+-        "An installed torch failed to import. Restart/recreate the Kaggle GPU session; "
++        "An installed torch failed to import. Restart/recreate the Colab GPU session; "
+         "this notebook will not overwrite a broken loaded stack. Details: "
+         + inventory["torch_import_error"]
+     )
+@@ -15,7 +15,7 @@
+     index = CFG["packages"]["torch_index_url"]
+     if not spec or not index:
+         raise RuntimeError(
+-            "PyTorch is absent. Prefer a fresh Kaggle GPU image. Alternatively configure "
++            "PyTorch is absent. Prefer a fresh Colab GPU image. Alternatively configure "
+             "an exact torch_install_spec and official torch_index_url after reviewing Cell 2."
+         )
+     if not re.fullmatch(r"torch==[0-9][A-Za-z0-9.+]*", spec):
+
+--- s2-deepmimo-install_approved
++++ s2-deepmimo-install_colab
+@@ -4,7 +4,7 @@
+ }
+ for distribution, module_name in PREREQUISITE_MODULES.items():
+     if package_version(distribution) is None:
+-        raise RuntimeError(f"Missing prerequisite {distribution}; use a complete Kaggle image.")
++        raise RuntimeError(f"Missing prerequisite {distribution}; use a complete Colab image.")
+     try:
+         importlib.import_module(module_name)
+     except Exception as exc:
+@@ -17,7 +17,7 @@
+ if (distribution, module_name, package_cfg["deepmimo_version"]) != ("DeepMIMO", "deepmimo", "4.0.5"):
+     raise ValueError("This adapter targets the approved DeepMIMO==4.0.5 API.")
+ if sys.version_info < (3, 11):
+-    raise RuntimeError("DeepMIMO 4.0.5 requires Python >=3.11. Select a compatible Kaggle image.")
++    raise RuntimeError("DeepMIMO 4.0.5 requires Python >=3.11. Select a compatible Colab image.")
+ from packaging.requirements import Requirement
+ # Check the exact wheel's declared requirements BEFORE installing with --no-deps.
+ for text in ["numpy>=1.19.5,<2.3", "scipy>=1.6.2", "matplotlib>=3.8.2", "tqdm>=4.59.0", "requests"]:
+
+--- s2-gpu_approved
++++ s2-gpu_colab
+@@ -9,7 +9,7 @@
+     })
+ print("Visible devices:", json.dumps(gpu_devices, indent=2))
+ if CFG["runtime"]["require_cuda"] and not cuda_available:
+-    raise RuntimeError("CUDA unavailable. Enable a Kaggle GPU accelerator and restart the session.")
++    raise RuntimeError("CUDA unavailable. Enable a Colab GPU accelerator and restart the session.")
+ device_index = CFG["runtime"]["device_index"]
+ if cuda_available and device_index >= torch.cuda.device_count():
+     raise ValueError(f"device_index={device_index} exceeds the visible GPU count.")
+
+--- s2-report_approved
++++ s2-report_colab
+@@ -16,7 +16,7 @@
+ gpu_passed = DEVICE.type == "cuda" and device_report["gpu_seed_replay"] == "PASS"
+ summary = {
+     "run_id": RUN_ID,
+-    "execution_location": "KAGGLE" if _on_kaggle else "OTHER_RUNTIME",
++    "execution_location": "COLAB" if _on_colab else "OTHER_RUNTIME",
+     "environment_status": ("GPU_ENVIRONMENT_CHECKS_PASSED" if gpu_passed
+                            else "CPU_DIAGNOSTIC_ONLY"),
+     "dependency_status": dependency_status,
+@@ -25,7 +25,7 @@
+     "cuda_build": torch.version.cuda, "selected_device": str(DEVICE),
+     "deepmimo": f"{distribution}=={package_version(distribution)}",
+     "dataset_status": dataset_status,
+-    "execution_workflow": "KAGGLE_EXECUTION_AFTER_ALL_IMPLEMENTATION_STAGES",
++    "execution_workflow": "COLAB_EXECUTION_AFTER_ALL_IMPLEMENTATION_STAGES",
+     "run_log_dir": str(RUN_LOG_DIR),
+ }
+ report = {
+@@ -42,7 +42,7 @@
+     {"id": "S2-01", "decision": "User-approved official DeepMIMO 4.0.5 wheel", "value": requested_version,
+      "source": "Implementation decision; paper does not specify generator version"},
+     {"id": "S2-02", "decision": "Preserve preinstalled scientific/GPU stack; DeepMIMO --no-deps",
+-     "source": "Implementation decision for Kaggle compatibility"},
++     "source": "Implementation decision for Colab compatibility"},
+     {"id": "S2-03", "decision": "Configurable seed and deterministic/TF32 policy",
+      "value": CFG["runtime"], "source": "Implementation decision; not paper settings"},
+     {"id": "S2-04", "decision": "No authors' beam-prediction implementation consulted",
+
+--- s3-reader_approved
++++ s3-reader_colab
+@@ -135,7 +135,7 @@
+         reason = "HTTP 429 / server quota" if rate_limited else "network, archive, or incomplete download"
+         raise RuntimeError(
+             f"Official download failed ({reason}). See scenario_download.log. No automatic retry. "
+-            "For quota errors wait for the service limit to reset; otherwise check Kaggle Internet/disk. "
++            "For quota errors wait for the service limit to reset; otherwise check Colab Internet/disk. "
+             "You may attach a complete official o1b_28 copy and set source.scenario_dir. "
+             f"Inspect partial files at {attempt}; they are never treated as complete.")
+     scenario_layout(folder, source, api)
+
+--- s3-source_approved
++++ s3-source_colab
+@@ -6,6 +6,8 @@
+ S3_RUN_DIR.mkdir(parents=True, exist_ok=False)
+ SCENARIO_DIR, ACQUISITION = acquire_scenario(S3CFG, CFG, dm, DIRS["cache"], S3_RUN_DIR)
+ SOURCE_FILES, PARAMS_JSON, TX_SET_ID, RX_SET_ID, SOURCE_METADATA = scenario_layout(SCENARIO_DIR, S3CFG["source"], dm)
++t8_persist_scenario()  # Preserve the official extraction before RAM-intensive loading.
++
+ dm.config.set("scenarios_folder", str(SCENARIO_DIR.parent))
+ dm.config.set("use_gpu", False)  # 4.0.5 channel generator is NumPy/CPU; PyTorch uses DEVICE later.
+ 
+@@ -34,6 +36,7 @@
+ del source_power, source_positions
+ cap = S3CFG["channel"]["max_paths"]
+ EFFECTIVE_MAX_PATHS = AVAILABLE_PATH_COLUMNS if cap is None else min(cap, AVAILABLE_PATH_COLUMNS)
++t8_source_memory_advisory()  # Actual source-shape advisory before full official load.
+ LOAD_PARAMETERS = {"compat_v3": False, "tx_sets": {TX_SET_ID: [0]},
+                    "rx_sets": {RX_SET_ID: SELECTED_STORAGE_IDS},
+                    "max_paths": EFFECTIVE_MAX_PATHS, "matrices": RAY_MATRICES}
+
+--- s3-loaders_approved
++++ s3-loaders_colab
+@@ -23,8 +23,9 @@
+         y = torch.tensor(int(self.labels[retained_index]), dtype=torch.int64)
+         return x, y
+ 
+-DATASETS = {name: Branch1PowerDataset(S3_RUN_DIR / "inputs.npy", S3_RUN_DIR / "labels.npy", indices)
+-            for name, indices in SPLITS.items()}
++if T8_LOCKED_MODE != "network":
++    DATASETS = {name: Branch1PowerDataset(S3_RUN_DIR / "inputs.npy", S3_RUN_DIR / "labels.npy", indices)
++                for name, indices in SPLITS.items()}
+ 
+ def make_stage3_loaders(training_seed):
+     config = S3CFG["loader"]
+@@ -34,21 +35,22 @@
+              generator=torch.Generator().manual_seed((int(training_seed) + offset) % (2**32)))
+             for offset, (name, dataset) in enumerate(DATASETS.items())}
+ 
+-probe_one, probe_two = make_stage3_loaders(CFG["runtime"]["seed"]), make_stage3_loaders(CFG["runtime"]["seed"])
+-order_one = list(itertools.islice(iter(probe_one["train"].sampler), S3CFG["loader"]["batch_size"]))
+-order_two = list(itertools.islice(iter(probe_two["train"].sampler), S3CFG["loader"]["batch_size"]))
+-assert order_one == order_two
+-batch_x, batch_y = next(iter(probe_one["train"]))
+-repeat_x, repeat_y = next(iter(probe_two["train"]))
+-assert batch_x.shape[1:] == (1, 16) and batch_y.shape == (len(batch_x),)
+-assert batch_x.dtype == torch.float32 and batch_y.dtype == torch.int64
+-assert torch.isfinite(batch_x).all() and torch.all((batch_y >= 0) & (batch_y < 64))
+-assert torch.equal(batch_x, repeat_x) and torch.equal(batch_y, repeat_y)
+-LOADERS = make_stage3_loaders(CFG["runtime"]["seed"])
+-loader_report = {"batch_input_shape": list(batch_x.shape), "batch_target_shape": list(batch_y.shape),
+-                 "input_dtype": str(batch_x.dtype), "target_dtype": str(batch_y.dtype),
+-                 "seeded_shuffle_replay": "PASS", "device": str(batch_x.device),
+-                 "split_sizes": {name: len(dataset) for name, dataset in DATASETS.items()}}
+-write_stage3_json("dataloader_checks.json", loader_report)
+-print(json.dumps(loader_report, indent=2))
+-del probe_one, probe_two, batch_x, batch_y, repeat_x, repeat_y
++if T8_LOCKED_MODE != "network":
++    probe_one, probe_two = make_stage3_loaders(CFG["runtime"]["seed"]), make_stage3_loaders(CFG["runtime"]["seed"])
++    order_one = list(itertools.islice(iter(probe_one["train"].sampler), S3CFG["loader"]["batch_size"]))
++    order_two = list(itertools.islice(iter(probe_two["train"].sampler), S3CFG["loader"]["batch_size"]))
++    assert order_one == order_two
++    batch_x, batch_y = next(iter(probe_one["train"]))
++    repeat_x, repeat_y = next(iter(probe_two["train"]))
++    assert batch_x.shape[1:] == (1, 16) and batch_y.shape == (len(batch_x),)
++    assert batch_x.dtype == torch.float32 and batch_y.dtype == torch.int64
++    assert torch.isfinite(batch_x).all() and torch.all((batch_y >= 0) & (batch_y < 64))
++    assert torch.equal(batch_x, repeat_x) and torch.equal(batch_y, repeat_y)
++    LOADERS = make_stage3_loaders(CFG["runtime"]["seed"])
++    loader_report = {"batch_input_shape": list(batch_x.shape), "batch_target_shape": list(batch_y.shape),
++                     "input_dtype": str(batch_x.dtype), "target_dtype": str(batch_y.dtype),
++                     "seeded_shuffle_replay": "PASS", "device": str(batch_x.device),
++                     "split_sizes": {name: len(dataset) for name, dataset in DATASETS.items()}}
++    write_stage3_json("dataloader_checks.json", loader_report)
++    print(json.dumps(loader_report, indent=2))
++    del probe_one, probe_two, batch_x, batch_y, repeat_x, repeat_y
+
+--- s4-report_approved
++++ s4-report_colab
+@@ -29,7 +29,7 @@
+                     "Production orientation, 180-degree span, measurement SNR/power, normalization and seeds remain disclosed choices"],
+     "pending": ["Complete official o1b_28 acquisition and actual metadata/BS3/user-row validation",
+                 "Actual-ray channel reconstruction, powers, beam labels, LOS/NLOS counts, distributions and split checks",
+-                "Supported dependency installation, Kaggle/PyTorch/CUDA execution and full notebook run",
++                "Supported dependency installation, Colab/PyTorch/CUDA execution and full notebook run",
+                 "Legacy/current numerical equivalence and experimental Figure 8 comparison"],
+     "not_claimed": "Actual DeepMIMO samples/statistics, trained-model accuracy or Figure 8 reproduction",
+ }
+
+--- s5-cnn_approved
++++ s5-cnn_colab
+@@ -3,7 +3,7 @@
+     from torch import nn
+     import torch.nn.functional as torch_F
+ except ImportError as exc:
+-    raise RuntimeError("Stage 5 executable model cells require PyTorch. Run the approved Stage 2 environment cells; do not install/replace Kaggle torch here.") from exc
++    raise RuntimeError("Stage 5 executable model cells require PyTorch. Run the approved Stage 2 environment cells; do not install/replace Colab torch here.") from exc
+ 
+ S5_FACTORY_KWARGS = {"device": "cpu", "dtype": torch.float32}
+ 
+
+--- s5-report_approved
++++ s5-report_colab
+@@ -29,4 +29,4 @@
+ assert all(parameter.grad is None for model in MODELS.values() for parameter in model.parameters())
+ print("Architecture unit-test reports:", stage5_report_dir)
+ print("Fresh, untrained model instances:", list(MODELS), "device:", STAGE5_MODEL_DEVICE)
+-print("Stop implementation here. No optimizer, epoch loop, training or accuracy evaluation has been implemented.")
++print("Architecture verification complete; no research training performed by these architecture cells.")
+
+--- s6-config_approved
++++ s6-config_colab
+@@ -10,6 +10,7 @@
+                   "resume": True, "require_successful_smoke_before_full": True},
+     "models": ["cnn", "transformer", "jct"],
+     "full": {"epochs": 30, "seeds": [42, 43, 44, 45, 46]},
++    "pilot": {"epochs": 3, "seeds": [42]},
+     "smoke": {"epochs": 1, "seeds": [42], "train_batches": 2, "validation_batches": 2},
+     "optimizer": {"name": "SGD", "learning_rate": 0.001, "momentum": 0.0,
+                   "dampening": 0.0, "weight_decay": 0.0, "nesterov": False, "foreach": False},
+@@ -32,8 +33,8 @@
+         Path(TRAINING_CONFIG_JSON_PATH).expanduser().read_text(encoding="utf-8")))
+ 
+ def validate_training_config(config):
+-    if config["execution"]["mode"] not in ("smoke", "full"):
+-        raise ValueError("Execution mode must be smoke or full.")
++    if config["execution"]["mode"] not in ("smoke", "pilot", "full"):
++        raise ValueError("Execution mode must be smoke, pilot or full.")
+     for section, names in (("execution", ("run_experiments", "resume", "require_successful_smoke_before_full")),
+                            ("optimizer", ("nesterov", "foreach")),
+                            ("evaluation", ("record_epoch_test_diagnostics",)),
+@@ -47,12 +48,14 @@
+         raise ValueError("The Figure8 comparison requires the same three architectures.")
+     if config["full"]["epochs"] != 30 or type(config["full"]["epochs"]) is not int:
+         raise ValueError("Full reproduction uses the reported 30 epochs; no early stopping is implemented.")
+-    for mode in ("smoke", "full"):
++    for mode in ("smoke", "pilot", "full"):
+         seeds = config[mode]["seeds"]
+         if not isinstance(seeds, list) or not seeds or len(set(seeds)) != len(seeds):
+             raise ValueError("Each execution mode needs distinct, nonempty paired seeds.")
+         if any(type(s) is not int or not 0 <= s < 2**32 for s in seeds): raise ValueError("Seeds must be 32-bit nonnegative integers.")
+     if len(config["full"]["seeds"]) < 5: raise ValueError("Full experiments require at least five seeds per architecture.")
++    if len(config["pilot"]["seeds"]) != 1 or type(config["pilot"]["epochs"]) is not int or not 1 <= config["pilot"]["epochs"] <= 30:
++        raise ValueError("Pilot needs one paired seed and1..30 diagnostic epochs; full still requires at least5 seeds and30 epochs.")
+     for key in ("epochs", "train_batches", "validation_batches"):
+         if type(config["smoke"][key]) is not int or config["smoke"][key] < 1:
+             raise ValueError("Smoke epochs and batch caps must be positive integers.")
+
+--- s6-fit_approved
++++ s6-fit_colab
+@@ -49,7 +49,7 @@
+         validation_start = time.perf_counter()
+         validation = t6_evaluate(model, loaders["validation"], criterion, device, config["evaluation"]["top_k"], val_cap)
+         t6_synchronize(device); validation_seconds = time.perf_counter() - validation_start
+-        if mode == "full" and (train["samples"] != len(DATASETS["train"]) or validation["samples"] != len(DATASETS["validation"])):
++        if mode in ("pilot", "full") and (train["samples"] != len(DATASETS["train"]) or validation["samples"] != len(DATASETS["validation"])):
+             raise RuntimeError("Full epoch did not cover every training/validation sample exactly once.")
+         # Only validation is an input to checkpoint selection. Test diagnostics cannot affect it.
+         selection = config["evaluation"]["selection_metric"]
+@@ -113,7 +113,7 @@
+         "initialization_seed": seed, "initial_state_hash": initial_hash, "split_seed": preflight["dataset"]["split_seed"],
+         "split_signature": preflight["dataset"]["split_signature"], "epochs_completed": epochs,
+         "best_validation_epoch": best_epoch, "selected_test_epoch": selected_epoch if mode == "full" else None,
+-        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE" if mode == "full" else "NOT_RUN_SMOKE_PROTECTS_TEST_HOLDOUT",
++        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE" if mode == "full" else "NOT_RUN_NON_FULL_MODE_PROTECTS_TEST_HOLDOUT",
+         "final_test": final_test, "figure8_eligible_full_run": mode == "full",
+         "cumulative_epoch_seconds_excluding_checkpoint_io": sum(row["epoch_seconds_excluding_checkpoint_io"] for row in history),
+         "current_invocation_wall_seconds": time.perf_counter() - started,
+
+--- s6-runner_approved
++++ s6-runner_colab
+@@ -67,11 +67,11 @@
+ def run_stage6_experiments(config):
+     validate_training_config(config)
+     if not config["execution"]["run_experiments"]:
+-        return {"status": "NOT_RUN_EXECUTION_DISABLED", "reason": "Enable only during the eventual complete-project Kaggle run."}
++        return {"status": "NOT_RUN_EXECUTION_DISABLED", "reason": "Enable only during the eventual complete-project Colab run."}
+     preflight = t6_preflight(config)
+     mode = config["execution"]["mode"]
+     result_root, model_root, experiment_id, plan = t6_output_locations(config, preflight["protocol_id"], mode)
+-    if mode == "full" and config["execution"]["require_successful_smoke_before_full"]:
++    if mode in ("pilot", "full") and config["execution"]["require_successful_smoke_before_full"]:
+         smoke_root, _, _, _ = t6_output_locations(config, preflight["protocol_id"], "smoke")
+         smoke_path = Path(config["paths"]["smoke_manifest_path"] or (smoke_root / "experiment_manifest.json")).expanduser()
+         if not smoke_path.is_file(): raise RuntimeError("Run the matching real-data smoke experiment successfully before full mode.")
+@@ -109,7 +109,7 @@
+         "paper_figure8_curve_split": "NOT_EXPLICITLY_IDENTIFIED_BY_FIGURE8_CAPTION_OR_DISCUSSION",
+         "checkpoint_selection": "VALIDATION_ONLY", "epoch_test_diagnostics_enabled": mode == "full" and config["evaluation"]["record_epoch_test_diagnostics"],
+         "seed_uncertainty_scope": "Fixed saved split; initialization varies, batch order fixed across seeds by default. CI is conditional across seeds, not population/spatial uncertainty.",
+-        "reproduction_status": "NOT_ASSESSED_STAGE7_COMPARISON_NOT_IMPLEMENTED"}
++        "reproduction_status": "NOT_ESTABLISHED_PENDING_ACTUAL_EXPERIMENTAL_COMPARISON"}
+     t6_atomic_json(result_root / "experiment_manifest.json", manifest)
+     return manifest
+ 
+
+--- s6-execute_approved
++++ s6-execute_colab
+@@ -4,5 +4,5 @@
+         ("status", "experiment_id", "execution_mode", "result_root", "checkpoint_root", "figure8_eligible_full_experiment")}, indent=2))
+ else:
+     STAGE6_EXPERIMENT = {"status": "NOT_RUN_EXECUTION_DISABLED"}
+-    print("Real-data training is configured but not started. During the eventual complete-project Kaggle run, enable run_experiments and start with smoke mode.")
+-print("Stop project implementation after Stage6; Stage7 plotting/reproduction needs explicit approval.")
++    print("Real-data training is configured but not started. During the eventual complete-project Colab run, enable run_experiments and start with smoke mode.")
++print("Training stage finished or disabled according to the current Colab mode.")
+
+--- s7-export_approved
++++ s7-export_colab
+@@ -26,7 +26,7 @@
+     validate_plotting_config(config)
+     if not config["execution"]["run_exports"]: return {"status":"NOT_RUN_EXPORTS_DISABLED"}
+     root=t7_resolve_source(config)
+-    if root is None: return t7_pending("No complete full-mode Stage6 experiment selected. Run actual Kaggle experiments later, or configure a saved full results directory.")
++    if root is None: return t7_pending("No complete full-mode Stage6 experiment selected. Run actual Colab experiments later, or configure a saved full results directory.")
+     if not (root/"experiment_manifest.json").is_file():
+         return t7_pending("No completion manifest at selected path: "+str(root)+". Partial/missing results are not plotted.")
+     t7_require_shared_helpers()
+
+--- s7-execute_approved
++++ s7-execute_colab
+@@ -1,7 +1,7 @@
+ STAGE7_EXPORTS=run_stage7_exports(S7CFG)
+ print(json.dumps(STAGE7_EXPORTS,indent=2))
+ if STAGE7_EXPORTS["status"]=="PENDING_EXPERIMENTAL_EXECUTION":
+-    print("Figure8 reproduction is pending actual Kaggle full experiments. No empirical curves, comparison rows or final figure files were generated.")
++    print("Figure8 reproduction is pending actual Colab full experiments. No empirical curves, comparison rows or final figure files were generated.")
+ else:
+     print("Export status is not a claim that the scientific reproduction succeeded. Review comparison values and documented limitations after actual experiments.")
+-print("Stop after Stage7. Stage8 final verification requires explicit approval; no intermediate Kaggle upload is required.")
++print("Stage7 processing finished; current Stage8 controls determine execution.")

@@ -1,0 +1,6 @@
+{
+  "record_type": "ACTUAL_RUNTIME_FAILURE",
+  "cell": "s2-gpu",
+  "mode": "environment",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_10381/297254634.py\", line 14, in <cell line: 0>\n    raise RuntimeError(\"CUDA unavailable. Enable a Colab GPU accelerator and restart the session.\")\nRuntimeError: CUDA unavailable. Enable a Colab GPU accelerator and restart the session.\n"
+}

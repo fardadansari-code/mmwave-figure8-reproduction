@@ -1,0 +1,4 @@
+model,evidence,analytical_trainable_parameters,dominant_MACs_per_sample,dominant_2MAC_FLOPs_per_sample
+cnn,ANALYTICAL_ONLY_PYTORCH_NOT_RUN,896,2944,5888
+transformer,ANALYTICAL_ONLY_PYTORCH_NOT_RUN,1144,5504,11008
+jct,ANALYTICAL_ONLY_PYTORCH_NOT_RUN,1434,7120,14240

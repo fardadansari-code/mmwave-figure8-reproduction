@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "execution_mode": "pilot",
+  "model": "jct",
+  "seed": 42,
+  "initialization_seed": 42,
+  "initial_state_hash": "a8bfbc3c39ff20bd3a080c1dfa49b3ad1fbf56613e8bf7d4daccb4303b7893ba",
+  "split_seed": 42,
+  "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+  "epochs_completed": 3,
+  "best_validation_epoch": 3,
+  "selected_test_epoch": null,
+  "test_status": "NOT_RUN_NON_FULL_MODE_PROTECTS_TEST_HOLDOUT",
+  "final_test": null,
+  "figure8_eligible_full_run": false,
+  "cumulative_epoch_seconds_excluding_checkpoint_io": 352.9428406799998,
+  "current_invocation_wall_seconds": 353.102729061,
+  "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+  "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/pilot/c821b13f7e31/jct/seed_42",
+  "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/pilot/c821b13f7e31/jct/seed_42"
+}

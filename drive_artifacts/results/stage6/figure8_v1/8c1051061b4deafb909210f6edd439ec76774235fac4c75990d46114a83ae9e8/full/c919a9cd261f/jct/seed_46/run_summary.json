@@ -1,0 +1,66 @@
+{
+  "status": "COMPLETE",
+  "execution_mode": "full",
+  "model": "jct",
+  "seed": 46,
+  "initialization_seed": 46,
+  "initial_state_hash": "6e940c972a18d04bf634d2b21481b186bb2b20b15a6a49ab34dfd47e26e8824f",
+  "split_seed": 42,
+  "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+  "epochs_completed": 30,
+  "best_validation_epoch": 29,
+  "selected_test_epoch": 29,
+  "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+  "final_test": {
+    "metadata": {
+      "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+      "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+      "mode": "full",
+      "model": "jct",
+      "seed": 46,
+      "planned_epochs": 30,
+      "initial_state_hash": "6e940c972a18d04bf634d2b21481b186bb2b20b15a6a49ab34dfd47e26e8824f",
+      "runtime": {
+        "torch": "2.11.0+cu130",
+        "numpy": "2.2.6",
+        "cuda_build": "13.0",
+        "device_type": "cuda",
+        "cuda_name": "Tesla T4",
+        "cuda_capability": [
+          7,
+          5
+        ],
+        "visible_cuda_count": 1,
+        "deterministic_algorithms": true,
+        "runtime_settings": {
+          "seed": 42,
+          "require_cuda": true,
+          "device_index": 0,
+          "deterministic_algorithms": true,
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8"
+        }
+      }
+    },
+    "selected_epoch": 29,
+    "selected_state_hash": "fd59fd860ac70721e53df959cf2440748c8d5fe38934443da2b8d7595eb6b8ff",
+    "selection_policy": "best_validation",
+    "metrics": {
+      "loss": 1.220811627352513,
+      "accuracy": 0.6136926826271273,
+      "samples": 48829,
+      "top_k": {
+        "1": 0.6136926826271273,
+        "3": 0.8341354522926949,
+        "5": 0.8967416903889083
+      }
+    },
+    "used_for_selection": false
+  },
+  "figure8_eligible_full_run": true,
+  "cumulative_epoch_seconds_excluding_checkpoint_io": 3509.2339468199934,
+  "current_invocation_wall_seconds": 3516.8596539249993,
+  "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+  "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_46",
+  "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_46"
+}

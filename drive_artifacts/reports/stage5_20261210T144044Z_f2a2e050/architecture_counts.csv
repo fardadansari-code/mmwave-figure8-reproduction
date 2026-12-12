@@ -1,0 +1,4 @@
+model,analytical_parameters,actual_parameters,dominant_MACs_per_sample,dominant_2MAC_FLOPs_per_sample
+cnn,896,896,2944,5888
+transformer,1144,1144,5504,11008
+jct,1434,1434,7120,14240

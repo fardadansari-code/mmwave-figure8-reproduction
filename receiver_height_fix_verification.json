@@ -1,0 +1,45 @@
+{
+  "record_type": "LOCAL_STATIC_AND_SMALL_GEOMETRY_FIXTURES_ONLY",
+  "client_date": "2026-12-10",
+  "status": "PASS",
+  "checks": [
+    "Exactly one configuration value and one error message changed; all original outputs, other cells and mathematics preserved.",
+    "Python portions of all notebook code cells compile; IPython magic not executed.",
+    "Inline and external dataset configuration agree; all configuration values except expected z are unchanged.",
+    "Twelve-point mathematical geometry fixture: 2 m coordinates map correctly in ordered/reversed storage; input remains unchanged.",
+    "Height mismatch and nonfinite coordinate still rejected; validation not disabled."
+  ],
+  "user_reported_evidence": {
+    "client_date": "2026-12-10",
+    "scenario": "o1b_28",
+    "rx_name": "RX_1",
+    "set_id": 0,
+    "id_orig": 1,
+    "stored_position_shape": [
+      497931,
+      3
+    ],
+    "minimum_z_m": 2.0,
+    "maximum_z_m": 2.0,
+    "count_at_z_2_m": 497931,
+    "metadata_active_points": 484264,
+    "evidence_class": "User-shared actual scenario diagnostic; not independently loaded locally",
+    "paper_reports_receiver_height": false,
+    "configured_expected_z_m": 2.0,
+    "coordinate_tolerance_m": 0.001,
+    "retained_dataset_count": "PENDING",
+    "legacy_numerical_equivalence": "NOT_VERIFIED"
+  },
+  "not_executed": [
+    "Original scenario full load after correction",
+    "Original channel generation",
+    "Training or accuracy experiments"
+  ],
+  "scope": "No scenario file, ray parameter, channel mathematics, preprocessing method, architecture or training setting modified.",
+  "followup": {
+    "embedded_control_fixture_config": "Synchronized with external dataset_config.json; expected receiver z 2.0 m. This fixture does not assign live S3CFG.",
+    "user_runtime_finding": "Updated helper is active, but error explicitly reports live S3CFG expected z is still 1.5 m. Cause of stale live configuration not yet established.",
+    "local_checks": "Embedded JSON equals external JSON; only storage-test embedded configuration changed; other cells and outputs preserved.",
+    "instruction_correction": "The dataset configuration cell is S3.1. Prior instruction incorrectly started at S3.2, skipping reassignment of live S3CFG."
+  }
+}

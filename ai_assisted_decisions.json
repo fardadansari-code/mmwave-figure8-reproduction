@@ -1,0 +1,704 @@
+{
+  "scope": "Stages1-8 final Google Colab preparation; scientific implementation approved, actual experiments pending",
+  "workflow": "Complete implementation package, then user executes in Colab step by step; prior Kaggle preference superseded",
+  "stage2": "Migrated to DeepMIMO==4.0.5; local partial verification, target runtime pending",
+  "stage3": "Migrated to official o1b_28; complete acquisition and actual-data checks pending",
+  "stage4": "Approved; prior mathematical tests retained, all Stage4 code preserved",
+  "beam_prediction_authors_code_consulted": false,
+  "dataset_dependency_source_consulted": true,
+  "dependency_source_scope": "Exact official 4.0.5 wheel metadata and acquisition/loading/channel/geometry/power/NaN-padding/ID/row source; earlier legacy inspection retained historically",
+  "decisions": [
+    {
+      "id": "S2-01",
+      "decision": "Pin DeepMIMOv3 0.2.9",
+      "classification": "AI-assisted implementation choice",
+      "rationale_and_limitations": "Legacy row-oriented API; small universal wheel; archived release. Paper's generator version is unknown. Kaggle imports and eventual dataset generation require verification.",
+      "historical_status": "Superseded in the approved Stage2/3 current-API migration; see MIG decisions"
+    },
+    {
+      "id": "S2-02",
+      "decision": "Reuse Kaggle's working PyTorch/CUDA and scientific stack",
+      "classification": "Implementation choice",
+      "rationale_and_limitations": "Avoid unnecessary upgrades and ABI conflicts. Exact versions are observed at execution time."
+    },
+    {
+      "id": "S2-03",
+      "decision": "Install DeepMIMO with --no-deps after prerequisite checks",
+      "classification": "Implementation choice",
+      "rationale_and_limitations": "Prevent transitive changes to existing packages. Direct requirement metadata and API imports are checked afterward."
+    },
+    {
+      "id": "S2-04",
+      "decision": "Optional torch install only when absent and explicitly configured",
+      "classification": "Implementation choice",
+      "rationale_and_limitations": "No automatic guessed CUDA wheel or replacement of a broken installed stack."
+    },
+    {
+      "id": "S2-05",
+      "decision": "Seed 42 by default",
+      "classification": "Configurable implementation choice",
+      "rationale_and_limitations": "Paper does not report a seed. This is environment setup, not final multi-seed experimental design."
+    },
+    {
+      "id": "S2-06",
+      "decision": "Deterministic algorithms enabled; cuDNN benchmark disabled; TF32 disabled; cuBLAS workspace :4096:8",
+      "classification": "Configurable implementation choice",
+      "rationale_and_limitations": "Make nondeterministic operations visible and reduce avoidable variability. Cross-version/device bitwise reproducibility is not promised."
+    },
+    {
+      "id": "S2-07",
+      "decision": "Report rather than modify current-process PYTHONHASHSEED",
+      "classification": "Technical limitation",
+      "rationale_and_limitations": "Setting it after interpreter startup does not change the process's hash salt."
+    },
+    {
+      "id": "S2-08",
+      "decision": "Default GPU index 0 and require CUDA",
+      "classification": "Configurable implementation choice",
+      "rationale_and_limitations": "List all devices but smoke-test only the selected device. No multi-GPU training is implemented."
+    },
+    {
+      "id": "S2-09",
+      "decision": "Inputs /kaggle/input, outputs /kaggle/working/figure8",
+      "classification": "Configurable implementation choice",
+      "rationale_and_limitations": "No writes to dataset/input directories; unique diagnostic directory per execution."
+    },
+    {
+      "id": "S2-10",
+      "decision": "dataset_dir unset",
+      "classification": "Deliberate unresolved value",
+      "rationale_and_limitations": "No archive choice, dataset loading, or channel generation in Stage 2."
+    },
+    {
+      "id": "S2-11",
+      "decision": "Save real execution reports and package snapshot",
+      "classification": "Implementation choice",
+      "rationale_and_limitations": "Preserve evidence of actual runtime behavior. Delivered expected-output descriptions are not execution evidence."
+    },
+    {
+      "id": "S2-12",
+      "decision": "Defer Kaggle execution until every implementation stage is complete; retain stage-by-stage approval",
+      "classification": "Explicit user workflow instruction",
+      "rationale_and_limitations": "Local checks run wherever feasible. Target GPU execution and real experimental results remain pending; no runtime approval flag gates later implementation."
+    },
+    {
+      "id": "S3-01",
+      "decision": "Legacy v2-format O1_28B, 28 GHz, physical BS 3",
+      "classification": "Paper scenario plus explicit format selection",
+      "rationale_and_limitations": "Official catalog confirms legacy download listing and BS identity. The catalog-listed ZIP returned HTML locally; successful archive download remains unverified. No ordinary O1, 3.5 GHz, v4, or synthetic substitute is used.",
+      "historical_status": "Superseded in the approved Stage2/3 current-API migration; see MIG decisions"
+    },
+    {
+      "id": "S3-02",
+      "decision": "Paper rows 1-2751 map to Python rows 0-2750; persist zero-based original user IDs",
+      "classification": "Verified dependency convention",
+      "rationale_and_limitations": "Pinned generator row API is zero based. Catalog adds 181 columns/row and BS coordinates (235.504,489.504,6) m; 497,931 is a derived grid expectation, not observed retained statistics.",
+      "historical_status": "Superseded in the approved Stage2/3 current-API migration; see MIG decisions"
+    },
+    {
+      "id": "S3-03",
+      "decision": "Independently written legacy MAT reader; native DeepMIMO channel routine called in chunks",
+      "classification": "AI-assisted implementation choice",
+      "rationale_and_limitations": "Format/units/coordinate conventions verified by inspecting installed dependency code. Real-data parser compatibility remains pending. Full raw streams still occupy CPU RAM. No authors' neural-network code consulted.",
+      "historical_status": "Superseded in the approved Stage2/3 current-API migration; see MIG decisions"
+    },
+    {
+      "id": "S3-04",
+      "decision": "Coherent narrowband sum of time-domain ray coefficients; retain all available rays; unrotated horizontal y-axis ULA [64,1]",
+      "classification": "Explicit configurable assumptions",
+      "rationale_and_limitations": "Paper has one channel vector but does not specify path cap, bandwidth/subcarriers or ULA global orientation. Native positive-TX coefficient sequence is interpreted as paper h, then conjugated in h^H f. Real-ray reconstruction is a pending runtime check. TD-only OFDM helper bookkeeping values do not define experimental bandwidth."
+    },
+    {
+      "id": "S3-05",
+      "decision": "Uniform-angle codebook from Eqs. (4)-(5), span 180 degrees",
+      "classification": "Reported equations; assumed numeric span",
+      "rationale_and_limitations": "Paper does not assign Pi_Tx. Do not silently replace with an orthogonal FFT grid. Codebook vectors/unit norms and agreement with native y-axis positive-phase steering are verified locally; no channel dataset is generated for that check."
+    },
+    {
+      "id": "S3-06",
+      "decision": "Ps=1 reference power, x=1, added noise variance 0",
+      "classification": "Explicit configurable measurement assumptions",
+      "rationale_and_limitations": "Figure 8 SNR and transmit/noise powers are unreported. Optional fixed-variance complex AWGN affects measured powers only. Beam labels always use clean channel gain."
+    },
+    {
+      "id": "S3-07",
+      "decision": "64 narrow-beam power measurements, followed by 2x then 2x average pooling to 16 inputs",
+      "classification": "Paper feature-downsampling interpretation",
+      "rationale_and_limitations": "Mean of powers is not power of mean complex amplitudes, 16 measured narrow beams, or measured wide beams. Internal model pooling remains for Stage 5."
+    },
+    {
+      "id": "S3-08",
+      "decision": "Per-sample maximum scaling after pooling; optional train-only scalar standardization",
+      "classification": "Explicit configurable preprocessing choice",
+      "rationale_and_limitations": "No Figure 8 normalization formula is given. Default uses only the 16 observable features and no labels/hidden 64-beam maximum. Learned statistics use training data only."
+    },
+    {
+      "id": "S3-09",
+      "decision": "Seed-42 random user partition, 70/20/10 proportions, floor/floor/remainder sizes",
+      "classification": "Reported ratios; chosen method/seed/rounding",
+      "rationale_and_limitations": "Save split indices, raw-ID mappings, source/config fingerprint. Identical split shared across models and training seeds. Nearby users can occur in different subsets; spatial generalization is not claimed. Duplicate coordinates cause a failure pending grouped-split review."
+    },
+    {
+      "id": "S3-10",
+      "decision": "Fail nonfinite values; exclude zero-energy or no-valid-path users; lowest-index exact ties",
+      "classification": "Explicit quality and tie policies",
+      "rationale_and_limitations": "Do not impute NaN, assign arbitrary labels to all-zero channels, or drop difficult nonzero samples. Counts, ties and LOS codes are measured only when actual data is loaded."
+    },
+    {
+      "id": "S4-01",
+      "decision": "Transcribe Eqs. (1)-(6) from original PDF p. 9437, including the undefined printed l_u",
+      "classification": "Paper expression plus unresolved notation",
+      "rationale_and_limitations": "Do not silently change lowercase l_u to L_u. Reference Eq. (1) helper requires an explicit cluster normalizer."
+    },
+    {
+      "id": "S4-02",
+      "decision": "Small artificial vectors/channels only for deterministic mathematical tests",
+      "classification": "Explicit user authorization",
+      "rationale_and_limitations": "Every fixture and saved math report is labeled; no fixture is a DeepMIMO sample, dataset substitute, or accuracy result."
+    },
+    {
+      "id": "S4-03",
+      "decision": "Reuse Stage 3 codebook/amplitude/power/pooling helpers; preserve all 20 approved code cells",
+      "classification": "Explicit user instruction",
+      "rationale_and_limitations": "Arbitrary-angle Eq. (2) and reference Eq. (1)/(3)/index wrappers supply missing mathematical interfaces; existing production helpers are not redefined.",
+      "historical_status": "Superseded in the approved Stage2/3 current-API migration; see MIG decisions"
+    },
+    {
+      "id": "S4-04",
+      "decision": "Test Hermitian products, unit norms, matched-gain bound, exact ties and 1/0-based indices",
+      "classification": "Mathematical derivations and local verification",
+      "rationale_and_limitations": "Known values independently detect transpose, phase-sign and indexing errors. No production correction was found necessary under the declared convention."
+    },
+    {
+      "id": "S4-05",
+      "decision": "Relate native azimuth/zenith to paper angle through mu_y=sin(theta)*sin(psi), phi_eff=arcsin(mu_y)",
+      "classification": "Explanatory coordinate derivation",
+      "rationale_and_limitations": "Pinned native horizontal-y steering agrees locally on deterministic vectors. This does not certify real-ray files, global orientation choices or other rotations."
+    },
+    {
+      "id": "S4-06",
+      "decision": "Keep undefined notation, numerical angular span, SNR and physical dataset equivalence separate",
+      "classification": "Unresolved author settings / implementation assumptions",
+      "rationale_and_limitations": "Mathematical consistency does not recover unreported experimental parameters or validate Figure 8 reproduction."
+    },
+    {
+      "id": "S4-07",
+      "decision": "Investigate only official exact-scenario access methods; retain conditional Stage 3 source issue",
+      "classification": "Explicit user instruction",
+      "rationale_and_limitations": "Both legacy Dropbox links show temporarily disabled. Official API rejects O1_28B.zip with HTTP 403, Scenario not approved for download. No bypass attempted."
+    },
+    {
+      "id": "S4-08",
+      "decision": "Treat official v4 o1b_28 listing as an unadopted distribution candidate",
+      "classification": "Official metadata, equivalence unverified",
+      "rationale_and_limitations": "API returns a redirect, but file-prefix transfer failed. No complete archive was obtained or installed; legacy ray/user equivalence and any adapter migration need separate verification/approval.",
+      "historical_status": "Superseded in the approved Stage2/3 current-API migration; see MIG decisions"
+    },
+    {
+      "id": "S4-09",
+      "decision": "Defer Stage 5 pending explicit approval; keep Kaggle execution until complete implementation",
+      "classification": "Explicit user workflow",
+      "rationale_and_limitations": "Ten Stage 4 cells and invalid-input guards executed locally; real-data, PyTorch/GPU and training checks remain pending."
+    },
+    {
+      "id": "S4-10",
+      "decision": "Repair Markdown equation escaping and provide six labeled MathJax display blocks",
+      "classification": "Documentation-only correction",
+      "rationale_and_limitations": "An earlier Stage 3 math explanation contained corrupted escape characters. Its intended formulas were restored; all approved Stage 2/3 code cells and mathematical conventions remain unchanged."
+    },
+    {
+      "id": "MIG-01",
+      "decision": "Use DeepMIMO==4.0.5 and official o1b_28",
+      "classification": "Explicit user-approved migration; generator version not paper-reported",
+      "rationale_and_limitations": "Current official representation of the same named O1 Blockage 28 GHz scene. No legacy numeric equivalence established."
+    },
+    {
+      "id": "MIG-02",
+      "decision": "Check Python >=3.11 and declared core bounds before --no-deps installation",
+      "classification": "Released wheel requirements + implementation policy",
+      "rationale_and_limitations": "NumPy <2.3 required. Preserve installed PyTorch/CUDA/scientific packages; incompatible prerequisites stop, no automatic downgrade."
+    },
+    {
+      "id": "MIG-03",
+      "decision": "Official dm.download/load and Dataset.compute_channels only for acquisition/generation",
+      "classification": "Official public API",
+      "rationale_and_limitations": "Reuse explicit/local discovered copies first; otherwise download once into fresh writable staging. No proprietary reray-tracing/source-project download required."
+    },
+    {
+      "id": "MIG-04",
+      "decision": "Stop on HTTP429, failed/incomplete archives and ambiguous local copies",
+      "classification": "Explicit error policy",
+      "rationale_and_limitations": "Sanitize signed URLs in logs, no automatic retry/overwrite. Existing copies need structural and loader/value validation. Public downloader timeout fixed at 30 s in pinned source."
+    },
+    {
+      "id": "MIG-05",
+      "decision": "Resolve physical BS3 by TX_3/name/id_orig and position",
+      "classification": "Paper BS3 + official metadata convention",
+      "rationale_and_limitations": "Catalog set2 is an expectation only; current set3 represents TX_1. Verify downloaded metadata before choosing sets."
+    },
+    {
+      "id": "MIG-06",
+      "decision": "Map rows via actual x/y lattice and persist storage and original grid IDs",
+      "classification": "Official UG1 geometry + implementation validation",
+      "rationale_and_limitations": "181 x columns, 2751 y rows, 0.2 m spacing, height 1.5 m; handle active-only/reordered storage, no fabricated missing users. Actual mapping pending scenario."
+    },
+    {
+      "id": "MIG-07",
+      "decision": "Explicitly set every ChannelParameters field and path cap",
+      "classification": "Implementation choice with reported antenna settings",
+      "rationale_and_limitations": "Static TD, t=0, Doppler off, isotropic full-field arrays; coherent sum; all source path columns by default. OFDM dictionary is TD API bookkeeping, not reported bandwidth."
+    },
+    {
+      "id": "MIG-08",
+      "decision": "Preserve previously verified beam/power/pooling/split/normalization helpers",
+      "classification": "Explicit user instruction",
+      "rationale_and_limitations": "No math inconsistency requiring approved-helper edits found under the declared native-positive-sequence-as-h convention. Exactly one Hermitian conjugation; 64 physical measurements feed 16 pooled inputs."
+    },
+    {
+      "id": "MIG-09",
+      "decision": "Validate NaN ray padding and official power/angle conventions",
+      "classification": "Released 4.0.5 source inspection",
+      "rationale_and_limitations": "Absent rays may have NaNs; genuine rays and generated tensors must be valid. Zenith degrees, y-axis ULA, official 10**(power/10) conversion. No extra pathloss/scaling."
+    },
+    {
+      "id": "MIG-10",
+      "decision": "Record hashes, API version, resolved IDs and metadata separately from catalog expectations",
+      "classification": "Reproducibility choice",
+      "rationale_and_limitations": "No official digest/legacy comparison available. Catalog release v4.0.0a2 is not Python package version or authenticated local archive version."
+    },
+    {
+      "id": "MIG-11",
+      "decision": "Use isolated official wheel source for local API/math tests only",
+      "classification": "Locally executed verification with limitations",
+      "rationale_and_limitations": "Local Python3.15.2/NumPy2.5.4 lacks supported <2.3 dependency environment and PyTorch. Source import/math fixture tests pass but do not certify supported installation or Kaggle."
+    },
+    {
+      "id": "MIG-12",
+      "decision": "Retain historical Stage4 cells; stop after Stage2/3 migration",
+      "classification": "Explicit user stage boundary",
+      "rationale_and_limitations": "No new communication-mathematics or model work. Legacy optional comparator remains historical and may skip. Actual-data/GPU checks pending until full-project Kaggle execution.",
+      "historical_status": "Stage4 approval subsequently received; revised in S4R decisions"
+    },
+    {
+      "id": "MIG-13",
+      "decision": "Separate official downloader transfer/extraction directory from final scenarios_folder",
+      "classification": "Released 4.0.5 implementation behavior; independently tested public-API configuration",
+      "rationale_and_limitations": "Avoid upstream moving a source directory onto/inside itself when output_dir equals scenarios_folder. Use attempt/transfers for output_dir and attempt/scenarios for scenarios_folder. Verified official downloader/extractor with mocked HTTP and a tiny ZIP plus corrupt-archive rejection; no actual scenario downloaded."
+    },
+    {
+      "id": "S4R-01",
+      "decision": "Audit existing Stage4 and rereview Eqs.(1)-(6) on original PDF page3",
+      "classification": "Paper verification",
+      "rationale_and_limitations": "Retain existing reference implementations and strict core tests; no redundant production codebook/power/pooling helpers."
+    },
+    {
+      "id": "S4R-02",
+      "decision": "Preserve printed Eq.(1) lowercase l_u ambiguity and uniform-angle Eq.(4)/(5) grid",
+      "classification": "Paper expression plus unresolved notation",
+      "rationale_and_limitations": "No silent l_u=L_u correction; no invented clustered gains/distributions; codebook need not be orthogonal despite DFT terminology."
+    },
+    {
+      "id": "S4R-03",
+      "decision": "Use public 4.0.5 steering_vec with elevation=90-zenith",
+      "classification": "Pinned API/source verification",
+      "rationale_and_limitations": "Stored native *_el rays use zenith; public helper uses elevation. Tests detect a deliberately wrong conversion and verify native y-axis phase responses."
+    },
+    {
+      "id": "S4R-04",
+      "decision": "Add one current-native TD compatibility cell with tiny mathematical links",
+      "classification": "Explicit user authorization for artificial unit fixtures",
+      "rationale_and_limitations": "Reuse Stage3 explicit parameters/ray validation and public compute_channels; check K4/K64, rotations, padding, path aggregation and labels. No scenario load/download or synthetic training set."
+    },
+    {
+      "id": "S4R-05",
+      "decision": "Use independent Cartesian rotation and normalized Eq.(2) path oracle",
+      "classification": "Explanatory derivation for tests",
+      "rationale_and_limitations": "R=Rx(-alpha)Ry(-beta)Rz(-gamma), plus sqrt(K) to reconcile native unnormalized responses. This is not a second production generator."
+    },
+    {
+      "id": "S4R-06",
+      "decision": "Separate core complex128 and native complex64 tolerances",
+      "classification": "Configurable numerical verification choice",
+      "rationale_and_limitations": "Core atol1e-12/rtol1e-10, native atol2e-6/rtol2e-5; native accumulation follows approved complex128-sum/complex64-storage boundary."
+    },
+    {
+      "id": "S4R-07",
+      "decision": "Keep missing native checks as NOT_RUN or fail if required",
+      "classification": "Verification/reporting policy",
+      "rationale_and_limitations": "Default requires pinned native package. Tests verify unavailable-native paths cannot be mistaken for completed native verification."
+    },
+    {
+      "id": "S4R-08",
+      "decision": "Disclose two previously missed Stage3 parameter-boundary runtime failures before changing approved code",
+      "classification": "Locally reproduced compatibility issue; approval requested",
+      "rationale_and_limitations": "copy.deepcopy(ChannelParameters) -> RecursionError; JSON dump custom mapping -> AttributeError. Public .deepcopy() and .to_dict() proposed/tested. Two-line patch remains unapplied pending user response.",
+      "historical_status": "Both proposed fixes subsequently approved and applied; see S3FIX-01 and stage3_parameter_fix_verification.json"
+    },
+    {
+      "id": "S4R-09",
+      "decision": "Preserve native-positive-sequence-as-h convention while identifying its physical limits",
+      "classification": "Previously approved assumption; explanatory distinction",
+      "rationale_and_limitations": "h^Hf is consistent internally; direct native Hf may differ. Fixture agreement does not recover the authors unreported mapping or prove legacy/current equality."
+    },
+    {
+      "id": "S4R-10",
+      "decision": "Record local source/API fixture tests separately from supported-installation/actual-data evidence",
+      "classification": "Execution limitation",
+      "rationale_and_limitations": "Local NumPy2.5.4 exceeds wheel bound; no PyTorch/GPU or full scenario here. 13 groups/16 invalid-input cases passed; no empirical result fabricated."
+    },
+    {
+      "id": "S4R-11",
+      "decision": "Stop after Stage4 and wait before Stage5",
+      "classification": "Explicit user stage boundary",
+      "rationale_and_limitations": "Same notebook retained; no models/training. Kaggle transfer after all approved implementation stages."
+    },
+    {
+      "id": "S3FIX-01",
+      "decision": "Use ChannelParameters.deepcopy() and .to_dict() in the existing Stage3 generation cell",
+      "classification": "Explicitly user-approved two-line runtime compatibility fix",
+      "rationale_and_limitations": "Preserve all values; clone keeps native type and independent nested arrays; JSON preserves all configuration values. Mathematical helpers, dataset selection and preprocessing unchanged. Actual edited operations and native fixture call verified locally, supported installation/actual-data/Kaggle run pending."
+    },
+    {
+      "id": "S5-01",
+      "decision": "Use Fig8 prose path ablations within TableI Branch1, retaining common stem/post/head",
+      "classification": "Reported structure and explicit interpretation",
+      "rationale_and_limitations": "Input1x16 follows IV-A. Legend references do not override prose. No external generic CNN/ViT copied or inferred."
+    },
+    {
+      "id": "S5-02",
+      "decision": "Use one local Conv8x8x3 with no extra activation/BN",
+      "classification": "TableI specificity over generic Fig2 schematic",
+      "rationale_and_limitations": "Stride1/same padding chosen for aligned Eq14 maps; additional local depth is unreported."
+    },
+    {
+      "id": "S5-03",
+      "decision": "Use explicit four-head QKV with C8, d2, eight post-stem tokens",
+      "classification": "Reported and derived dimensions",
+      "rationale_and_limitations": "No patch/CLS token, mask or extra encoder. Existing external64-to16 pooling is distinct from internal AP16-to8."
+    },
+    {
+      "id": "S5-04",
+      "decision": "Default FFN ratio r1, configurable",
+      "classification": "Unreported conditional working assumption",
+      "rationale_and_limitations": "Four attention projections + two MLP terms yield Eq16 coefficient6 if r1. This is not proof of authors setting; avoid silent standard r4."
+    },
+    {
+      "id": "S5-05",
+      "decision": "Interpret Fig2 as U=Z+MSA(Z), T=U+MLP(LN(U))",
+      "classification": "Figure-derived topology; norm type is implementation choice",
+      "rationale_and_limitations": "One channel-wise LayerNorm before MLP; no second unshown norm. Equations alone omit skips/normalization."
+    },
+    {
+      "id": "S5-06",
+      "decision": "No PE/dropout; include consistent biases and explicit BN/LN options",
+      "classification": "Unreported minimal assumptions",
+      "rationale_and_limitations": "No PE makes the isolated core permutation equivariant; stem still uses ordered local structure. This may affect reproduction."
+    },
+    {
+      "id": "S5-07",
+      "decision": "Gate gamma1 with sample scalar softmax weights; Eq14 aligned convex fusion",
+      "classification": "Reported mechanism; gamma numeric value assumed",
+      "rationale_and_limitations": "GAP over length, C->gammaC->2, ReLU; gate0=CNN eta. No channel-wise gating, concatenation or extra alignment."
+    },
+    {
+      "id": "S5-08",
+      "decision": "Single-path baselines remove gate and use surviving features unscaled",
+      "classification": "Disclosed ablation interpretation",
+      "rationale_and_limitations": "Avoid unused parameters/extra half-scaling. All models use same input/splits/targets and output64 raw logits."
+    },
+    {
+      "id": "S5-09",
+      "decision": "Match common/path initial values using copies into independent models",
+      "classification": "Unreported fairness/reproducibility policy",
+      "rationale_and_limitations": "Float32 PyTorch defaults; CPU RNG isolated; JCT local/global loaded from corresponding baseline values. No shared parameters/pretraining."
+    },
+    {
+      "id": "S5-10",
+      "decision": "Analytical parameter blueprints and explicit dominant MAC/2MAC-FLOP ledger",
+      "classification": "Static derivation, NOT observed Torch introspection",
+      "rationale_and_limitations": "Defaults896/1144/1434 parameters and2944/5504/7120 MACs. Non-contraction costs disclosed separately; runtime cross-checks pending."
+    },
+    {
+      "id": "S5-11",
+      "decision": "Prepare real Torch assertions but record them NOT_RUN locally",
+      "classification": "Local execution limitation",
+      "rationale_and_limitations": "Torch absent. Forward/gradient/count/hook/gate/Dataset/GPU assertions not executed. Only source/config/schema/NumPy equation fixtures actually checked."
+    },
+    {
+      "id": "S5-12",
+      "decision": "Use artificial tensors only for unit tests; discard fixture states; no training",
+      "classification": "Explicit user boundary",
+      "rationale_and_limitations": "Backward tests have no optimizer/update. Fresh MODELS after tests; no fake accuracy/data or empirical source statistics."
+    },
+    {
+      "id": "S5-13",
+      "decision": "Separate architecture_config.json from approved strict environment/dataset configs",
+      "classification": "Implementation/reproducibility choice",
+      "rationale_and_limitations": "Same notebook self-contained; previous31 code cells unchanged; model/profiler installs unnecessary; Stage6 awaits approval."
+    },
+    {
+      "id": "S6-01",
+      "decision": "Use reported SGD/LR0.001/batch32/30epochs/CE and saved7:2:1 split",
+      "classification": "Paper IV-A p9442",
+      "rationale_and_limitations": "Full completes30; all architectures share protocol. No dataset/split/preprocessing change."
+    },
+    {
+      "id": "S6-02",
+      "decision": "Expose unreported momentum/decay/schedule/init-selection settings",
+      "classification": "Explicit configurable implementation choices",
+      "rationale_and_limitations": "Default momentum0, decay0, no scheduler; Stage5 matched initialization; no AMP, clipping or smoothing by default."
+    },
+    {
+      "id": "S6-03",
+      "decision": "Treat Figure8 plotted split as unresolved; validation primary",
+      "classification": "Direct paper review, no silent inference",
+      "rationale_and_limitations": "Overall top1 is default metric context. Fig7 explicitly says test; Fig8 caption/discussion does not. Optional full-mode epoch test diagnostics are separately logged and not used in decisions."
+    },
+    {
+      "id": "S6-04",
+      "decision": "Validation-only best checkpoint, earliest tie, final held-out evaluation",
+      "classification": "Unreported explicit evaluation protocol",
+      "rationale_and_limitations": "No early stopping; optional fixed-last checkpoint. Test is never passed to selection/optimizer/scheduler; smoke never accesses it."
+    },
+    {
+      "id": "S6-05",
+      "decision": "Paired init seeds42-46 on fixed split; fixed epoch order seed31415",
+      "classification": "Course minimum five seeds plus reproducibility choices",
+      "rationale_and_limitations": "Record init/split/order seeds separately. Optional paired-by-seed ordering adds variability; never resplit by run."
+    },
+    {
+      "id": "S6-06",
+      "decision": "Use mean batch CE gradients and sample-weighted epoch metrics",
+      "classification": "Standard mathematical derivation/PyTorch implementation",
+      "rationale_and_limitations": "Raw logits -> stable CE; zero gradients first, finite checks before/after SGD; train accuracy online, validation/test fixed eval+no_grad."
+    },
+    {
+      "id": "S6-07",
+      "decision": "Atomic epoch-boundary checkpoint with all state and identity",
+      "classification": "Implementation/reproducibility choice",
+      "rationale_and_limitations": "Model/optimizer/scheduler/Python/NumPy/Torch CPU-CUDA RNG, best state and history; weights_only CPU loading. Partial epoch replay; no cross-hardware bitwise promise."
+    },
+    {
+      "id": "S6-08",
+      "decision": "Gate experiments on actual Stage2-5/6 checks and real data; default execution disabled",
+      "classification": "Explicit user requirement and long-run control",
+      "rationale_and_limitations": "Require matching artifacts/source/indices, finite data, Dataset interface and GPU checks; full requires matching smoke by default. No synthetic substitute."
+    },
+    {
+      "id": "S6-09",
+      "decision": "Keep numerical results/diagnostics/protocols separated by mode and identity",
+      "classification": "Implementation storage choice",
+      "rationale_and_limitations": "Checkpoint canonical; regenerate derived CSVs after interrupted writes. Aggregate only complete seed plans, no cherry-picking. Stage7-ready schemas without fabricated rows."
+    },
+    {
+      "id": "S6-10",
+      "decision": "Across-seed sample SD and Student-t CI, conditional fixed-split scope",
+      "classification": "Statistical reporting choice",
+      "rationale_and_limitations": "One-seed SD/CI null, intervals untruncated, not population/spatial uncertainty."
+    },
+    {
+      "id": "S6-11",
+      "decision": "Measure synchronized epoch time and process-wide CUDA peaks only on execution",
+      "classification": "Implementation monitoring scope",
+      "rationale_and_limitations": "Epoch timing excludes checkpoint I/O; CPU memory fields null. No local timing/GPU statistics or ETA fabricated."
+    },
+    {
+      "id": "S6-12",
+      "decision": "Preserve earlier strict config schema using training sidecar and consolidated plan",
+      "classification": "Approved-code preservation choice",
+      "rationale_and_limitations": "training_config.json for Stage6; experiment_plan.json for combined provenance; actual invocation records all effective settings."
+    },
+    {
+      "id": "S6-13",
+      "decision": "Prepare Torch unit tests but report only actual local static/NumPy/file checks",
+      "classification": "Execution limitation",
+      "rationale_and_limitations": "Torch/scenario absent. SGD/update/checkpoint/GPU tests are pending; artificial fixtures only for math/protocol tests."
+    },
+    {
+      "id": "S6-14",
+      "decision": "Stop after Stage6; Stage7 plotting requires approval",
+      "classification": "Explicit user stage boundary",
+      "rationale_and_limitations": "No training curves, empirical accuracy or Figure8 reproduction claim; Kaggle transfer after all implementation stages."
+    },
+    {
+      "id": "S7-01",
+      "decision": "Preserve every prior notebook cell and append eight Stage7 cells",
+      "classification": "Explicit user requirement",
+      "rationale_and_limitations": "All47 approved code cells and all previous Markdown/metadata remain exactly unchanged. Prior stop messages are historical; Stage8 requires approval."
+    },
+    {
+      "id": "S7-02",
+      "decision": "Visually inspect supplied Figure8 and record sparse approximate reference points separately",
+      "classification": "Direct PDF reading plus disclosed approximation",
+      "rationale_and_limitations": "Epochs5/10/20/30 only; final CNN~0.705, Transformer~0.722, JCT~0.772. Subjective +/-0.002 fraction reading tolerance, not exact reported data or a calibrated CI. No interpolation or digitized full curve."
+    },
+    {
+      "id": "S7-03",
+      "decision": "Use validation top1 as primary reproduction and preserve split ambiguity",
+      "classification": "Explicit user metric decision plus unresolved paper detail",
+      "rationale_and_limitations": "Original Figure8 does not explicitly name its split. Primary labels/CSVs say validation; final-test diagnostics remain separate. Approximate comparisons are descriptive, not a matched-protocol significance test."
+    },
+    {
+      "id": "S7-04",
+      "decision": "Require the complete fixed full plan and paired seeds before empirical exports",
+      "classification": "Integrity/fairness implementation choice",
+      "rationale_and_limitations": "All3 architectures,30 epochs and every planned seed, at least5. Reject duplicate/missing rows, altered subsets, percent-valued accuracies, nonfinite metrics and inconsistent per-run/combined artifacts; never drop failed runs."
+    },
+    {
+      "id": "S7-05",
+      "decision": "Reuse Stage6 sample-SD/Student-t helper and approved Stage5 analytical counting",
+      "classification": "Consistency requirement",
+      "rationale_and_limitations": "Mean, sample SD(ddof1), pointwise95% CI and n across seeds; raw CI bounds untruncated. Parameter/FLOP diagnostics analytical,2FLOPs/MAC with exclusions disclosed."
+    },
+    {
+      "id": "S7-06",
+      "decision": "Match plot styles while keeping all means/intervals visible",
+      "classification": "Presentation implementation choice",
+      "rationale_and_limitations": "Black open squares, green open diamonds, cyan open circles; lower-right legend and fractional units. Add explicit validation/CI/seed labels and expand y-axis when original0.60-0.80 range would hide data."
+    },
+    {
+      "id": "S7-07",
+      "decision": "Separate signed, absolute pp and relative-percent final-epoch comparisons",
+      "classification": "Introduced mathematical reporting definitions",
+      "rationale_and_limitations": "Use epoch30 validation mean, never best epoch/test. Relative denominator is approximate published accuracy. Zero denominator produces null; visual tolerance remains separate from seed CI."
+    },
+    {
+      "id": "S7-08",
+      "decision": "Regenerate saved-result plots without channels, checkpoints, Torch or retraining",
+      "classification": "Explicit user export requirement",
+      "rationale_and_limitations": "Use config/analytical/utility helper cells and Stage7. Resolve restored paths relative to selected full root; verify protocol/plan/source hashes and invocation snapshots."
+    },
+    {
+      "id": "S7-09",
+      "decision": "Stage exports, fingerprint sources/outputs and commit completion manifest last",
+      "classification": "Reproducibility/implementation choice",
+      "rationale_and_limitations": "PNG300DPI, PDF, statistics/comparison CSVs, six diagnostic figures, config/provenance metadata. Missing experiments report pending and create no final files; differing or stale exports require a fresh directory or explicit overwrite."
+    },
+    {
+      "id": "S7-10",
+      "decision": "Verify mathematical/file/rendering fixtures locally with unambiguous names",
+      "classification": "Executed local verification",
+      "rationale_and_limitations": "All8 new cells executed without Torch/data;9 unit-test groups plus6 static/config checks PASS. Temporary unit exports never use final figure names; PNG and rendered PDF inspected. Actual full-bundle integration remains pending."
+    },
+    {
+      "id": "S7-11",
+      "decision": "Expose plotting_config.json and update consolidated experiment_plan.json",
+      "classification": "Configuration compatibility choice",
+      "rationale_and_limitations": "Earlier strict environment/dataset/architecture/training configs unchanged; no dependency installation. Published-reference files separate from experimental tables."
+    },
+    {
+      "id": "S7-12",
+      "decision": "Keep scientific reproduction status pending and stop before Stage8",
+      "classification": "Explicit user stage boundary and evidence limit",
+      "rationale_and_limitations": "No actual training, test inference, empirical comparison, Figure8 result or discrepancy attribution exists. Transfer complete notebook to Kaggle after all implementation stages."
+    },
+    {
+      "id": "S8-01",
+      "decision": "Change execution target to hosted Google Colab",
+      "classification": "Explicit user request",
+      "rationale_and_limitations": "Preserve approved science and the same notebook; remove mandatory Kaggle paths. Historical reports retain prior platform context."
+    },
+    {
+      "id": "S8-02",
+      "decision": "Add default-environment mode guards and separate training arm",
+      "classification": "Execution safety/orchestration choice",
+      "rationale_and_limitations": "Eight modes; no hidden data generation in training. Actual current Stage2-6 checks and Stage8 storage checks precede launch."
+    },
+    {
+      "id": "S8-03",
+      "decision": "Use official configurable google.colab.drive mounting",
+      "classification": "User-authorized persistent storage",
+      "rationale_and_limitations": "Authenticate only when executed in Colab. Local disabling is explicitly not durable. No credential stored or mount attempted by the local authoring process."
+    },
+    {
+      "id": "S8-04",
+      "decision": "Keep heavy source/arrays local and canonical outputs on Drive",
+      "classification": "Performance/recovery choice",
+      "rationale_and_limitations": "Source/prepared ZIP_STORED archives with CRC/SHA/per-file checks and completion indices; models/results/figures/reports/configs Drive-backed. DriveFS remote sync/account quota remain runtime checks."
+    },
+    {
+      "id": "S8-05",
+      "decision": "Reuse completed scientific caches with immutable extraction plus writable audit view",
+      "classification": "Implementation correctness choice",
+      "rationale_and_limitations": "Cached codebook/labels/features/splits/normalizer are reused and reverified; no regeneration/refitting. Local arrays opened readonly; reports copied so seal remains intact. Paths/chunking excluded from science key; reference-check settings tracked."
+    },
+    {
+      "id": "S8-06",
+      "decision": "Archive the official extraction before RAM-intensive loading",
+      "classification": "Recovery implementation choice",
+      "rationale_and_limitations": "An OOM after a completed source archive need not repeat download. Structural metadata check is not substituted for later actual tx_pos/BS3/rows/ray verification."
+    },
+    {
+      "id": "S8-07",
+      "decision": "Add a separate single-seed three-epoch pilot",
+      "classification": "Requested execution mode; unreported diagnostic choice",
+      "rationale_and_limitations": "All3 models, full train/validation subsets, no test, matching smoke prerequisite; never mixed into Figure8. Full30epochs/five paired seeds unchanged."
+    },
+    {
+      "id": "S8-08",
+      "decision": "Keep original strict checkpoint identity and epoch-boundary resume",
+      "classification": "Approved reproducibility policy retained",
+      "rationale_and_limitations": "Different GPU/library/runtime can fail exact resume. Fresh runs support any verified compatible GPU; no silent cross-hardware conversion or bitwise promise."
+    },
+    {
+      "id": "S8-09",
+      "decision": "Observe hardware and derive estimates only from actual shapes/pilot timings",
+      "classification": "Explicit no-fabrication constraint",
+      "rationale_and_limitations": "RAM/disk/GPU queried at execution; channel timing measured. Pilot warm-up excluded for conditional extrapolation; no invented time, price, memory or consumption."
+    },
+    {
+      "id": "S8-10",
+      "decision": "Preserve preinstalled stack; runtime compatibility is checked not presumed",
+      "classification": "Environment implementation policy",
+      "rationale_and_limitations": "Pinned4.0.5 metadata and official Colab version example consulted. No automatic scientific-stack downgrade or Torch/CUDA replacement; restart instructions explicit."
+    },
+    {
+      "id": "S8-11",
+      "decision": "Audit and package the standalone notebook with scoped tests and checksums",
+      "classification": "Final deliverable requirement",
+      "rationale_and_limitations": "71 cells compile;20 groups PASS in local CPU plot-only route.38 body hashes identical and115 scientific definitions AST-identical. Archive/control fixtures and Stage7 math/rendering checks executed; no real-data/Torch/Drive checks faked."
+    },
+    {
+      "id": "S8-12",
+      "decision": "Finish implementation without declaring experimental reproduction",
+      "classification": "Evidence boundary",
+      "rationale_and_limitations": "Actual Colab/Drive/data/Torch/smoke/pilot/full/resume/empirical comparison pending. Dataset legacy equivalence and Figure8 split ambiguity remain documented; user executes step by step."
+    },
+    {
+      "id": "RTF-01",
+      "decision": "Fix best-effort logging before storage initialization; retain declared NumPy bound and original failure evidence",
+      "classification": "User-reported runtime bug correction; no scientific change",
+      "rationale_and_limitations": "Six local artificial regression checks passed and CPU plot-route audit reran. User NumPy2.4.6 and CPU-only Torch require runtime/GPU selection; no downgrade or compatible Colab PASS claimed."
+    },
+    {
+      "id": "BS3-ID-01",
+      "classification": "Runtime metadata adapter correction; no scientific change",
+      "decision": "Resolve physical TX by unique name and role, verify configured position, retain ray-tracer ID as provenance; preserve failed-attempt directories on retry",
+      "evidence": "User-reported official scenario diagnostic: TX_3/set 2/id_orig 6 at [235.504,489.504,6.0] m, coordinate assertion PASS",
+      "limits": "Local tests use metadata/file-layout fixtures only, not DeepMIMO channel samples. Full scenario loading and generation remain pending."
+    },
+    {
+      "id": "RX-Z-01",
+      "classification": "Correction of coordinate-validation expectation; original dataset preserved",
+      "decision": "Use expected receiver z=2.0 m from actual user-shared o1b_28 geometry; dynamic validation error; original 0.001 m tolerance unchanged",
+      "evidence": "User diagnostic: stored coordinates (497931,3), all z=2.0 m; RX_1/set0/id_orig1; paper IV-A does not specify receiver height",
+      "supersedes": "Incorrect MIG-06 assumption that official UG1 has height 1.5 m",
+      "limits": "No dataset coordinates or scientific processing modified; local geometry unit tests only; real loading/generation still pending"
+    }
+  ],
+  "local_verification_records": [
+    "stage2_local_verification.json",
+    "stage3_local_verification.json",
+    "stage4_local_verification.json"
+  ],
+  "dataset_source_record": "dataset_source_manifest.json",
+  "stage5": "Approved at implementation level; previous code unchanged; Torch runtime verification still pending",
+  "dataset_availability_record": "dataset_availability_investigation.json",
+  "stage4_fixture_scope": "Artificial vectors/channels solely for mathematical unit tests, explicitly authorized; not a dataset substitution",
+  "approved_stage2_stage3_code_modified": false,
+  "migration_authorization": "Explicit user approval of DeepMIMO4.0.5/o1b_28 and affected Stage2/3 edits",
+  "stage3_runtime_finding": "User explicitly approved both two-line parameter API fixes; applied; values/mathematics/selection/preprocessing unchanged",
+  "stage6": "Approved at implementation level; training code preserved, Torch runtime/real-data execution pending",
+  "stage7": "Approved; scientific/statistical implementation retained; actual comparison pending",
+  "stage8": "Colab mode/storage/pilot/audit/package complete; local fixture/static verification only; target execution NOT_RUN"
+}

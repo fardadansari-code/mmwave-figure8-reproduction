@@ -1,0 +1,39 @@
+{
+  "execution": {
+    "mode": "environment",
+    "allow_training": false,
+    "resume_mode": "full"
+  },
+  "drive": {
+    "enabled": null,
+    "mountpoint": "/content/drive",
+    "project_root": "/content/drive/MyDrive/mmwave_figure8"
+  },
+  "paths": {
+    "local_root": "/content/figure8",
+    "scenario_dir": null,
+    "prepared_run_dir": null,
+    "plot_results_dir": null,
+    "plot_output_dir": null
+  },
+  "dataset": {
+    "reuse_completed": true,
+    "force_generate": false,
+    "channel_chunk_size": 1024,
+    "max_chunk_channel_gib": 1.0,
+    "persist_scenario": true,
+    "persist_prepared": true
+  },
+  "pilot": {
+    "epochs": 3,
+    "seeds": [
+      42
+    ]
+  },
+  "runtime": {
+    "cpu_diagnostic_only": false
+  },
+  "verification": {
+    "run_local_unit_tests": true
+  }
+}

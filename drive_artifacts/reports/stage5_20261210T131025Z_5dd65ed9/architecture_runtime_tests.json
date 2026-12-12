@@ -1,0 +1,652 @@
+{
+  "record_type": "ARCHITECTURE_ARTIFICIAL_TENSOR_UNIT_TESTS_ONLY",
+  "checked_at_utc": "2026-12-10T13:18:46.049117+00:00",
+  "torch_version": "2.11.0+cu130",
+  "architecture_id": "1d305de20bf6bee58fc6c93c0cf81693116d4ced972b1b117a33d0aeff6bd03a",
+  "config": {
+    "branch": 1,
+    "input_channels": 1,
+    "input_length": 16,
+    "classes": 64,
+    "width": 8,
+    "heads": 4,
+    "stem": {
+      "kernel": 3,
+      "stride": 1,
+      "padding": 1,
+      "pool_kernel": 2,
+      "pool_stride": 2
+    },
+    "local": {
+      "kernel": 3,
+      "stride": 1,
+      "padding": 1,
+      "activation": "identity"
+    },
+    "post": {
+      "kernel": 1,
+      "stride": 1,
+      "padding": 0,
+      "activation": "identity"
+    },
+    "transformer": {
+      "mlp_ratio": 1,
+      "residual_layout": "figure2_single_norm",
+      "positional_encoding": "none",
+      "dropout": 0.0,
+      "gelu_approximate": "none"
+    },
+    "gate": {
+      "expansion_ratio": 1,
+      "ordering": [
+        "cnn",
+        "transformer"
+      ]
+    },
+    "layers": {
+      "conv_bias": true,
+      "linear_bias": true,
+      "batchnorm_eps": 1e-05,
+      "batchnorm_momentum": 0.1,
+      "batchnorm_affine": true,
+      "batchnorm_track_running_stats": true,
+      "layernorm_eps": 1e-05,
+      "layernorm_affine": true
+    },
+    "initialization": {
+      "seed": 42,
+      "policy": "pytorch_defaults_with_matched_ablation_components"
+    },
+    "verification": {
+      "batch_size": 3,
+      "seed": 2026,
+      "atol": 1e-06,
+      "rtol": 1e-05,
+      "device": "cpu",
+      "cuda_smoke_if_available": true,
+      "temp_root": null,
+      "report_dir": null
+    }
+  },
+  "models": {
+    "cnn": {
+      "status": "PASS",
+      "input_shape": [
+        3,
+        1,
+        16
+      ],
+      "logits_shape": [
+        3,
+        64
+      ],
+      "intermediate_shapes": {
+        "local": [
+          3,
+          8,
+          8
+        ],
+        "input": [
+          3,
+          1,
+          16
+        ],
+        "stem_conv": [
+          3,
+          8,
+          16
+        ],
+        "stem_activation": [
+          3,
+          8,
+          16
+        ],
+        "stem_pool": [
+          3,
+          8,
+          8
+        ],
+        "core_output": [
+          3,
+          8,
+          8
+        ],
+        "post_conv": [
+          3,
+          8,
+          8
+        ],
+        "head_gap": [
+          3,
+          8
+        ],
+        "logits": [
+          3,
+          64
+        ]
+      },
+      "trainable_parameters": 896,
+      "dominant_macs_per_sample": 2944,
+      "dominant_multiply_add_flops_per_sample": 5888,
+      "executed_conv_linear_calls": [
+        {
+          "module": "stem_conv",
+          "macs_in_batch": 1152,
+          "actual_output_shape": [
+            3,
+            8,
+            16
+          ]
+        },
+        {
+          "module": "core.conv",
+          "macs_in_batch": 4608,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "post_conv",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "head",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            64
+          ]
+        }
+      ],
+      "all_parameter_gradients_connected_and_finite": true,
+      "parameter_update_performed": false,
+      "nonzero_parameter_gradient_tensors": 10
+    },
+    "transformer": {
+      "status": "PASS",
+      "input_shape": [
+        3,
+        1,
+        16
+      ],
+      "logits_shape": [
+        3,
+        64
+      ],
+      "intermediate_shapes": {
+        "q": [
+          3,
+          4,
+          8,
+          2
+        ],
+        "k": [
+          3,
+          4,
+          8,
+          2
+        ],
+        "v": [
+          3,
+          4,
+          8,
+          2
+        ],
+        "attention_scores": [
+          3,
+          4,
+          8,
+          8
+        ],
+        "attention_weights": [
+          3,
+          4,
+          8,
+          8
+        ],
+        "attention_context": [
+          3,
+          8,
+          8
+        ],
+        "attention_projected": [
+          3,
+          8,
+          8
+        ],
+        "tokens": [
+          3,
+          8,
+          8
+        ],
+        "attention_residual": [
+          3,
+          8,
+          8
+        ],
+        "mlp_normalized": [
+          3,
+          8,
+          8
+        ],
+        "ffn_hidden": [
+          3,
+          8,
+          8
+        ],
+        "mlp_output": [
+          3,
+          8,
+          8
+        ],
+        "global_features": [
+          3,
+          8,
+          8
+        ],
+        "input": [
+          3,
+          1,
+          16
+        ],
+        "stem_conv": [
+          3,
+          8,
+          16
+        ],
+        "stem_activation": [
+          3,
+          8,
+          16
+        ],
+        "stem_pool": [
+          3,
+          8,
+          8
+        ],
+        "core_output": [
+          3,
+          8,
+          8
+        ],
+        "post_conv": [
+          3,
+          8,
+          8
+        ],
+        "head_gap": [
+          3,
+          8
+        ],
+        "logits": [
+          3,
+          64
+        ]
+      },
+      "trainable_parameters": 1144,
+      "dominant_macs_per_sample": 5504,
+      "dominant_multiply_add_flops_per_sample": 11008,
+      "executed_conv_linear_calls": [
+        {
+          "module": "stem_conv",
+          "macs_in_batch": 1152,
+          "actual_output_shape": [
+            3,
+            8,
+            16
+          ]
+        },
+        {
+          "module": "core.attention.q_proj",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "core.attention.k_proj",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "core.attention.v_proj",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "core.attention.out_proj",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "core.fc1",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "core.fc2",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "post_conv",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "head",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            64
+          ]
+        }
+      ],
+      "all_parameter_gradients_connected_and_finite": true,
+      "parameter_update_performed": false,
+      "nonzero_parameter_gradient_tensors": 22
+    },
+    "jct": {
+      "status": "PASS",
+      "input_shape": [
+        3,
+        1,
+        16
+      ],
+      "logits_shape": [
+        3,
+        64
+      ],
+      "intermediate_shapes": {
+        "q": [
+          3,
+          4,
+          8,
+          2
+        ],
+        "k": [
+          3,
+          4,
+          8,
+          2
+        ],
+        "v": [
+          3,
+          4,
+          8,
+          2
+        ],
+        "attention_scores": [
+          3,
+          4,
+          8,
+          8
+        ],
+        "attention_weights": [
+          3,
+          4,
+          8,
+          8
+        ],
+        "attention_context": [
+          3,
+          8,
+          8
+        ],
+        "attention_projected": [
+          3,
+          8,
+          8
+        ],
+        "tokens": [
+          3,
+          8,
+          8
+        ],
+        "attention_residual": [
+          3,
+          8,
+          8
+        ],
+        "mlp_normalized": [
+          3,
+          8,
+          8
+        ],
+        "ffn_hidden": [
+          3,
+          8,
+          8
+        ],
+        "mlp_output": [
+          3,
+          8,
+          8
+        ],
+        "global_features": [
+          3,
+          8,
+          8
+        ],
+        "gate_gap": [
+          3,
+          8
+        ],
+        "gate_hidden": [
+          3,
+          8
+        ],
+        "gate_logits": [
+          3,
+          2
+        ],
+        "gate_weights": [
+          3,
+          2
+        ],
+        "local": [
+          3,
+          8,
+          8
+        ],
+        "fused": [
+          3,
+          8,
+          8
+        ],
+        "input": [
+          3,
+          1,
+          16
+        ],
+        "stem_conv": [
+          3,
+          8,
+          16
+        ],
+        "stem_activation": [
+          3,
+          8,
+          16
+        ],
+        "stem_pool": [
+          3,
+          8,
+          8
+        ],
+        "core_output": [
+          3,
+          8,
+          8
+        ],
+        "post_conv": [
+          3,
+          8,
+          8
+        ],
+        "head_gap": [
+          3,
+          8
+        ],
+        "logits": [
+          3,
+          64
+        ]
+      },
+      "trainable_parameters": 1434,
+      "dominant_macs_per_sample": 7120,
+      "dominant_multiply_add_flops_per_sample": 14240,
+      "executed_conv_linear_calls": [
+        {
+          "module": "stem_conv",
+          "macs_in_batch": 1152,
+          "actual_output_shape": [
+            3,
+            8,
+            16
+          ]
+        },
+        {
+          "module": "core.local.conv",
+          "macs_in_batch": 4608,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "core.global_branch.attention.q_proj",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "core.global_branch.attention.k_proj",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "core.global_branch.attention.v_proj",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "core.global_branch.attention.out_proj",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "core.global_branch.fc1",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "core.global_branch.fc2",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "core.gate.fc1",
+          "macs_in_batch": 192,
+          "actual_output_shape": [
+            3,
+            8
+          ]
+        },
+        {
+          "module": "core.gate.fc2",
+          "macs_in_batch": 48,
+          "actual_output_shape": [
+            3,
+            2
+          ]
+        },
+        {
+          "module": "post_conv",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            8,
+            8
+          ]
+        },
+        {
+          "module": "head",
+          "macs_in_batch": 1536,
+          "actual_output_shape": [
+            3,
+            64
+          ]
+        }
+      ],
+      "all_parameter_gradients_connected_and_finite": true,
+      "parameter_update_performed": false,
+      "nonzero_parameter_gradient_tensors": 28
+    }
+  },
+  "matched_initial_values_independent_storage": "PASS",
+  "adaptive_gate_neutral_input_dependent_convex_weights": "PASS",
+  "token_axis_and_no_positional_encoding_permutation_check": "PASS",
+  "existing_dataset_dataloader_interface": "PASS_ARTIFICIAL_TEMP_FILES_ONLY",
+  "cuda_smoke": "PASS_CPU_GPU_FIXTURE_LOGITS_AGREE",
+  "training_performed": false,
+  "accuracy_evaluated": false,
+  "status": "CORE_ARCHITECTURE_UNIT_TESTS_PASSED_REVIEW_OPTIONAL_INTERFACE_GPU_STATUSES"
+}

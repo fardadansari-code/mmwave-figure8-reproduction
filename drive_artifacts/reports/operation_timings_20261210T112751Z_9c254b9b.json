@@ -1,0 +1,10 @@
+{
+  "s3-source": {
+    "elapsed_seconds": 77.28921847499987,
+    "measurement_scope": "Actual current operation only; not an estimate"
+  },
+  "s3-generation": {
+    "elapsed_seconds": 53.294779612999264,
+    "measurement_scope": "Actual current operation only; not an estimate"
+  }
+}

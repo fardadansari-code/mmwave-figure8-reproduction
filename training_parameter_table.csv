@@ -1,0 +1,18 @@
+id,parameter,value,classification,paper_location,notes
+S6-P01,Optimizer,SGD,Reported,IV-A p.9442,Same optimizer for CNN/Transformer/JCT.
+S6-P02,Learning rate,0.001,Reported,IV-A p.9442,"Configurable for disclosed sensitivity work; any change is recorded, not a recovered author value."
+S6-P03,Batch size,32,Reported,IV-A p.9442,Must match existing Stage3 loader config; no architecture-dependent batch sizes.
+S6-P04,Full epochs,30,Reported maximum,IV-A p.9442 / Fig8 p.9443,Run all30; no early stopping.
+S6-P05,Loss,Multiclass cross-entropy,Reported,IV-A p.9442,Mean minibatch CE for gradient; example-weighted sums for reporting.
+S6-P06,Split ratios,7:2:1,Reported,IV-A p.9442,Reuse saved Stage3 split/normalizer/IDs; no resplitting in training.
+S6-P07,Weight initialization,"Stage5 matched PyTorch default components, float32",Unreported; approved implementation policy,Not specified by paper,Per-run seed overrides Stage5 factory default seed; independent model storage.
+S6-P08,SGD momentum / dampening / Nesterov,0 / 0 / false default,Unreported; configurable assumptions,Not specified by paper,Optimizer momentum is distinct from Stage5 BN momentum0.1.
+S6-P09,Weight decay,0 default,Unreported; configurable assumption,Not specified by paper,"Logged loss is CE, not an added regularization loss."
+S6-P10,Learning-rate schedule,none default; optional explicit StepLR,Unreported; configurable assumption,Not specified by paper,StepLR only uses epoch count; never test accuracy.
+S6-P11,Smoothing / clipping / AMP,0 / none / disabled,Unreported; explicit choices,Not specified by paper,FP32 and per-batch finite checks retained; smoothing/clipping settings configurable.
+S6-P12,Model selection / final test checkpoint,best validation accuracy; earliest exact tie; best-validation checkpoint,Unreported; configurable protocol,Not specified by paper,Validation loss selection or fixed last checkpoint are alternatives; no test-based choices.
+S6-P13,Figure8 metric / plotted split,overall top1; split not explicitly stated,Metric context reported; split unresolved,IV-A/B/C pp.9442-9443 / Fig8,"Primary validation curves; optional locked test diagnostics are explicitly an interpretation, not confirmed paper protocol."
+S6-P14,Full seeds / batch order / split seed,42-46 / fixed order seed31415 / saved Stage3 seed42,Course requirement plus implementation seeds,Paper does not report seeds,At least5 paired seeds; fixed split. Record separate sources of randomness.
+S6-P15,Smoke protocol,"1seed,1epoch,2train+2validation batches, no test",Implementation runtime check,Not a paper experiment,Never pooled into full results or used to represent Figure8.
+S6-P16,Uncertainty,"sample std(ddof1), Student-t CI across seeds",Implementation reporting choice,Not specified by paper,CI conditional on fixed data split; not UE population/spatial uncertainty.
+S6-P17,Resume / storage,atomic per-epoch last checkpoint plus best state/history/RNG,Implementation choice,Not specified by paper,Epoch-boundary resume; interrupted partial epoch replayed. No promise across different runtime/hardware.

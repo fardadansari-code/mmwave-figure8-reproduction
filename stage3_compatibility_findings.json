@@ -1,0 +1,59 @@
+{
+  "record_type": "APPROVED_STAGE3_RUNTIME_COMPATIBILITY_FINDING_NOT_A_DATASET_RESULT",
+  "package": "DeepMIMO==4.0.5",
+  "affected_cell": "s3-generation",
+  "locally_reproduced_failures": [
+    {
+      "operation": "copy.deepcopy(ChannelParameters)",
+      "error_type": "RecursionError",
+      "message": "maximum recursion depth exceeded"
+    },
+    {
+      "operation": "json.dumps(ChannelParameters, default=tolist)",
+      "error_type": "AttributeError",
+      "message": "tolist"
+    }
+  ],
+  "proposed_changes": [
+    {
+      "before": "json.dumps(CHANNEL_PARAMETERS, default=lambda item: item.tolist())",
+      "after": "json.dumps(CHANNEL_PARAMETERS.to_dict(), default=lambda item: item.tolist())"
+    },
+    {
+      "before": "copy.deepcopy(CHANNEL_PARAMETERS)",
+      "after": "CHANNEL_PARAMETERS.deepcopy()"
+    }
+  ],
+  "proposed_fix_checks": {
+    "plain_dictionary_JSON_export": "PASS",
+    "same_parameter_values": "PASS",
+    "preserved_ChannelParameters_type": "PASS",
+    "independent_nested_array_copies": "PASS",
+    "native_public_compute_channels_with_native_copy": "PASS; stage4_current_local_verification.json"
+  },
+  "authorization": "Explicit user approval of both substitutions received",
+  "applied_to_approved_cell": true,
+  "mathematics_changed": false,
+  "proof_patch": "tmp\\stage4_current\\proposed_stage3_compatibility_fix.patch",
+  "runtime_limit": "Isolated source test on local NumPy2.5.4 outside declared <2.3 bound; target Kaggle execution pending",
+  "no_actual_scenario_loaded": true,
+  "historical_preapproval_status": {
+    "authorization": "Awaiting user response to specific two-line correction request",
+    "applied_to_approved_cell": false
+  },
+  "status": "APPLIED_AND_LOCALLY_REVALIDATED",
+  "verification_record": "stage3_parameter_fix_verification.json",
+  "applied_fix_checks": {
+    "exactly_two_approved_generation_substitutions": "PASS",
+    "other_19_stage2_stage3_code_cells_unchanged": "PASS",
+    "stage4_math_unchanged_report_metadata_only": "PASS",
+    "all_31_notebook_code_cells_compile_and_notebook_schema": "PASS",
+    "actual_notebook_parameter_and_serialization_statements_execute": "PASS",
+    "all_explicit_parameter_fields_equal_expected_config_values": "PASS",
+    "JSON_roundtrip_values_types_and_all_fields": "PASS",
+    "actual_notebook_native_call_executes_with_independent_native_clone": "PASS",
+    "all_nested_array_values_shapes_dtypes_and_no_shared_memory": "PASS",
+    "nested_array_scalar_and_mapping_mutations_leave_original_and_export_unchanged": "PASS"
+  },
+  "current_notebook_sha256": "7eb04f0557412ac29d04458ff49b16ded56a6a7bf070e9011dcc1e85d65610fa"
+}

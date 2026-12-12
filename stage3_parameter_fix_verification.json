@@ -1,0 +1,95 @@
+{
+  "record_type": "APPROVED_STAGE3_PARAMETER_FIX_LOCAL_REGRESSION_ONLY",
+  "checked_at_utc": "2026-12-09T15:50:11.086331+00:00",
+  "package": "DeepMIMO==4.0.5",
+  "authorization": "Explicit user approval of CHANNEL_PARAMETERS.deepcopy() and CHANNEL_PARAMETERS.to_dict()",
+  "applied_to_approved_cell": true,
+  "status": "ALL_TARGETED_CHECKS_PASSED",
+  "notebook_sha256": "7eb04f0557412ac29d04458ff49b16ded56a6a7bf070e9011dcc1e85d65610fa",
+  "generation_cell_sha256": "c52d32d3bfd37eb088d5a539c21ba1d2656a46d41d950e99556a0eefb076788d",
+  "pre_fix_generation_cell_sha256": "eb5069fb9d7fec7e974bb8de28fa987b8ae9f5c86f7b7e8189848c3f28ca2fc1",
+  "checks": {
+    "exactly_two_approved_generation_substitutions": "PASS",
+    "other_19_stage2_stage3_code_cells_unchanged": "PASS",
+    "stage4_math_unchanged_report_metadata_only": "PASS",
+    "all_31_notebook_code_cells_compile_and_notebook_schema": "PASS",
+    "actual_notebook_parameter_and_serialization_statements_execute": "PASS",
+    "all_explicit_parameter_fields_equal_expected_config_values": "PASS",
+    "JSON_roundtrip_values_types_and_all_fields": "PASS",
+    "actual_notebook_native_call_executes_with_independent_native_clone": "PASS",
+    "all_nested_array_values_shapes_dtypes_and_no_shared_memory": "PASS",
+    "nested_array_scalar_and_mapping_mutations_leave_original_and_export_unchanged": "PASS"
+  },
+  "independently_copied_array_paths": [
+    "params.bs_antenna.rotation",
+    "params.bs_antenna.shape",
+    "params.ofdm.selected_subcarriers",
+    "params.ue_antenna.rotation",
+    "params.ue_antenna.shape"
+  ],
+  "fixture_native_shape": [
+    2,
+    1,
+    64,
+    2
+  ],
+  "fixture_native_dtype": "complex64",
+  "tested_effective_path_count": 2,
+  "path_count_scope": "Two fixture ray columns only; no actual scenario path cap/count inferred",
+  "exported_parameters_for_fixture_only": {
+    "bs_antenna": {
+      "shape": [
+        64,
+        1
+      ],
+      "spacing": 0.5,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radiation_pattern": "isotropic"
+    },
+    "ue_antenna": {
+      "shape": [
+        1,
+        1
+      ],
+      "spacing": 0.5,
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "radiation_pattern": "isotropic"
+    },
+    "doppler": false,
+    "num_paths": 2,
+    "freq_domain": false,
+    "ofdm": {
+      "subcarriers": 1,
+      "selected_subcarriers": [
+        0
+      ],
+      "bandwidth": 1000000000.0,
+      "rx_filter": false
+    }
+  },
+  "unchanged_scope": [
+    "All channel-generation configuration values",
+    "Mathematical formulations and canonical helpers",
+    "Scenario/BS/user selection",
+    "Normalization, splitting and preprocessing"
+  ],
+  "local_runtime": {
+    "python": "3.15.2",
+    "numpy": "2.5.4",
+    "deepmimo_source": "Official wheel in isolated validation tree; no global installation changed",
+    "supported_dependency_environment": false
+  },
+  "limitations": [
+    "Local NumPy is outside the pinned <2.3 bound; passing tests do not certify supported installation",
+    "No original scenario loaded; no real-data statistics or experiments",
+    "Actual o1b_28/Kaggle/PyTorch/CUDA and full generation-cell execution remain pending"
+  ]
+}

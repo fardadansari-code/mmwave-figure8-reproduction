@@ -1,0 +1,1931 @@
+{
+  "record_type": "ACTUAL_SAVED_EXPERIMENT_PLOTTING_METADATA",
+  "utc": "2026-12-11T02:12:56.054229+00:00",
+  "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+  "export_id": "50e59d19be2461e3ab05254fd657570a255b4db068b37c1b29ead3d627ea6692",
+  "source_id": "c2949b23df2db992029abe741adb2ac0ff93c737077ea3b76c117947adcfe1f1",
+  "source_result_root": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f",
+  "source_file_sha256": {
+    "experiment_manifest.json": "f0aee585d4b1b1a8eb17cc21d8fe6bbce04c45282b0c2204320d605b21b28aee",
+    "locked_protocol_and_plan.json": "d46882b955b010db099dc80d0d2708e17681928a0ea5691693655b0ad9be9695",
+    "all_epoch_metrics.csv": "9c2b5aaea65eb52f5d3816477d930c04a217c31829eb8ae6e11f9757851390d3",
+    "cnn/seed_42/run_summary.json": "60e739b6459a33dbe6ba820eccc1aeaaccdbfd11e05bb01e0b9bad01445eef38",
+    "cnn/seed_42/epochs.csv": "e02e1801660ba642be4d3e1de73c99fd9432f30fa60ede31c00a11abed96221a",
+    "cnn/seed_42/final_test.json": "56d5af567316d4495fef7806d6ade7d946f8eedfb0022c8bab49e2ff453bc87b",
+    "cnn/seed_43/run_summary.json": "74285c2b662cebe1d5f3ba7672840a14b89fa422966f012b4162962509ebf3d0",
+    "cnn/seed_43/epochs.csv": "7583c06c124c5b29f725e5b8105908e5efb1cf41459b192936cc5fbb0a981264",
+    "cnn/seed_43/final_test.json": "6faf7b2d97ae74da273219873b6519e088b98d66ed674da7050c61dcc2240313",
+    "cnn/seed_44/run_summary.json": "0b006ea7268815834cda4695cc5af2a49285c54628c9dddbee7e74f191c1c76c",
+    "cnn/seed_44/epochs.csv": "221cd9ef7f65648ef394eec8956e2af340b59645b54e2b71a44d4a8d3d692ec3",
+    "cnn/seed_44/final_test.json": "0d8595ca888dd7dbf7d197b34a21e30068ce744802164ecd5934e36b0e02cfdf",
+    "cnn/seed_45/run_summary.json": "36e384e758dceaf4dfe05f140b466794fbbe133966dee63c93fcf7f633bf1a9c",
+    "cnn/seed_45/epochs.csv": "d474fe4969008abf24711e0960ae0b5843a4f89445d219fd8bfaa0a512a45401",
+    "cnn/seed_45/final_test.json": "6fdc1d08b9a2bb5814b247dece965ec1f3f7c60ffa1f888dd9333865f818f09b",
+    "cnn/seed_46/run_summary.json": "82aa292c333a4a1b53599dea53a0ca4c33ec29e9046f70d119e12bf00e7fd4df",
+    "cnn/seed_46/epochs.csv": "a3a6c8bb8918fddafbf71e56ad5bf52cb4dc5020255ea205fb6218cc73a74327",
+    "cnn/seed_46/final_test.json": "acef648656279ba0687c5c4dd43404cc86f52be59bd6148009df8df6191e05d9",
+    "transformer/seed_42/run_summary.json": "6145021d732003636df5e66ca7fe2196ed0fc5a6b50735f8195f454ce8715f9a",
+    "transformer/seed_42/epochs.csv": "0a1c1b4b3dd5c830c00c71980d8b188fe2bcd2c52351fe136535d7b3ec05cfb5",
+    "transformer/seed_42/final_test.json": "e82136df379cd88c0cd7f24d32f562ca5369b1caaf7c7b1e3f0248811f3b45c5",
+    "transformer/seed_43/run_summary.json": "9a88fc89779cc6bda148052595fcc9686df9ce122964ebe8fb1abfc377307948",
+    "transformer/seed_43/epochs.csv": "df7ad82526bfbdc22f72625e3539b24d01d8d77a50f9fe38b0417d0f0d7389ef",
+    "transformer/seed_43/final_test.json": "7aefea705c012532ce45d905a37888cb856cb8f2fc1187e3e7da0826403c2933",
+    "transformer/seed_44/run_summary.json": "cf177a7d618a2b6bc6c4cf70bfff2c7917e2ac187374e18a8a6b78a6db1bcc24",
+    "transformer/seed_44/epochs.csv": "411af79d56cc5950cff85ba36327049275b39a57cf76b0a93deca254443be6f9",
+    "transformer/seed_44/final_test.json": "3d72ce2a6dfcf8989076dd389471ca381a84e7a03e554fde7dc26d7c484b18e8",
+    "transformer/seed_45/run_summary.json": "e2a548a8231d07211f55a0eb313c326f89907ce9e7a87802be9b285244e9762f",
+    "transformer/seed_45/epochs.csv": "b1738e0086c19f7ffb100b0bc7561b59a95b2210e56c2106a739ff5ae4df7f8c",
+    "transformer/seed_45/final_test.json": "2c375a7bd4df88ed9c1214080bdb39de984f1f7e17596e382db53b86f10e0601",
+    "transformer/seed_46/run_summary.json": "9d20bfa3c3dfe3fb9b43bcc414a4c68daefa7fe28a9637c1d99fa2b8fbd47a50",
+    "transformer/seed_46/epochs.csv": "43a03abf0d0e75726d5bfa74753293b4c5cc4f964d879af50a8860f7e7134187",
+    "transformer/seed_46/final_test.json": "22e99ddbc09203f20a46b49f6080a20cc090cea104bbf75fd9ac691492c507a9",
+    "jct/seed_42/run_summary.json": "85420af7b9ffab136de0e552e016a8c816b8bd298324190b62619280e055f7f7",
+    "jct/seed_42/epochs.csv": "c67056e1ab0b229855b25daf1df887a7457dea23b785960a4228ad4c5216aa87",
+    "jct/seed_42/final_test.json": "b123a322960bbcbacb070d6360ac672acd57171e14dc4f5fd11c9a534fff1644",
+    "jct/seed_43/run_summary.json": "f2b5b967b132f64b23af0e56564479f0c1495d6df7ebb12badfa24ad5a7dbd1b",
+    "jct/seed_43/epochs.csv": "a64c8c13e1a9079914f450ded88c7948aae56b3620b943b2c43a04bc41a04618",
+    "jct/seed_43/final_test.json": "58b81bb75566b390767a74717e7eb7407f3243dd058662e19e52f0c3aca13e54",
+    "jct/seed_44/run_summary.json": "9450f9564956bc4224fa3e0aa8829351b9aea444686687c336fd176230fdec2c",
+    "jct/seed_44/epochs.csv": "31ee12efa1ba55068cc18afe9aed549cfbadbf945308d8695ec6ca65162d200a",
+    "jct/seed_44/final_test.json": "3e2a5d2937e6e0c4c819cf300971072f38d1ce9d18c83966f850eabd16b54ef5",
+    "jct/seed_45/run_summary.json": "737ea9ba19895f58dc3f32da0f0b9f93adf0ba4ae16bea0c9da6dfbb299a5efc",
+    "jct/seed_45/epochs.csv": "965d377ea93b140258b65dde6782af9c60e95eff3d428f408473b807d436892e",
+    "jct/seed_45/final_test.json": "2b387e446c4fc28dabc32555b168ca8841b67129be585ab12ab2da9017195bd2",
+    "jct/seed_46/run_summary.json": "28759dec453c410de7569a682ac85565250ae53a3f1580be5fc8f1d211113195",
+    "jct/seed_46/epochs.csv": "da4592986b82731febb34174f922ec9d538ccf9fb4484ce6c917b7dba17afbde",
+    "jct/seed_46/final_test.json": "2fcd606f83aad315f9d8e1dcfe41ce3c7530d17babdeceab8ad8380e1636bcd4",
+    "final_test_per_seed.csv": "e879d417701b42ac7c8ad6efa7d690e022efa58be5799b8c3d8750a1fca24ec0",
+    "invocation_20261210T144044Z_f2a2e050_d7f3ab59.json": "09bfea018073067b2fa3bb7942e679f920dd61af1bcf34878480297dea9af9ec"
+  },
+  "stage6_manifest": {
+    "status": "COMPLETE",
+    "record_type": "REAL_DATA_TRAINING_EXPERIMENT",
+    "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+    "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+    "execution_mode": "full",
+    "plan": {
+      "mode": "full",
+      "models": [
+        "cnn",
+        "transformer",
+        "jct"
+      ],
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "epochs": 30,
+      "batch_caps": null
+    },
+    "runs": [
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "cnn",
+        "seed": 42,
+        "initialization_seed": 42,
+        "initial_state_hash": "05adf54640dc56bea4e34e70ccf756fc57375fb4a8ebb0e10b4ac36b8c8b3c4d",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 27,
+        "selected_test_epoch": 27,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "cnn",
+            "seed": 42,
+            "planned_epochs": 30,
+            "initial_state_hash": "05adf54640dc56bea4e34e70ccf756fc57375fb4a8ebb0e10b4ac36b8c8b3c4d",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 27,
+          "selected_state_hash": "c61da55c8756052606c10112b6674cc6739695e98f69d587eb3c01b6c263a269",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 1.2941668119291678,
+            "accuracy": 0.5898339101763297,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.5898339101763297,
+              "3": 0.8545126871326466,
+              "5": 0.9156853509185116
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 1528.2086241710094,
+        "current_invocation_wall_seconds": 1532.8312609289987,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_42",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_42"
+      },
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "cnn",
+        "seed": 43,
+        "initialization_seed": 43,
+        "initial_state_hash": "9652268eaf86d5acff1137efa9bc7ef120258aea84a7254f23ed4a437868fccf",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 30,
+        "selected_test_epoch": 30,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "cnn",
+            "seed": 43,
+            "planned_epochs": 30,
+            "initial_state_hash": "9652268eaf86d5acff1137efa9bc7ef120258aea84a7254f23ed4a437868fccf",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 30,
+          "selected_state_hash": "29ffe335d27e55b601712dc0d2ec8516d20a55114b0fbac938e603c3e273e29f",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 1.3685625999675837,
+            "accuracy": 0.5714227201048557,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.5714227201048557,
+              "3": 0.850642036494706,
+              "5": 0.904810665792869
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 1536.3022457669995,
+        "current_invocation_wall_seconds": 1540.8904531709995,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_43",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_43"
+      },
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "cnn",
+        "seed": 44,
+        "initialization_seed": 44,
+        "initial_state_hash": "a97f7512e58b25b8c78740cb5228ec1e9aa2176c47919064349a8a1ebc156b0e",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 30,
+        "selected_test_epoch": 30,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "cnn",
+            "seed": 44,
+            "planned_epochs": 30,
+            "initial_state_hash": "a97f7512e58b25b8c78740cb5228ec1e9aa2176c47919064349a8a1ebc156b0e",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 30,
+          "selected_state_hash": "6713b75a180aacd370e8199a3ae30f5ac0e511c3a9a0c4457742cc0997dd5768",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 1.2049047108419566,
+            "accuracy": 0.5864752503635134,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.5864752503635134,
+              "3": 0.8721046918839215,
+              "5": 0.9212762907288702
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 1548.8653904150033,
+        "current_invocation_wall_seconds": 1553.513397323999,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_44",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_44"
+      },
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "cnn",
+        "seed": 45,
+        "initialization_seed": 45,
+        "initial_state_hash": "cff68410aa4c365d22fc9ca659656929cfdc2aec53a0147a686b21bfa55b452b",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 30,
+        "selected_test_epoch": 30,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "cnn",
+            "seed": 45,
+            "planned_epochs": 30,
+            "initial_state_hash": "cff68410aa4c365d22fc9ca659656929cfdc2aec53a0147a686b21bfa55b452b",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 30,
+          "selected_state_hash": "e4e982f8e17ec1ba0a071a5d21fc974d7d9d3184a2614acd4037fa329b983454",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 1.3012088245253646,
+            "accuracy": 0.580003686333941,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.580003686333941,
+              "3": 0.8513997829158901,
+              "5": 0.9080464478076553
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 1549.9458219910048,
+        "current_invocation_wall_seconds": 1554.6248236780011,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_45",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_45"
+      },
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "cnn",
+        "seed": 46,
+        "initialization_seed": 46,
+        "initial_state_hash": "ea31b7907a80a7719f772191252969c9bae5e6829fa5b0c0f0b5b848d0130dd2",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 30,
+        "selected_test_epoch": 30,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "cnn",
+            "seed": 46,
+            "planned_epochs": 30,
+            "initial_state_hash": "ea31b7907a80a7719f772191252969c9bae5e6829fa5b0c0f0b5b848d0130dd2",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 30,
+          "selected_state_hash": "b1a8c8f588ed340d454c36dd06e41ec0090a8edf3200043108779a27c2cadcb3",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 1.3032471088196225,
+            "accuracy": 0.5867005263265682,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.5867005263265682,
+              "3": 0.8507239550267259,
+              "5": 0.9063466382682422
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 1536.7723295839933,
+        "current_invocation_wall_seconds": 1541.4752091840019,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_46",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/cnn/seed_46"
+      },
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "transformer",
+        "seed": 42,
+        "initialization_seed": 42,
+        "initial_state_hash": "01961d70a13cfb55b7d5ae7c3ce49c59977d7b50f292d43b9af253699364030a",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 29,
+        "selected_test_epoch": 29,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "transformer",
+            "seed": 42,
+            "planned_epochs": 30,
+            "initial_state_hash": "01961d70a13cfb55b7d5ae7c3ce49c59977d7b50f292d43b9af253699364030a",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 29,
+          "selected_state_hash": "95c56da15e2940f75fc897d4365352ae74d04cf5ebb175d9101dac24b4dda2f6",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 1.1614061343989466,
+            "accuracy": 0.6268610866493273,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.6268610866493273,
+              "3": 0.8339511355956502,
+              "5": 0.8966392922238834
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 2987.971174319009,
+        "current_invocation_wall_seconds": 2995.0834321680013,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_42",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_42"
+      },
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "transformer",
+        "seed": 43,
+        "initialization_seed": 43,
+        "initial_state_hash": "098456d5726e35ce96d47e42342e97ef71eba26a09702318921a048702b4cfb9",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 29,
+        "selected_test_epoch": 29,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "transformer",
+            "seed": 43,
+            "planned_epochs": 30,
+            "initial_state_hash": "098456d5726e35ce96d47e42342e97ef71eba26a09702318921a048702b4cfb9",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 29,
+          "selected_state_hash": "b8eac4d179ef8540493b2e9129e1870062168b82dab5baebb309f2ec1f187396",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 1.260882272099059,
+            "accuracy": 0.6130168547379631,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.6130168547379631,
+              "3": 0.8310839869749534,
+              "5": 0.8894714206721416
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 2984.9284657899952,
+        "current_invocation_wall_seconds": 2991.8817351129983,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_43",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_43"
+      },
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "transformer",
+        "seed": 44,
+        "initialization_seed": 44,
+        "initial_state_hash": "085dd804b49de9afa9b22f0b08bf4e57f7bfa86a7fa71d8e898fc0a6bc93d778",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 30,
+        "selected_test_epoch": 30,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "transformer",
+            "seed": 44,
+            "planned_epochs": 30,
+            "initial_state_hash": "085dd804b49de9afa9b22f0b08bf4e57f7bfa86a7fa71d8e898fc0a6bc93d778",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 30,
+          "selected_state_hash": "951a5ff11a3e9778b4ed521735af78d9b5e7dd11e0863328b3a5862b18810379",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 1.1514681655342236,
+            "accuracy": 0.6310184521493375,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.6310184521493375,
+              "3": 0.8420815498986258,
+              "5": 0.9016363226770976
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 3005.127875678998,
+        "current_invocation_wall_seconds": 3012.2538872270015,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_44",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_44"
+      },
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "transformer",
+        "seed": 45,
+        "initialization_seed": 45,
+        "initial_state_hash": "6ca1336023dd979c1dae4801d403713ea0bb54b9f822763e3e5164af285bac09",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 28,
+        "selected_test_epoch": 28,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "transformer",
+            "seed": 45,
+            "planned_epochs": 30,
+            "initial_state_hash": "6ca1336023dd979c1dae4801d403713ea0bb54b9f822763e3e5164af285bac09",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 28,
+          "selected_state_hash": "0e447f5c594b80393a165920e2a0fcccd063ec1e3746ae1a0c5bd5078245915c",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 1.1086791087789645,
+            "accuracy": 0.6364455548956562,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.6364455548956562,
+              "3": 0.8507853939257408,
+              "5": 0.9095414610170186
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 3001.514667095991,
+        "current_invocation_wall_seconds": 3008.4686471960013,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_45",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_45"
+      },
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "transformer",
+        "seed": 46,
+        "initialization_seed": 46,
+        "initial_state_hash": "f2e3a07112b6e36f8e4e56713929a9fbfe73b3acae8ec88ccbf783d6151fb87c",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 28,
+        "selected_test_epoch": 28,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "transformer",
+            "seed": 46,
+            "planned_epochs": 30,
+            "initial_state_hash": "f2e3a07112b6e36f8e4e56713929a9fbfe73b3acae8ec88ccbf783d6151fb87c",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 28,
+          "selected_state_hash": "82ec3f378d3b55095daca8b13da788665bb24af5d370d4e42192692212933fa1",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 1.2779155269021953,
+            "accuracy": 0.6061766573143009,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.6061766573143009,
+              "3": 0.8169735198345246,
+              "5": 0.8840443179258227
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 2973.541273317016,
+        "current_invocation_wall_seconds": 2980.4734962010043,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_46",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/transformer/seed_46"
+      },
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "jct",
+        "seed": 42,
+        "initialization_seed": 42,
+        "initial_state_hash": "a8bfbc3c39ff20bd3a080c1dfa49b3ad1fbf56613e8bf7d4daccb4303b7893ba",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 30,
+        "selected_test_epoch": 30,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "jct",
+            "seed": 42,
+            "planned_epochs": 30,
+            "initial_state_hash": "a8bfbc3c39ff20bd3a080c1dfa49b3ad1fbf56613e8bf7d4daccb4303b7893ba",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 30,
+          "selected_state_hash": "da2e37bde415694bfa036a4fb4218289b99f1344a9d6d5becfd82af8a3453b2d",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 0.9915445839819925,
+            "accuracy": 0.6485285383685925,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.6485285383685925,
+              "3": 0.8985438980933461,
+              "5": 0.9430256609801553
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 3678.6301317580146,
+        "current_invocation_wall_seconds": 3686.659819859,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_42",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_42"
+      },
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "jct",
+        "seed": 43,
+        "initialization_seed": 43,
+        "initial_state_hash": "4d0b1b6b29acff0f02afc89268310cbded08ce9a62c64eed07b1018a93656ef7",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 30,
+        "selected_test_epoch": 30,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "jct",
+            "seed": 43,
+            "planned_epochs": 30,
+            "initial_state_hash": "4d0b1b6b29acff0f02afc89268310cbded08ce9a62c64eed07b1018a93656ef7",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 30,
+          "selected_state_hash": "471667fb91f06c4688a3ca32c40ef56f4b49a0056f65ec926ce514133066a62f",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 1.3688395172317886,
+            "accuracy": 0.5590939810358598,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.5590939810358598,
+              "3": 0.8519322533740196,
+              "5": 0.9071248643224313
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 3575.1962888819908,
+        "current_invocation_wall_seconds": 3583.1175617629997,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_43",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_43"
+      },
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "jct",
+        "seed": 44,
+        "initialization_seed": 44,
+        "initial_state_hash": "05075c7b36b11cf24543cbeba6e1174b39a12a18b68201300456e6c46bfdbf9f",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 27,
+        "selected_test_epoch": 27,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "jct",
+            "seed": 44,
+            "planned_epochs": 30,
+            "initial_state_hash": "05075c7b36b11cf24543cbeba6e1174b39a12a18b68201300456e6c46bfdbf9f",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 27,
+          "selected_state_hash": "6fc8702c52b898501353ce16fc3033ffed5faaf2b80a07c400ea74c9f1f5cdf5",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 1.1162702519058358,
+            "accuracy": 0.6406438796616765,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.6406438796616765,
+              "3": 0.8499457289725368,
+              "5": 0.9090089905588892
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 3526.8550119800057,
+        "current_invocation_wall_seconds": 3534.696778218,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_44",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_44"
+      },
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "jct",
+        "seed": 45,
+        "initialization_seed": 45,
+        "initial_state_hash": "8c731f0781a261ba55a454e1bc2a131484069195dca1895b27b78825f0e99644",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 25,
+        "selected_test_epoch": 25,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "jct",
+            "seed": 45,
+            "planned_epochs": 30,
+            "initial_state_hash": "8c731f0781a261ba55a454e1bc2a131484069195dca1895b27b78825f0e99644",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 25,
+          "selected_state_hash": "6eff45d372e790de36b5a91819cb8cb1575ae8a952d29bb0d7cb6252954776d1",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 1.142502084507177,
+            "accuracy": 0.6257142272010485,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.6257142272010485,
+              "3": 0.8439042372360688,
+              "5": 0.8996702779086199
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 3529.5452373169974,
+        "current_invocation_wall_seconds": 3537.306372072002,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_45",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_45"
+      },
+      {
+        "status": "COMPLETE",
+        "execution_mode": "full",
+        "model": "jct",
+        "seed": 46,
+        "initialization_seed": 46,
+        "initial_state_hash": "6e940c972a18d04bf634d2b21481b186bb2b20b15a6a49ab34dfd47e26e8824f",
+        "split_seed": 42,
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "epochs_completed": 30,
+        "best_validation_epoch": 29,
+        "selected_test_epoch": 29,
+        "test_status": "HELD_OUT_FINAL_EVALUATION_COMPLETE",
+        "final_test": {
+          "metadata": {
+            "experiment_id": "figure8_v1_8c1051061b4d_c919a9cd261f",
+            "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+            "mode": "full",
+            "model": "jct",
+            "seed": 46,
+            "planned_epochs": 30,
+            "initial_state_hash": "6e940c972a18d04bf634d2b21481b186bb2b20b15a6a49ab34dfd47e26e8824f",
+            "runtime": {
+              "torch": "2.11.0+cu130",
+              "numpy": "2.2.6",
+              "cuda_build": "13.0",
+              "device_type": "cuda",
+              "cuda_name": "Tesla T4",
+              "cuda_capability": [
+                7,
+                5
+              ],
+              "visible_cuda_count": 1,
+              "deterministic_algorithms": true,
+              "runtime_settings": {
+                "seed": 42,
+                "require_cuda": true,
+                "device_index": 0,
+                "deterministic_algorithms": true,
+                "allow_tf32": false,
+                "cublas_workspace_config": ":4096:8"
+              }
+            }
+          },
+          "selected_epoch": 29,
+          "selected_state_hash": "fd59fd860ac70721e53df959cf2440748c8d5fe38934443da2b8d7595eb6b8ff",
+          "selection_policy": "best_validation",
+          "metrics": {
+            "loss": 1.220811627352513,
+            "accuracy": 0.6136926826271273,
+            "samples": 48829,
+            "top_k": {
+              "1": 0.6136926826271273,
+              "3": 0.8341354522926949,
+              "5": 0.8967416903889083
+            }
+          },
+          "used_for_selection": false
+        },
+        "figure8_eligible_full_run": true,
+        "cumulative_epoch_seconds_excluding_checkpoint_io": 3509.2339468199934,
+        "current_invocation_wall_seconds": 3516.8596539249993,
+        "checkpoint_resume_granularity": "Completed epoch; interrupted partial epoch is replayed",
+        "result_directory": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_46",
+        "checkpoint_directory": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/jct/seed_46"
+      }
+    ],
+    "dataset": {
+      "dataset_id": "36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c",
+      "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+      "split_seed": 42,
+      "input_sha256": "c6f5a51f5aab7e6a77f9647adefa2fabb1c39b9e248231c97664f6e3cbde8750",
+      "label_sha256": "b69f877b071e8e447b13a5e9e9a0c507967aaad980703d9161ac9bcce7b87809",
+      "normalizer": {
+        "mode": "per_sample_max",
+        "fit_subset": "train_only",
+        "training_samples": 341794
+      },
+      "loader_settings": {
+        "batch_size": 32,
+        "num_workers": 0,
+        "pin_memory": true
+      },
+      "scenario": "o1b_28",
+      "physical_bs": 3
+    },
+    "aggregation": {
+      "per_epoch_rows": 360,
+      "final_seed_rows": 15,
+      "diagnostic_rows": 0
+    },
+    "result_root": "/content/drive/MyDrive/mmwave_figure8/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f",
+    "checkpoint_root": "/content/drive/MyDrive/mmwave_figure8/models/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f",
+    "figure8_eligible_full_experiment": true,
+    "paper_figure8_curve_split": "NOT_EXPLICITLY_IDENTIFIED_BY_FIGURE8_CAPTION_OR_DISCUSSION",
+    "checkpoint_selection": "VALIDATION_ONLY",
+    "epoch_test_diagnostics_enabled": false,
+    "seed_uncertainty_scope": "Fixed saved split; initialization varies, batch order fixed across seeds by default. CI is conditional across seeds, not population/spatial uncertainty.",
+    "reproduction_status": "NOT_ESTABLISHED_PENDING_ACTUAL_EXPERIMENTAL_COMPARISON"
+  },
+  "locked_protocol_and_plan": {
+    "protocol": {
+      "engine": "figure8_training_v1",
+      "architecture": {
+        "branch": 1,
+        "input_channels": 1,
+        "input_length": 16,
+        "classes": 64,
+        "width": 8,
+        "heads": 4,
+        "stem": {
+          "kernel": 3,
+          "stride": 1,
+          "padding": 1,
+          "pool_kernel": 2,
+          "pool_stride": 2
+        },
+        "local": {
+          "kernel": 3,
+          "stride": 1,
+          "padding": 1,
+          "activation": "identity"
+        },
+        "post": {
+          "kernel": 1,
+          "stride": 1,
+          "padding": 0,
+          "activation": "identity"
+        },
+        "transformer": {
+          "mlp_ratio": 1,
+          "residual_layout": "figure2_single_norm",
+          "positional_encoding": "none",
+          "dropout": 0.0,
+          "gelu_approximate": "none"
+        },
+        "gate": {
+          "expansion_ratio": 1,
+          "ordering": [
+            "cnn",
+            "transformer"
+          ]
+        },
+        "layers": {
+          "conv_bias": true,
+          "linear_bias": true,
+          "batchnorm_eps": 1e-05,
+          "batchnorm_momentum": 0.1,
+          "batchnorm_affine": true,
+          "batchnorm_track_running_stats": true,
+          "layernorm_eps": 1e-05,
+          "layernorm_affine": true
+        }
+      },
+      "initialization_policy": "pytorch_defaults_with_matched_ablation_components",
+      "dataset": {
+        "dataset_id": "36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c",
+        "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+        "split_seed": 42,
+        "input_sha256": "c6f5a51f5aab7e6a77f9647adefa2fabb1c39b9e248231c97664f6e3cbde8750",
+        "label_sha256": "b69f877b071e8e447b13a5e9e9a0c507967aaad980703d9161ac9bcce7b87809",
+        "normalizer": {
+          "mode": "per_sample_max",
+          "fit_subset": "train_only",
+          "training_samples": 341794
+        },
+        "loader_settings": {
+          "batch_size": 32,
+          "num_workers": 0,
+          "pin_memory": true
+        },
+        "scenario": "o1b_28",
+        "physical_bs": 3
+      },
+      "optimizer": {
+        "name": "SGD",
+        "learning_rate": 0.001,
+        "momentum": 0.0,
+        "dampening": 0.0,
+        "weight_decay": 0.0,
+        "nesterov": false,
+        "foreach": false
+      },
+      "scheduler": {
+        "name": "none",
+        "step_size": 10,
+        "gamma": 0.1
+      },
+      "loss": {
+        "name": "cross_entropy",
+        "label_smoothing": 0.0
+      },
+      "batch_size": 32,
+      "reproducibility": {
+        "shuffle_policy": "fixed_across_seeds",
+        "order_seed": 31415,
+        "split_policy": "reuse_saved_stage3_split"
+      },
+      "evaluation": {
+        "selection_metric": "validation_accuracy",
+        "test_checkpoint": "best_validation",
+        "record_epoch_test_diagnostics": false,
+        "top_k": [
+          1,
+          3,
+          5
+        ],
+        "confidence_level": 0.95
+      },
+      "numerics": {
+        "amp": false,
+        "gradient_clip_norm": null,
+        "finite_check_every_batch": true
+      }
+    },
+    "plan": {
+      "mode": "full",
+      "models": [
+        "cnn",
+        "transformer",
+        "jct"
+      ],
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "epochs": 30,
+      "batch_caps": null
+    }
+  },
+  "actual_invocation_snapshots": [
+    {
+      "record_type": "ACTUAL_EXPERIMENT_INVOCATION",
+      "utc": "2026-12-10T14:49:34.440012+00:00",
+      "environment": {
+        "packages": {
+          "deepmimo_distribution": "DeepMIMO",
+          "deepmimo_module": "deepmimo",
+          "deepmimo_version": "4.0.5",
+          "allow_deepmimo_install": true,
+          "wheelhouse_dir": null,
+          "torch_install_spec": null,
+          "torch_index_url": null,
+          "command_timeout_seconds": 180
+        },
+        "paths": {
+          "input_root": "/content/figure8/input",
+          "dataset_dir": null,
+          "output_root": "/content/figure8/working",
+          "output_subdirs": {
+            "models": "models",
+            "figures": "figures",
+            "results": "results",
+            "logs": "logs",
+            "cache": "cache"
+          }
+        },
+        "runtime": {
+          "seed": 42,
+          "require_cuda": true,
+          "device_index": 0,
+          "deterministic_algorithms": true,
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8"
+        }
+      },
+      "dataset_preparation": {
+        "source": {
+          "scenario_name": "o1b_28",
+          "scenario_dir": null,
+          "allow_download": true,
+          "download_root": null,
+          "official_page": "https://www.deepmimo.net/scenarios",
+          "official_catalog": "https://www.deepmimo.net/api/scenarios",
+          "official_api_docs": "https://www.deepmimo.net/docs/api/database.html",
+          "catalog_release": "v4.0.0a2",
+          "frequency_hz": 28000000000.0,
+          "frequency_atol_hz": 1.0,
+          "bs_id": 3,
+          "bs_position_m": [
+            235.504,
+            489.504,
+            6.0
+          ],
+          "bs_position_atol_m": 0.01,
+          "rx_set_name": "RX_1",
+          "rx_original_id": 1,
+          "rows_one_based": [
+            1,
+            2751
+          ],
+          "expected_grid": [
+            1,
+            2751,
+            181
+          ],
+          "grid_spacing_m": 0.2,
+          "grid_position_atol_m": 0.001,
+          "user_height_m": 2.0
+        },
+        "channel": {
+          "bs_shape": [
+            64,
+            1
+          ],
+          "ue_shape": [
+            1,
+            1
+          ],
+          "spacing_wavelengths": 0.5,
+          "bs_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ue_rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "radiation_pattern": "isotropic",
+          "fov_deg": [
+            360.0,
+            180.0
+          ],
+          "max_paths": null,
+          "chunk_size": 1024,
+          "max_chunk_channel_gib": 1.0,
+          "convention": "paper_h_from_positive_tx_coefficients",
+          "freq_domain": false,
+          "doppler": false,
+          "time_seconds": 0.0,
+          "td_api_bookkeeping_ofdm": {
+            "subcarriers": 1,
+            "selected_subcarriers": [
+              0
+            ],
+            "bandwidth": 1000000000.0,
+            "rx_filter": false
+          }
+        },
+        "beam": {
+          "count": 64,
+          "angular_span_deg": 180.0
+        },
+        "measurement": {
+          "physical_measurement_count": 64,
+          "transmit_reference_power": 1.0,
+          "noise_variance": 0.0,
+          "noise_seed": 12345
+        },
+        "preprocessing": {
+          "pool_factors": [
+            2,
+            2
+          ],
+          "normalization": "per_sample_max",
+          "invalid_policy": "error_nonfinite_drop_zero",
+          "split_ratios": [
+            0.7,
+            0.2,
+            0.1
+          ],
+          "split_seed": 42,
+          "reuse_split_file": null
+        },
+        "loader": {
+          "batch_size": 32,
+          "num_workers": 0,
+          "pin_memory": true
+        },
+        "verification": {
+          "example_count": 3,
+          "finite_chunk_size": 8192,
+          "near_tie_rtol": 1e-07,
+          "figure_dpi": 150,
+          "plot_floor_db": -60.0,
+          "histogram_bins": 120,
+          "reference_users": 32,
+          "channel_reference_rtol": 2e-05
+        }
+      },
+      "architecture": {
+        "branch": 1,
+        "input_channels": 1,
+        "input_length": 16,
+        "classes": 64,
+        "width": 8,
+        "heads": 4,
+        "stem": {
+          "kernel": 3,
+          "stride": 1,
+          "padding": 1,
+          "pool_kernel": 2,
+          "pool_stride": 2
+        },
+        "local": {
+          "kernel": 3,
+          "stride": 1,
+          "padding": 1,
+          "activation": "identity"
+        },
+        "post": {
+          "kernel": 1,
+          "stride": 1,
+          "padding": 0,
+          "activation": "identity"
+        },
+        "transformer": {
+          "mlp_ratio": 1,
+          "residual_layout": "figure2_single_norm",
+          "positional_encoding": "none",
+          "dropout": 0.0,
+          "gelu_approximate": "none"
+        },
+        "gate": {
+          "expansion_ratio": 1,
+          "ordering": [
+            "cnn",
+            "transformer"
+          ]
+        },
+        "layers": {
+          "conv_bias": true,
+          "linear_bias": true,
+          "batchnorm_eps": 1e-05,
+          "batchnorm_momentum": 0.1,
+          "batchnorm_affine": true,
+          "batchnorm_track_running_stats": true,
+          "layernorm_eps": 1e-05,
+          "layernorm_affine": true
+        },
+        "initialization": {
+          "seed": 42,
+          "policy": "pytorch_defaults_with_matched_ablation_components"
+        },
+        "verification": {
+          "batch_size": 3,
+          "seed": 2026,
+          "atol": 1e-06,
+          "rtol": 1e-05,
+          "device": "cpu",
+          "cuda_smoke_if_available": true,
+          "temp_root": null,
+          "report_dir": null
+        }
+      },
+      "training": {
+        "execution": {
+          "run_experiments": true,
+          "mode": "full",
+          "experiment_tag": "figure8_v1",
+          "resume": true,
+          "require_successful_smoke_before_full": true
+        },
+        "models": [
+          "cnn",
+          "transformer",
+          "jct"
+        ],
+        "full": {
+          "epochs": 30,
+          "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ]
+        },
+        "pilot": {
+          "epochs": 3,
+          "seeds": [
+            42
+          ]
+        },
+        "smoke": {
+          "epochs": 1,
+          "seeds": [
+            42
+          ],
+          "train_batches": 2,
+          "validation_batches": 2
+        },
+        "optimizer": {
+          "name": "SGD",
+          "learning_rate": 0.001,
+          "momentum": 0.0,
+          "dampening": 0.0,
+          "weight_decay": 0.0,
+          "nesterov": false,
+          "foreach": false
+        },
+        "scheduler": {
+          "name": "none",
+          "step_size": 10,
+          "gamma": 0.1
+        },
+        "loss": {
+          "name": "cross_entropy",
+          "label_smoothing": 0.0
+        },
+        "batch_size": 32,
+        "reproducibility": {
+          "shuffle_policy": "fixed_across_seeds",
+          "order_seed": 31415,
+          "split_policy": "reuse_saved_stage3_split"
+        },
+        "evaluation": {
+          "selection_metric": "validation_accuracy",
+          "test_checkpoint": "best_validation",
+          "record_epoch_test_diagnostics": false,
+          "top_k": [
+            1,
+            3,
+            5
+          ],
+          "confidence_level": 0.95
+        },
+        "numerics": {
+          "amp": false,
+          "gradient_clip_norm": null,
+          "finite_check_every_batch": true
+        },
+        "paths": {
+          "results_root": null,
+          "models_root": null,
+          "smoke_manifest_path": null
+        },
+        "verification": {
+          "seed": 2026,
+          "run_unit_tests": true,
+          "report_dir": null,
+          "temp_root": null
+        }
+      },
+      "preflight": {
+        "status": "ACTUAL_RUNTIME_AND_REAL_DATA_PREFLIGHT_PASSED",
+        "dataset": {
+          "dataset_id": "36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c",
+          "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+          "split_seed": 42,
+          "input_sha256": "c6f5a51f5aab7e6a77f9647adefa2fabb1c39b9e248231c97664f6e3cbde8750",
+          "label_sha256": "b69f877b071e8e447b13a5e9e9a0c507967aaad980703d9161ac9bcce7b87809",
+          "normalizer": {
+            "mode": "per_sample_max",
+            "fit_subset": "train_only",
+            "training_samples": 341794
+          },
+          "loader_settings": {
+            "batch_size": 32,
+            "num_workers": 0,
+            "pin_memory": true
+          },
+          "scenario": "o1b_28",
+          "physical_bs": 3
+        },
+        "protocol": {
+          "engine": "figure8_training_v1",
+          "architecture": {
+            "branch": 1,
+            "input_channels": 1,
+            "input_length": 16,
+            "classes": 64,
+            "width": 8,
+            "heads": 4,
+            "stem": {
+              "kernel": 3,
+              "stride": 1,
+              "padding": 1,
+              "pool_kernel": 2,
+              "pool_stride": 2
+            },
+            "local": {
+              "kernel": 3,
+              "stride": 1,
+              "padding": 1,
+              "activation": "identity"
+            },
+            "post": {
+              "kernel": 1,
+              "stride": 1,
+              "padding": 0,
+              "activation": "identity"
+            },
+            "transformer": {
+              "mlp_ratio": 1,
+              "residual_layout": "figure2_single_norm",
+              "positional_encoding": "none",
+              "dropout": 0.0,
+              "gelu_approximate": "none"
+            },
+            "gate": {
+              "expansion_ratio": 1,
+              "ordering": [
+                "cnn",
+                "transformer"
+              ]
+            },
+            "layers": {
+              "conv_bias": true,
+              "linear_bias": true,
+              "batchnorm_eps": 1e-05,
+              "batchnorm_momentum": 0.1,
+              "batchnorm_affine": true,
+              "batchnorm_track_running_stats": true,
+              "layernorm_eps": 1e-05,
+              "layernorm_affine": true
+            }
+          },
+          "initialization_policy": "pytorch_defaults_with_matched_ablation_components",
+          "dataset": {
+            "dataset_id": "36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c",
+            "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+            "split_seed": 42,
+            "input_sha256": "c6f5a51f5aab7e6a77f9647adefa2fabb1c39b9e248231c97664f6e3cbde8750",
+            "label_sha256": "b69f877b071e8e447b13a5e9e9a0c507967aaad980703d9161ac9bcce7b87809",
+            "normalizer": {
+              "mode": "per_sample_max",
+              "fit_subset": "train_only",
+              "training_samples": 341794
+            },
+            "loader_settings": {
+              "batch_size": 32,
+              "num_workers": 0,
+              "pin_memory": true
+            },
+            "scenario": "o1b_28",
+            "physical_bs": 3
+          },
+          "optimizer": {
+            "name": "SGD",
+            "learning_rate": 0.001,
+            "momentum": 0.0,
+            "dampening": 0.0,
+            "weight_decay": 0.0,
+            "nesterov": false,
+            "foreach": false
+          },
+          "scheduler": {
+            "name": "none",
+            "step_size": 10,
+            "gamma": 0.1
+          },
+          "loss": {
+            "name": "cross_entropy",
+            "label_smoothing": 0.0
+          },
+          "batch_size": 32,
+          "reproducibility": {
+            "shuffle_policy": "fixed_across_seeds",
+            "order_seed": 31415,
+            "split_policy": "reuse_saved_stage3_split"
+          },
+          "evaluation": {
+            "selection_metric": "validation_accuracy",
+            "test_checkpoint": "best_validation",
+            "record_epoch_test_diagnostics": false,
+            "top_k": [
+              1,
+              3,
+              5
+            ],
+            "confidence_level": 0.95
+          },
+          "numerics": {
+            "amp": false,
+            "gradient_clip_norm": null,
+            "finite_check_every_batch": true
+          }
+        },
+        "protocol_id": "8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8",
+        "split_counts": {
+          "train": 341794,
+          "validation": 97655,
+          "test": 48829
+        }
+      },
+      "runtime": {
+        "torch": "2.11.0+cu130",
+        "numpy": "2.2.6",
+        "cuda_build": "13.0",
+        "device_type": "cuda",
+        "cuda_name": "Tesla T4",
+        "cuda_capability": [
+          7,
+          5
+        ],
+        "visible_cuda_count": 1,
+        "deterministic_algorithms": true,
+        "runtime_settings": {
+          "seed": 42,
+          "require_cuda": true,
+          "device_index": 0,
+          "deterministic_algorithms": true,
+          "allow_tf32": false,
+          "cublas_workspace_config": ":4096:8"
+        }
+      },
+      "source_artifact_directory": "/content/figure8/working/cache/stage3_reuse_20261210T144044Z_f2a2e050"
+    }
+  ],
+  "plotting_config": {
+    "execution": {
+      "run_exports": true,
+      "overwrite_exports": false
+    },
+    "paths": {
+      "stage6_results_dir": null,
+      "output_dir": null
+    },
+    "statistics": {
+      "confidence_level": 0.95,
+      "minimum_seeds": 5
+    },
+    "figure": {
+      "size_inches": [
+        6.4,
+        5.0
+      ],
+      "dpi": 300,
+      "font_family": "DejaVu Serif",
+      "font_size": 11,
+      "line_width": 1.1,
+      "marker_size": 4.5,
+      "ci_alpha": 0.16,
+      "paper_ylim": [
+        0.6,
+        0.8
+      ],
+      "expand_ylim_to_data": true
+    },
+    "supplementary": {
+      "enabled": true
+    },
+    "verification": {
+      "run_unit_tests": true,
+      "temp_root": null,
+      "report_dir": null
+    }
+  },
+  "stage7_unit_verification": {
+    "status": "PASS_MATHEMATICAL_PLOTTING_FIXTURES_ONLY",
+    "checks": {
+      "known_five_value_mean_sample_SD_and_95percent_t4_interval": "PASS",
+      "missing_epochs_duplicate_records_units_NaN_inf_counts_and_paired_plan_rejections": "PASS",
+      "percentage_point_vs_relative_percent_comparison_and_approximate_provenance": "PASS",
+      "saved_final_test_policy_validation_only_earliest_tie_and_wrong_checkpoint_rejection": "PASS",
+      "missing_files_failed_or_fixture_manifest_and_malformed_file_rejections": "PASS",
+      "plotted_line_CI_vertices_CSV_roundtrip_and_300DPI_PNG_PDF_unit_exports": "PASS",
+      "untruncated_CI_and_adaptive_axis_no_hidden_values": "PASS",
+      "six_supplementary_renderers_final_seed_validation_and_reused_analytical_counts": "PASS",
+      "pending_results_create_no_outputs_and_unit_figures_never_use_final_names": "PASS"
+    },
+    "fixture_only": true,
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.0",
+    "backend": "module://matplotlib_inline.backend_inline",
+    "scope": "Executed deterministic mathematical/file/rendering fixtures only. No real Stage6 results, training, test evaluation or scientific comparison was executed."
+  },
+  "runtime": {
+    "python": "3.13.16",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.0"
+  },
+  "accuracy_unit": "fraction",
+  "primary_metric": "validation_top1_accuracy",
+  "statistical_method": "Mean, sample SD(ddof=1), pointwise95% Student-t CI across all planned paired seeds",
+  "uncertainty_limit": "Conditional fixed-split seed uncertainty; not a simultaneous confidence band or population/spatial interval.",
+  "published_reference": {
+    "record_type": "PUBLISHED_REFERENCE_ONLY_NOT_OUR_EXPERIMENTAL_RESULTS",
+    "evidence": "APPROXIMATE_VISUAL_READINGS_NOT_EXACT_REPORTED_NUMBERS",
+    "source_pdf": "Deep_Learning_Assisted_mmWave_Beam_Prediction_With_Flexible_Network_Architecture.pdf",
+    "source_pdf_sha256": "8aa676b36dfa3d99b6d489fa0c517b6f078a1f8f03cd3ae545e86d37510aa68e",
+    "source_location": "Figure8, printed p.9443; supplied rendered page tmp/pdfs/paper-09.png, upper-left panel",
+    "method": "Manual visual inspection against the displayed y-axis ticks; no author data or automatic pixel digitization used.",
+    "reading_tolerance_fraction": 0.002,
+    "tolerance_meaning": "Conservative visual reading tolerance of about +/-0.2 percentage points; subjective, not a calibrated confidence interval.",
+    "exact_axis_information": {
+      "x_label": "Epoch",
+      "x_range": [
+        1,
+        30
+      ],
+      "x_major_ticks": [
+        5,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "y_label": "Accuracy",
+      "y_unit": "dimensionless fraction",
+      "y_range": [
+        0.6,
+        0.8
+      ],
+      "y_tick_step": 0.02
+    },
+    "styles": {
+      "cnn": "CNN[23]: black solid line, open square markers",
+      "transformer": "Transformer[41]: green solid line, open diamond markers",
+      "jct": "Proposed JCT: cyan solid line, open circle markers"
+    },
+    "presentation": "Serif text, boxed axes, inward ticks on all sides, no grid, legend at lower right.",
+    "split": "Not explicitly named in Figure8 caption/discussion; Figure7 prose explicitly mentions test samples but does not resolve Figure8.",
+    "exact_accuracy_values_reported_for_these_points": false,
+    "limitations": [
+      "Sparse visual readings only; do not interpolate them into a purported published full curve.",
+      "No run count, seed dispersion or numerical source table is provided for these Figure8 points.",
+      "Compare epoch30 with our epoch30 validation mean, not our best epoch or final held-out test.",
+      "Current o1b_28 versus legacy numerical identity remains unverified."
+    ],
+    "points": [
+      {
+        "model": "cnn",
+        "epoch": 5,
+        "accuracy_fraction": 0.678,
+        "evidence": "APPROXIMATE_VISUAL_READING",
+        "source": "Wang et al. Figure8 p9443",
+        "not_our_experiment": true
+      },
+      {
+        "model": "transformer",
+        "epoch": 5,
+        "accuracy_fraction": 0.674,
+        "evidence": "APPROXIMATE_VISUAL_READING",
+        "source": "Wang et al. Figure8 p9443",
+        "not_our_experiment": true
+      },
+      {
+        "model": "jct",
+        "epoch": 5,
+        "accuracy_fraction": 0.72,
+        "evidence": "APPROXIMATE_VISUAL_READING",
+        "source": "Wang et al. Figure8 p9443",
+        "not_our_experiment": true
+      },
+      {
+        "model": "cnn",
+        "epoch": 10,
+        "accuracy_fraction": 0.687,
+        "evidence": "APPROXIMATE_VISUAL_READING",
+        "source": "Wang et al. Figure8 p9443",
+        "not_our_experiment": true
+      },
+      {
+        "model": "transformer",
+        "epoch": 10,
+        "accuracy_fraction": 0.688,
+        "evidence": "APPROXIMATE_VISUAL_READING",
+        "source": "Wang et al. Figure8 p9443",
+        "not_our_experiment": true
+      },
+      {
+        "model": "jct",
+        "epoch": 10,
+        "accuracy_fraction": 0.744,
+        "evidence": "APPROXIMATE_VISUAL_READING",
+        "source": "Wang et al. Figure8 p9443",
+        "not_our_experiment": true
+      },
+      {
+        "model": "cnn",
+        "epoch": 20,
+        "accuracy_fraction": 0.695,
+        "evidence": "APPROXIMATE_VISUAL_READING",
+        "source": "Wang et al. Figure8 p9443",
+        "not_our_experiment": true
+      },
+      {
+        "model": "transformer",
+        "epoch": 20,
+        "accuracy_fraction": 0.71,
+        "evidence": "APPROXIMATE_VISUAL_READING",
+        "source": "Wang et al. Figure8 p9443",
+        "not_our_experiment": true
+      },
+      {
+        "model": "jct",
+        "epoch": 20,
+        "accuracy_fraction": 0.762,
+        "evidence": "APPROXIMATE_VISUAL_READING",
+        "source": "Wang et al. Figure8 p9443",
+        "not_our_experiment": true
+      },
+      {
+        "model": "cnn",
+        "epoch": 30,
+        "accuracy_fraction": 0.705,
+        "evidence": "APPROXIMATE_VISUAL_READING",
+        "source": "Wang et al. Figure8 p9443",
+        "not_our_experiment": true
+      },
+      {
+        "model": "transformer",
+        "epoch": 30,
+        "accuracy_fraction": 0.722,
+        "evidence": "APPROXIMATE_VISUAL_READING",
+        "source": "Wang et al. Figure8 p9443",
+        "not_our_experiment": true
+      },
+      {
+        "model": "jct",
+        "epoch": 30,
+        "accuracy_fraction": 0.772,
+        "evidence": "APPROXIMATE_VISUAL_READING",
+        "source": "Wang et al. Figure8 p9443",
+        "not_our_experiment": true
+      }
+    ]
+  },
+  "comparison_limitations": [
+    "Paper plotted split unspecified; primary reproduction explicitly validation.",
+    "Published readings approximate, with visual tolerance; not exact author data.",
+    "o1b_28 current/legacy numerical identity unverified.",
+    "Unreported architecture/preprocessing/initialization choices remain documented assumptions.",
+    "No claim of reproduction success follows from generating exports."
+  ]
+}

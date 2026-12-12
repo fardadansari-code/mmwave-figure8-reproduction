@@ -1,0 +1,36 @@
+[
+  {
+    "id": "S2-01",
+    "decision": "User-approved official DeepMIMO 4.0.5 wheel",
+    "value": "4.0.5",
+    "source": "Implementation decision; paper does not specify generator version"
+  },
+  {
+    "id": "S2-02",
+    "decision": "Preserve preinstalled scientific/GPU stack; DeepMIMO --no-deps",
+    "source": "Implementation decision for Colab compatibility"
+  },
+  {
+    "id": "S2-03",
+    "decision": "Configurable seed and deterministic/TF32 policy",
+    "value": {
+      "seed": 42,
+      "require_cuda": true,
+      "device_index": 0,
+      "deterministic_algorithms": true,
+      "allow_tf32": false,
+      "cublas_workspace_config": ":4096:8"
+    },
+    "source": "Implementation decision; not paper settings"
+  },
+  {
+    "id": "S2-04",
+    "decision": "No authors' beam-prediction implementation consulted",
+    "source": "AI-assisted environment authoring; official package metadata consulted"
+  },
+  {
+    "id": "S2-05",
+    "decision": "Dataset preparation is configured in Stage 3; unreported paper choices remain disclosed",
+    "source": "Stage 1 analysis; outside this environment section's scope"
+  }
+]

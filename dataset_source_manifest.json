@@ -1,0 +1,175 @@
+{
+  "record_type": "Official scenario provenance expectations, NOT an observed dataset summary",
+  "checked_client_date": "2026-12-09",
+  "migration_authorization": "Explicit user approval",
+  "deepmimo_distribution": "DeepMIMO",
+  "deepmimo_version": "4.0.5",
+  "module": "deepmimo",
+  "official_wheel_sha256": "4470cd17654eccfe8ec837e987ee89ad516ee94acfd7a86ee6066738df12e035",
+  "scenario_identifier": "o1b_28",
+  "official_catalog_url": "https://www.deepmimo.net/api/scenarios",
+  "official_download_api": "deepmimo.download(\"o1b_28\", output_dir=..., rt_source=False)",
+  "official_load_api": "deepmimo.load(\"o1b_28\", compat_v3=False, tx_sets=resolved, rx_sets=mapped, max_paths=explicit, matrices=explicit)",
+  "official_generation_api": "Dataset.compute_channels(ChannelParameters(all fields explicit), times=0.0)",
+  "catalog_entry_id": "67ca6183cc1000e4456180d9",
+  "catalog_scenario_release": "v4.0.0a2",
+  "paper_reported": {
+    "physical_bs_id": 3,
+    "frequency_hz": 28000000000.0,
+    "bs_antennas": 64,
+    "ue_antennas": 1,
+    "array_type": "ULA",
+    "spacing_wavelengths": 0.5,
+    "rows_one_based_inclusive": [
+      1,
+      2751
+    ],
+    "user_spacing_m": 0.2,
+    "beam_candidates": 64,
+    "branch1_input_length": 16,
+    "split_ratios": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "location": "Wang et al. Sec. II and Sec. IV-A, printed pp. 9437 and 9442"
+  },
+  "catalog_expectations_not_local_observations": {
+    "frequency_hz": 28000000000.0,
+    "physical_bs": 3,
+    "bs3_current_tx_set": 2,
+    "set3_physical_name": "TX_1",
+    "rx_grid_name": "RX_1",
+    "rx_current_set": 0,
+    "grid_points": 497931,
+    "active_grid_points": 484264,
+    "grid_shape_rows_columns": [
+      2751,
+      181
+    ],
+    "spacing_m": 0.2,
+    "bs3_position_m": [
+      235.504,
+      489.504,
+      6
+    ]
+  },
+  "local_complete_scenario_available": false,
+  "real_metadata_or_rays_loaded": false,
+  "legacy_numerical_equivalence": "NOT_VERIFIED",
+  "runtime_provenance": "Hashes, local paths, metadata, resolved IDs, row/storage/grid maps, package version and effective parameters saved only after actual execution",
+  "limitations": [
+    "Earlier current-API download metadata succeeded, subsequent transfer reset; latest access probe HTTP429 daily limit.",
+    "No complete scenario download was attempted again during migration, avoiding repeated quota consumption.",
+    "No official scenario digest available for comparison; local hashes do not prove legacy equality.",
+    "Catalog counts must not be interpreted as retained dataset statistics."
+  ],
+  "historical_legacy_record": {
+    "record_type": "Official source identification; not an observed dataset summary",
+    "checked_client_date": "2026-12-09",
+    "official_catalog_url": "https://www.deepmimo.net/api/scenarios",
+    "official_scenario_page": "https://www.deepmimo.net/scenarios/o1-blockage-scenario/",
+    "official_catalog_retrieval": "Retrieved successfully via Python HTTPS",
+    "retrieved_catalog_sha256": "fab7fa73aca4e8a7fddb8cfb9f083fa886efb1f3f6c392055bf796a9579ec0b2",
+    "official_catalog_entry_id": "6725c23718e910fcd1fb4a27",
+    "scenario_title": "O1 Blockage (Outdoor 1 Blockage)",
+    "scenario_storage_format": "v2",
+    "selected_archive_name": "O1_28B",
+    "selected_archive_frequency": "28 GHz",
+    "official_listed_zip": "https://www.dropbox.com/s/9jmbqums3siw2f3/O1_28B.zip?dl=0",
+    "official_listed_folder": "https://www.dropbox.com/sh/j37769fvla7mjhk/AAAzP_kFpBSWWrCUcoAreMfza?dl=0",
+    "link_checks": {
+      "zip_dl_1": "HTTP 200 text/html, not a ZIP archive; no archive retained",
+      "direct_content_variant": "HTTP 404",
+      "legacy_folder_download": "Not verified"
+    },
+    "paper_reported": {
+      "physical_bs_id": 3,
+      "frequency_hz": 28000000000.0,
+      "bs_antennas": 64,
+      "ue_antennas": 1,
+      "array_type": "ULA",
+      "spacing_wavelengths": 0.5,
+      "rows_one_based_inclusive": [
+        1,
+        2751
+      ],
+      "user_spacing_m": 0.2,
+      "beam_candidates": 64,
+      "branch1_input_length": 16,
+      "split_ratios": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "location": "Wang et al. Sec. II and Sec. IV-A, printed pp. 9437 and 9442"
+    },
+    "catalog_derived_expectations_not_local_observations": {
+      "users_per_row": 181,
+      "candidate_grid_size": 497931,
+      "bs3_position_m": [
+        235.504,
+        489.504,
+        6
+      ]
+    },
+    "limitations": [
+      "No original legacy MAT archive is available in the local workspace.",
+      "A download listing is not evidence of a successful usable archive download.",
+      "No official file digest was available; runtime local SHA-256 fingerprints record inputs but do not authenticate them against an upstream checksum.",
+      "No actual retained sample count, LOS fraction, power/label distribution, or sample plot has been produced."
+    ],
+    "stage3_approval": "CONDITIONAL_ORIGINAL_DATASET_AVAILABILITY_UNRESOLVED",
+    "stage4_availability_followup": {
+      "record": "dataset_availability_investigation.json",
+      "legacy_zip_and_folder": "Both returned Dropbox Link Temporarily Disabled pages in this environment",
+      "official_api_O1_28B": "HTTP 403: Scenario not approved for download",
+      "official_v4_o1b_28": "Download redirect available; subsequent prefix transfer connection closed; no complete archive or legacy equivalence verified",
+      "legacy_pipeline_changed": false
+    }
+  },
+  "user_reported_runtime_identity_check": {
+    "client_date": "2026-12-10",
+    "scenario": "o1b_28",
+    "frequency_hz": 28000000000.0,
+    "physical_bs": 3,
+    "tx_name": "TX_3",
+    "current_set_id": 2,
+    "original_raytracer_id": 6,
+    "position_m": [
+      235.504,
+      489.504,
+      6.0
+    ],
+    "configured_position_check": "PASS",
+    "evidence_class": "User-shared diagnostic output; not locally loaded or independently authenticated",
+    "full_loading_and_generation": "PENDING",
+    "legacy_numerical_equivalence": "NOT_VERIFIED"
+  },
+  "user_reported_receiver_geometry": {
+    "client_date": "2026-12-10",
+    "scenario": "o1b_28",
+    "rx_name": "RX_1",
+    "set_id": 0,
+    "id_orig": 1,
+    "stored_position_shape": [
+      497931,
+      3
+    ],
+    "minimum_z_m": 2.0,
+    "maximum_z_m": 2.0,
+    "count_at_z_2_m": 497931,
+    "metadata_active_points": 484264,
+    "evidence_class": "User-shared actual scenario diagnostic; not independently loaded locally",
+    "paper_reports_receiver_height": false,
+    "configured_expected_z_m": 2.0,
+    "coordinate_tolerance_m": 0.001,
+    "retained_dataset_count": "PENDING",
+    "legacy_numerical_equivalence": "NOT_VERIFIED"
+  },
+  "superseded_receiver_height_expectation": {
+    "value_m": 1.5,
+    "status": "INCORRECT_ADAPTER_EXPECTATION",
+    "correction": "Not verified catalog evidence or paper value; replaced by user-observed scenario z=2.0 m. See user_reported_receiver_geometry."
+  }
+}

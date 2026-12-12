@@ -1,0 +1,29 @@
+{
+  "record_type": "EXTERNAL_ARCHIVES_NOT_GIT_BLOBS",
+  "files": [
+    {
+      "drive_relative_path": "prepared/212ee9a87bc85c3fddff6c69fd2308721fa6aa7b62a121b8d6ccf836c7c9b266/36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c_20261210T112751Z_9c254b9b.zip",
+      "drive_id": "18nilrz5Rr_ZpOqf1nyEUV5zHKXXTF5Cg",
+      "drive_url": "https://drive.google.com/file/d/18nilrz5Rr_ZpOqf1nyEUV5zHKXXTF5Cg/view?usp=drivesdk",
+      "mime_type": "application/zip",
+      "bytes": 920926267,
+      "modified_time": "2026-12-10T13:05:04.633Z",
+      "storage": "EXTERNAL_GOOGLE_DRIVE_ARCHIVE",
+      "sha256": "fd2d4eee1d11354c3eea5aab84ed8ff2ddd885e6d0d8314358ce812383a69bec",
+      "index_repository_path": "drive_artifacts/prepared/212ee9a87bc85c3fddff6c69fd2308721fa6aa7b62a121b8d6ccf836c7c9b266/index.json",
+      "verification": "DRIVE_SIZE_MATCHES_SAVED_INDEX; ARCHIVE_BYTES_NOT_DOWNLOADED_OR_INDEPENDENTLY_REHASHED_LOCALLY"
+    },
+    {
+      "drive_relative_path": "scenarios/o1b_28/65a3704be7eb06bb2ee047a1dd7164928267bd095b15c1e5b624d67dc554b235.zip",
+      "drive_id": "18VE1odhELmJkqpzTns0_8TPFamift9Xf",
+      "drive_url": "https://drive.google.com/file/d/18VE1odhELmJkqpzTns0_8TPFamift9Xf/view?usp=drivesdk",
+      "mime_type": "application/x-zip",
+      "bytes": 17982021016,
+      "modified_time": "2026-12-10T11:53:12.578Z",
+      "storage": "EXTERNAL_GOOGLE_DRIVE_ARCHIVE",
+      "sha256": "62e757c055c6ace35d7c98d4d8292535fa4a1e1a4a5d5c34ab1d6b07ac532463",
+      "index_repository_path": "drive_artifacts/scenarios/o1b_28/index.json",
+      "verification": "DRIVE_SIZE_MATCHES_SAVED_INDEX; ARCHIVE_BYTES_NOT_DOWNLOADED_OR_INDEPENDENTLY_REHASHED_LOCALLY"
+    }
+  ]
+}
