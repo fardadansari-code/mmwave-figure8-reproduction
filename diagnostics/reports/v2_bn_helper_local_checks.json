@@ -1,0 +1,198 @@
+{
+  "record_type": "LOCAL_MATHEMATICAL_FIXTURES_AND_FROZEN_CHECKPOINT_INSPECTION",
+  "status": "PASS",
+  "torch": "2.11.0+cpu",
+  "numpy": "2.2.6",
+  "device": "cpu",
+  "fixture_scope": "Artificial twelve-vector fixtures only; no synthetic DeepMIMO substitution or accuracy result",
+  "fixture_checks": [
+    {
+      "model": "cnn",
+      "forward_shape": [
+        12,
+        64
+      ],
+      "moment_aggregation": "PASS",
+      "parameter_and_original_state_preservation": "PASS",
+      "label_independence": "PASS"
+    },
+    {
+      "model": "transformer",
+      "forward_shape": [
+        12,
+        64
+      ],
+      "moment_aggregation": "PASS",
+      "parameter_and_original_state_preservation": "PASS",
+      "label_independence": "PASS"
+    },
+    {
+      "model": "jct",
+      "forward_shape": [
+        12,
+        64
+      ],
+      "moment_aggregation": "PASS",
+      "parameter_and_original_state_preservation": "PASS",
+      "label_independence": "PASS"
+    }
+  ],
+  "actual_checkpoint_checks": [
+    {
+      "model": "cnn",
+      "seed": 42,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.009687735699117184,
+      "maximum_bn_variance": 0.03753376752138138,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    },
+    {
+      "model": "cnn",
+      "seed": 43,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.010183456353843212,
+      "maximum_bn_variance": 0.04249918460845947,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    },
+    {
+      "model": "cnn",
+      "seed": 44,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.011498644016683102,
+      "maximum_bn_variance": 0.04573320969939232,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    },
+    {
+      "model": "cnn",
+      "seed": 45,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.013629636727273464,
+      "maximum_bn_variance": 0.0547073557972908,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    },
+    {
+      "model": "cnn",
+      "seed": 46,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.020552072674036026,
+      "maximum_bn_variance": 0.04778009280562401,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    },
+    {
+      "model": "transformer",
+      "seed": 42,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.01953568123281002,
+      "maximum_bn_variance": 0.06874610483646393,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    },
+    {
+      "model": "transformer",
+      "seed": 43,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.0176946260035038,
+      "maximum_bn_variance": 0.06923922896385193,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    },
+    {
+      "model": "transformer",
+      "seed": 44,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.029799798503518105,
+      "maximum_bn_variance": 0.11373971402645111,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    },
+    {
+      "model": "transformer",
+      "seed": 45,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.017123829573392868,
+      "maximum_bn_variance": 0.08056239038705826,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    },
+    {
+      "model": "transformer",
+      "seed": 46,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.02671215869486332,
+      "maximum_bn_variance": 0.04733654484152794,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    },
+    {
+      "model": "jct",
+      "seed": 42,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.019519325345754623,
+      "maximum_bn_variance": 0.038017142564058304,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    },
+    {
+      "model": "jct",
+      "seed": 43,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.010248467326164246,
+      "maximum_bn_variance": 0.03728939965367317,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    },
+    {
+      "model": "jct",
+      "seed": 44,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.03463027998805046,
+      "maximum_bn_variance": 0.12670201063156128,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    },
+    {
+      "model": "jct",
+      "seed": 45,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.027621997520327568,
+      "maximum_bn_variance": 0.10041286796331406,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    },
+    {
+      "model": "jct",
+      "seed": 46,
+      "bn_training_updates": 320460,
+      "expected_training_updates": 320460,
+      "minimum_bn_variance": 0.032815754413604736,
+      "maximum_bn_variance": 0.06043578311800957,
+      "checkpoint_load_and_finite_forward": "PASS",
+      "source_bytes_unchanged": true
+    }
+  ],
+  "not_executed": [
+    "Actual dataset validation and train-only BN recalibration",
+    "Optimizer steps",
+    "New training",
+    "Test-set evaluation"
+  ]
+}

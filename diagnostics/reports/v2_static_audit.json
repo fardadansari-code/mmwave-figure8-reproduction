@@ -1,0 +1,127 @@
+{
+  "record_type": "READ_ONLY_AUDIT_OF_ACTUAL_V1_HISTORY",
+  "client_date": "2026-12-12",
+  "source": "drive_artifacts/results/stage6/figure8_v1/8c1051061b4deafb909210f6edd439ec76774235fac4c75990d46114a83ae9e8/full/c919a9cd261f/all_epoch_metrics.csv",
+  "full_runs": 15,
+  "epoch_records": 450,
+  "models": [
+    "cnn",
+    "transformer",
+    "jct"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "epochs": 30,
+  "observed_learning_rates": [
+    0.001
+  ],
+  "train_samples_per_epoch": [
+    341794
+  ],
+  "validation_samples_per_epoch": [
+    97655
+  ],
+  "training_batch_size": 32,
+  "final_training_batch_size": 2,
+  "zero_gradient_batches_reported": 0,
+  "mean_accuracy_drops_over_4pp": [
+    {
+      "model": "transformer",
+      "epoch": 9,
+      "train_accuracy": 0.5055524672756104,
+      "validation_accuracy": 0.40756540883723313,
+      "train_loss": 1.6624313706607314,
+      "validation_loss": 2.273496041819648,
+      "validation_change_percentage_points": -6.895499462393118,
+      "evidence": "MEASURED_V1_HISTORY; CAUSE_NOT_ESTABLISHED"
+    },
+    {
+      "model": "transformer",
+      "epoch": 12,
+      "train_accuracy": 0.539732119346741,
+      "validation_accuracy": 0.45779939583226664,
+      "train_loss": 1.5155810175360156,
+      "validation_loss": 2.382013981091458,
+      "validation_change_percentage_points": -5.853258921714194,
+      "evidence": "MEASURED_V1_HISTORY; CAUSE_NOT_ESTABLISHED"
+    },
+    {
+      "model": "transformer",
+      "epoch": 19,
+      "train_accuracy": 0.5756438088439235,
+      "validation_accuracy": 0.30492447903333164,
+      "train_loss": 1.3461196346178383,
+      "validation_loss": 5.8264603501026375,
+      "validation_change_percentage_points": -21.18007270493062,
+      "evidence": "MEASURED_V1_HISTORY; CAUSE_NOT_ESTABLISHED"
+    },
+    {
+      "model": "transformer",
+      "epoch": 26,
+      "train_accuracy": 0.5991597277892532,
+      "validation_accuracy": 0.4122717730786954,
+      "train_loss": 1.2530066706575829,
+      "validation_loss": 3.006459008077647,
+      "validation_change_percentage_points": -17.661154062772006,
+      "evidence": "MEASURED_V1_HISTORY; CAUSE_NOT_ESTABLISHED"
+    },
+    {
+      "model": "jct",
+      "epoch": 13,
+      "train_accuracy": 0.5400369813396373,
+      "validation_accuracy": 0.45165941324048947,
+      "train_loss": 1.509222372585047,
+      "validation_loss": 2.038156618205494,
+      "validation_change_percentage_points": -5.938456812247201,
+      "evidence": "MEASURED_V1_HISTORY; CAUSE_NOT_ESTABLISHED"
+    },
+    {
+      "model": "jct",
+      "epoch": 18,
+      "train_accuracy": 0.5699561724313476,
+      "validation_accuracy": 0.509653371563156,
+      "train_loss": 1.362386026797391,
+      "validation_loss": 1.5684945807032893,
+      "validation_change_percentage_points": -5.3115559879166385,
+      "evidence": "MEASURED_V1_HISTORY; CAUSE_NOT_ESTABLISHED"
+    },
+    {
+      "model": "jct",
+      "epoch": 22,
+      "train_accuracy": 0.5831799270905867,
+      "validation_accuracy": 0.5314873790384517,
+      "train_loss": 1.2870220981311113,
+      "validation_loss": 1.4922396324524516,
+      "validation_change_percentage_points": -4.431519123444783,
+      "evidence": "MEASURED_V1_HISTORY; CAUSE_NOT_ESTABLISHED"
+    },
+    {
+      "model": "jct",
+      "epoch": 26,
+      "train_accuracy": 0.5950274141734495,
+      "validation_accuracy": 0.49064359223798065,
+      "train_loss": 1.2320350439221188,
+      "validation_loss": 1.9253911889564375,
+      "validation_change_percentage_points": -10.47237724642875,
+      "evidence": "MEASURED_V1_HISTORY; CAUSE_NOT_ESTABLISHED"
+    }
+  ],
+  "root_cause_status": "NOT_CONFIRMED; TRAIN_ONLY_BN_DIAGNOSTIC_PENDING",
+  "not_changed": [
+    "Notebook scientific code",
+    "Dataset",
+    "Labels",
+    "Split",
+    "Architectures",
+    "Optimizer",
+    "Epoch count",
+    "Results or curves"
+  ],
+  "no_new_training": true,
+  "no_test_set_diagnosis": true
+}

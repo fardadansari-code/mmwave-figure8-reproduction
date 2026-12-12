@@ -1,0 +1,17 @@
+{
+  "record_type": "AI_ASSISTED_V2_DIAGNOSTIC_DECISIONS",
+  "client_date": "2026-12-12",
+  "scientific_parameters_changed": false,
+  "actual_retraining_started": false,
+  "v1_tag_preserved": true,
+  "actual_test_set_metrics_used_for_v2_diagnosis": false,
+  "authors_implementation_consulted": false,
+  "choices": [
+    "Isolated temporary CPU runtime enables local checkpoint/fixture inspection.",
+    "Read actual saved training logs; separate observations from hypotheses.",
+    "Prepare training-only BN buffer recalibration on temporary clones as a diagnostic, not an approved production change.",
+    "Keep canonical approved notebook, scientific code and source artifacts unchanged pending evidence.",
+    "Use existing Colab arrays because the connector has a verified 256MiB transfer limit."
+  ],
+  "approval_policy": "Request approval before significant scientific/model/training changes; current work adds diagnostic files only."
+}
