@@ -1,0 +1,104 @@
+{
+  "protocol": {
+    "engine": "v3_native_measurements_1",
+    "source_sha256": "6230751dc4cd8eae2e9c4370c987b1aeb317821b47ce3395de502e8be358d615",
+    "data_id": "b39c891ca4fe514e8573e87e1bb8ed2c2caf2e1296452fd3a054ff83f43cc7e8",
+    "dataset_id": "36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c",
+    "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+    "features": {
+      "8": {
+        "sha256": "25e3c7899607d0079973ed6b5156053f0c3e1d8a82631178fa69367e003200d2",
+        "bytes": 15625024,
+        "shape": [
+          488278,
+          1,
+          8
+        ],
+        "zero_measured_samples": 0
+      },
+      "16": {
+        "sha256": "c60b910bb183a0205bf0e045009c8e0440487133028bbc868a3d056e548360a2",
+        "bytes": 31249920,
+        "shape": [
+          488278,
+          1,
+          16
+        ],
+        "zero_measured_samples": 0
+      },
+      "32": {
+        "sha256": "d49cd2604bc67cb5bc909022ca2b17cf84ed44f1e0c0aa3f5fd7f210b826a169",
+        "bytes": 62499712,
+        "shape": [
+          488278,
+          1,
+          32
+        ],
+        "zero_measured_samples": 0
+      }
+    },
+    "measurement": {
+      "budgets": [
+        8,
+        16,
+        32
+      ],
+      "candidate_count": 64,
+      "selection": "nested_uniform_zero_offset",
+      "offset": 0,
+      "normalization": "measured_max",
+      "zero_measurement_policy": "keep_zero_vector"
+    },
+    "model": {
+      "width": 8,
+      "heads": 4,
+      "mlp_ratio": 1,
+      "gate_ratio": 1,
+      "positional_encoding": "none",
+      "dropout": 0.0,
+      "batchnorm_eps": 1e-05,
+      "batchnorm_momentum": 0.1,
+      "layernorm_eps": 1e-05
+    },
+    "training": {
+      "batch_size": 32,
+      "learning_rate": 0.001,
+      "momentum": 0.0,
+      "weight_decay": 0.0,
+      "scheduler": "none",
+      "label_smoothing": 0.0,
+      "order_seed": 31415,
+      "tail_policy": "rebalance_small_tail"
+    },
+    "evaluation": {
+      "top_k": [
+        1,
+        3,
+        5
+      ],
+      "confidence": 0.95,
+      "selection": "best_validation_accuracy",
+      "normalized_beam_gain": true,
+      "paired_intervals": "unadjusted_exploratory"
+    },
+    "input": "native_measured_M_only_B1M",
+    "classes": 64
+  },
+  "plan": {
+    "mode": "pilot",
+    "budgets": [
+      8,
+      16,
+      32
+    ],
+    "models": [
+      "cnn",
+      "transformer",
+      "jct"
+    ],
+    "epochs": 10,
+    "seeds": [
+      42
+    ]
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "status": "PASS_ARTIFICIAL_V3_UNIT_TESTS_ONLY",
+  "device": "cuda:0",
+  "torch": "2.11.0+cu130",
+  "numpy": "2.1.3",
+  "model_config": {
+    "width": 8,
+    "heads": 4,
+    "mlp_ratio": 1,
+    "gate_ratio": 1,
+    "positional_encoding": "none",
+    "dropout": 0.0,
+    "batchnorm_eps": 1e-05,
+    "batchnorm_momentum": 0.1,
+    "layernorm_eps": 1e-05
+  },
+  "budgets": [
+    8,
+    16,
+    32
+  ],
+  "checks": {
+    "measured_only_normalization_no_hidden_power_leakage_zero_policy_nested_subsets_and_global_labels": "PASS",
+    "disjoint_exhaustive_saved_split_signature_guard": "PASS",
+    "raw_logit_CE_known_gradient_weighted_metrics_and_low_index_ties": "PASS",
+    "sampler_same_order_coverage_updates_and_rebalanced_tail": "PASS",
+    "all_budgets_models_shapes_parameters_paired_initialization_finite_gradients_updates_eval_and_attention_gate": "PASS",
+    "Student_t_interval_single_seed_missing_duplicate_units_and_nonfinite_rejection": "PASS",
+    "artificial_all_model_budget_checkpoint_interruption_exact_resume_and_best_byte_preservation": "PASS"
+  },
+  "models": [
+    {
+      "budget": 8,
+      "model": "cnn",
+      "parameters": 896,
+      "shapes": {
+        "input": [
+          4,
+          1,
+          8
+        ],
+        "stem_conv": [
+          4,
+          8,
+          8
+        ],
+        "stem_activation": [
+          4,
+          8,
+          8
+        ],
+        "stem_pool": [
+          4,
+          8,
+          4
+        ],
+        "core": [
+          4,
+          8,
+          4
+        ],
+        "post_conv": [
+          4,
+          8,
+          4
+        ],
+        "global_average": [
+          4,
+          8
+        ],
+        "logits": [
+          4,
+          64
+        ]
+      },
+      "matrix_macs_per_sample": 1728,
+      "matrix_flops_2_per_mac": 3456,
+      "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+    },
+    {
+      "budget": 8,
+      "model": "transformer",
+      "parameters": 1144,
+      "shapes": {
+        "input": [
+          4,
+          1,
+          8
+        ],
+        "stem_conv": [
+          4,
+          8,
+          8
+        ],
+        "stem_activation": [
+          4,
+          8,
+          8
+        ],
+        "stem_pool": [
+          4,
+          8,
+          4
+        ],
+        "core": [
+          4,
+          8,
+          4
+        ],
+        "post_conv": [
+          4,
+          8,
+          4
+        ],
+        "global_average": [
+          4,
+          8
+        ],
+        "logits": [
+          4,
+          64
+        ]
+      },
+      "matrix_macs_per_sample": 2752,
+      "matrix_flops_2_per_mac": 5504,
+      "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+    },
+    {
+      "budget": 8,
+      "model": "jct",
+      "parameters": 1434,
+      "shapes": {
+        "input": [
+          4,
+          1,
+          8
+        ],
+        "stem_conv": [
+          4,
+          8,
+          8
+        ],
+        "stem_activation": [
+          4,
+          8,
+          8
+        ],
+        "stem_pool": [
+          4,
+          8,
+          4
+        ],
+        "core": [
+          4,
+          8,
+          4
+        ],
+        "post_conv": [
+          4,
+          8,
+          4
+        ],
+        "global_average": [
+          4,
+          8
+        ],
+        "logits": [
+          4,
+          64
+        ]
+      },
+      "matrix_macs_per_sample": 3600,
+      "matrix_flops_2_per_mac": 7200,
+      "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+    },
+    {
+      "budget": 16,
+      "model": "cnn",
+      "parameters": 896,
+      "shapes": {
+        "input": [
+          4,
+          1,
+          16
+        ],
+        "stem_conv": [
+          4,
+          8,
+          16
+        ],
+        "stem_activation": [
+          4,
+          8,
+          16
+        ],
+        "stem_pool": [
+          4,
+          8,
+          8
+        ],
+        "core": [
+          4,
+          8,
+          8
+        ],
+        "post_conv": [
+          4,
+          8,
+          8
+        ],
+        "global_average": [
+          4,
+          8
+        ],
+        "logits": [
+          4,
+          64
+        ]
+      },
+      "matrix_macs_per_sample": 2944,
+      "matrix_flops_2_per_mac": 5888,
+      "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+    },
+    {
+      "budget": 16,
+      "model": "transformer",
+      "parameters": 1144,
+      "shapes": {
+        "input": [
+          4,
+          1,
+          16
+        ],
+        "stem_conv": [
+          4,
+          8,
+          16
+        ],
+        "stem_activation": [
+          4,
+          8,
+          16
+        ],
+        "stem_pool": [
+          4,
+          8,
+          8
+        ],
+        "core": [
+          4,
+          8,
+          8
+        ],
+        "post_conv": [
+          4,
+          8,
+          8
+        ],
+        "global_average": [
+          4,
+          8
+        ],
+        "logits": [
+          4,
+          64
+        ]
+      },
+      "matrix_macs_per_sample": 5504,
+      "matrix_flops_2_per_mac": 11008,
+      "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+    },
+    {
+      "budget": 16,
+      "model": "jct",
+      "parameters": 1434,
+      "shapes": {
+        "input": [
+          4,
+          1,
+          16
+        ],
+        "stem_conv": [
+          4,
+          8,
+          16
+        ],
+        "stem_activation": [
+          4,
+          8,
+          16
+        ],
+        "stem_pool": [
+          4,
+          8,
+          8
+        ],
+        "core": [
+          4,
+          8,
+          8
+        ],
+        "post_conv": [
+          4,
+          8,
+          8
+        ],
+        "global_average": [
+          4,
+          8
+        ],
+        "logits": [
+          4,
+          64
+        ]
+      },
+      "matrix_macs_per_sample": 7120,
+      "matrix_flops_2_per_mac": 14240,
+      "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+    },
+    {
+      "budget": 32,
+      "model": "cnn",
+      "parameters": 896,
+      "shapes": {
+        "input": [
+          4,
+          1,
+          32
+        ],
+        "stem_conv": [
+          4,
+          8,
+          32
+        ],
+        "stem_activation": [
+          4,
+          8,
+          32
+        ],
+        "stem_pool": [
+          4,
+          8,
+          16
+        ],
+        "core": [
+          4,
+          8,
+          16
+        ],
+        "post_conv": [
+          4,
+          8,
+          16
+        ],
+        "global_average": [
+          4,
+          8
+        ],
+        "logits": [
+          4,
+          64
+        ]
+      },
+      "matrix_macs_per_sample": 5376,
+      "matrix_flops_2_per_mac": 10752,
+      "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+    },
+    {
+      "budget": 32,
+      "model": "transformer",
+      "parameters": 1144,
+      "shapes": {
+        "input": [
+          4,
+          1,
+          32
+        ],
+        "stem_conv": [
+          4,
+          8,
+          32
+        ],
+        "stem_activation": [
+          4,
+          8,
+          32
+        ],
+        "stem_pool": [
+          4,
+          8,
+          16
+        ],
+        "core": [
+          4,
+          8,
+          16
+        ],
+        "post_conv": [
+          4,
+          8,
+          16
+        ],
+        "global_average": [
+          4,
+          8
+        ],
+        "logits": [
+          4,
+          64
+        ]
+      },
+      "matrix_macs_per_sample": 12544,
+      "matrix_flops_2_per_mac": 25088,
+      "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+    },
+    {
+      "budget": 32,
+      "model": "jct",
+      "parameters": 1434,
+      "shapes": {
+        "input": [
+          4,
+          1,
+          32
+        ],
+        "stem_conv": [
+          4,
+          8,
+          32
+        ],
+        "stem_activation": [
+          4,
+          8,
+          32
+        ],
+        "stem_pool": [
+          4,
+          8,
+          16
+        ],
+        "core": [
+          4,
+          8,
+          16
+        ],
+        "post_conv": [
+          4,
+          8,
+          16
+        ],
+        "global_average": [
+          4,
+          8
+        ],
+        "logits": [
+          4,
+          64
+        ]
+      },
+      "matrix_macs_per_sample": 15696,
+      "matrix_flops_2_per_mac": 31392,
+      "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+    }
+  ],
+  "no_DeepMIMO_substitution": true,
+  "real_dataset_training_or_test_evaluation": false,
+  "actual_full64_power_data_validation": "SEPARATE_PENDING_ORIGINAL_SOURCE_ACCESS",
+  "fixture_disclosure": "Small artificial tensors, indices and temporary files only; optimizer steps are protocol unit tests, never research runs"
+}

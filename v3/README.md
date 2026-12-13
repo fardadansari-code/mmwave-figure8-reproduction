@@ -1,5 +1,11 @@
 # V3: Measured-beam overhead versus prediction accuracy
 
+**Actual preliminary results are archived:** [10-epoch, seed42 results](results_archive/README.md)
+include all9 completed model/budget runs, figures, CSVs, checkpoints, runtime/data
+reports and an executed notebook snapshot. The earlier smoke/3-epoch runs are
+preserved separately. The five-seed full study and held-out test are not complete.
+The reusable Git notebook stays unexecuted with training/test disabled by default.
+
 Research question/hypothesis: proposed by the student. Notebook implementation,
 documentation and tests: developed with AI assistance. This is a separate research
 extension, not a claim to reproduce Figure8 or a claim that JCT will win.
@@ -164,8 +170,11 @@ the local isolated test runtime; no Colab or global torch/CUDA environment chang
   no original data, Drive/network access or research launch. Delivered cells have
   no stored execution outputs. See local_verification.json and notebook_verification.json.
 
-**Pending:** original64-power restoration/audit and actual feature statistics,
-Colab GPU checks, real smoke/pilot/full training, final test and hypothesis results.
+The local-only records above describe development-time checks. Subsequent user
+Colab execution passed the original64-power/data audit and GPU checks and completed
+smoke,3-epoch pilot and10-epoch pilot plans. Actual source records and results
+are preserved in [results_archive](results_archive/README.md). The full five-seed
+study, final held-out test and robust hypothesis assessment remain pending.
 No experimental accuracy, curve, elapsed time or GPU consumption is fabricated.
 
 Developer commands (no research launch):

@@ -6,7 +6,7 @@
   "authors_released_implementation_consulted": false,
   "prior_internal_code_reference": "Our independently implemented V1 Branch1-style model; M16 computations tested for equivalence using artificial inputs.",
   "scientific_choices": "Listed in implementation_assumptions.md and parameter_table.csv before training.",
-  "real_data_training_started": false,
+  "real_data_training_started": true,
   "real_data_v3_statistics": "PENDING_ORIGINAL64_POWER_SOURCE",
   "test_set_used_for_tuning": false,
   "local_test_scope": "Artificial math/index/tempfile protocol fixtures; local CPU only, no source substitution.",
@@ -22,5 +22,29 @@
     "Validation-only model selection; explicit cached final test",
     "Exploratory paired intervals; no guaranteed JCT advantage",
     "Measurement-count savings distinguished from actual radio resources"
-  ]
+  ],
+  "user_execution_results": {
+    "primary_plan": "pilot/f0080ade4621",
+    "budgets": [
+      8,
+      16,
+      32
+    ],
+    "models": [
+      "cnn",
+      "transformer",
+      "jct"
+    ],
+    "seed": 42,
+    "epochs": 10,
+    "runs": 9,
+    "epoch_records": 90,
+    "scope": "PRELIMINARY_VALIDATION_ONLY",
+    "five_seed_full_plan": "NOT_COMPLETED",
+    "held_out_test": "NOT_RUN",
+    "reduction_authorization": "User explicitly requested10epochs/one seed under a9-hour report deadline.",
+    "archive": "results_archive/README.md",
+    "archive_verification": "results_archive/archive_verification.json",
+    "new_training_during_archiving": false
+  }
 }

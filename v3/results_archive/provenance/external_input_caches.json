@@ -1,0 +1,32 @@
+{
+  "files": [
+    {
+      "source_drive_relative_path": "v3/prepared_features/b39c891ca4fe514e8573e87e1bb8ed2c2caf2e1296452fd3a054ff83f43cc7e8/measured_32.npy",
+      "source_drive_id": "17YcAiqN0imcgShAiCkD9EKE3RPV3F8wh",
+      "source_drive_url": "https://drive.google.com/file/d/17YcAiqN0imcgShAiCkD9EKE3RPV3F8wh/view?usp=drivesdk",
+      "bytes": 62499712,
+      "sha256": "d49cd2604bc67cb5bc909022ca2b17cf84ed44f1e0c0aa3f5fd7f210b826a169",
+      "storage": "PRIVATE_DRIVE_INPUT_CACHE_BY_REFERENCE",
+      "reason": "Generated input features are not experimental result files; original data/provenance remain in Drive."
+    },
+    {
+      "source_drive_relative_path": "v3/prepared_features/b39c891ca4fe514e8573e87e1bb8ed2c2caf2e1296452fd3a054ff83f43cc7e8/measured_16.npy",
+      "source_drive_id": "1uYgzlcj1H8Xqlk7XDkdiZT7V9ofGNjOA",
+      "source_drive_url": "https://drive.google.com/file/d/1uYgzlcj1H8Xqlk7XDkdiZT7V9ofGNjOA/view?usp=drivesdk",
+      "bytes": 31249920,
+      "sha256": "c60b910bb183a0205bf0e045009c8e0440487133028bbc868a3d056e548360a2",
+      "storage": "PRIVATE_DRIVE_INPUT_CACHE_BY_REFERENCE",
+      "reason": "Generated input features are not experimental result files; original data/provenance remain in Drive."
+    },
+    {
+      "source_drive_relative_path": "v3/prepared_features/b39c891ca4fe514e8573e87e1bb8ed2c2caf2e1296452fd3a054ff83f43cc7e8/measured_8.npy",
+      "source_drive_id": "1cRtAY9V3YGFBcAY0aUaA04z6nLcSpNTW",
+      "source_drive_url": "https://drive.google.com/file/d/1cRtAY9V3YGFBcAY0aUaA04z6nLcSpNTW/view?usp=drivesdk",
+      "bytes": 15625024,
+      "sha256": "25e3c7899607d0079973ed6b5156053f0c3e1d8a82631178fa69367e003200d2",
+      "storage": "PRIVATE_DRIVE_INPUT_CACHE_BY_REFERENCE",
+      "reason": "Generated input features are not experimental result files; original data/provenance remain in Drive."
+    }
+  ],
+  "not_uploaded_to_Git": true
+}

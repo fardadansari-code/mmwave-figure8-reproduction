@@ -1,0 +1,10 @@
+budget,model,parameters,matrix_macs_per_sample,matrix_flops_2_per_mac,excluded
+8,cnn,896,1728,3456,"bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+8,transformer,1144,2752,5504,"bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+8,jct,1434,3600,7200,"bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+16,cnn,896,2944,5888,"bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+16,transformer,1144,5504,11008,"bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+16,jct,1434,7120,14240,"bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+32,cnn,896,5376,10752,"bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+32,transformer,1144,12544,25088,"bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+32,jct,1434,15696,31392,"bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"

@@ -1,0 +1,7 @@
+budget,reference_budget,model,split,units,interval_policy,n,mean,sample_std,ci_lower,ci_upper
+8,32,cnn,validation,percentage_points,UNADJUSTED_EXPLORATORY_MULTIPLE_COMPARISONS,1,-25.118017510624135,,,
+8,32,transformer,validation,percentage_points,UNADJUSTED_EXPLORATORY_MULTIPLE_COMPARISONS,1,-24.86918232553376,,,
+8,32,jct,validation,percentage_points,UNADJUSTED_EXPLORATORY_MULTIPLE_COMPARISONS,1,-24.283446828119402,,,
+16,32,cnn,validation,percentage_points,UNADJUSTED_EXPLORATORY_MULTIPLE_COMPARISONS,1,-2.909221238031845,,,
+16,32,transformer,validation,percentage_points,UNADJUSTED_EXPLORATORY_MULTIPLE_COMPARISONS,1,-6.806615124673593,,,
+16,32,jct,validation,percentage_points,UNADJUSTED_EXPLORATORY_MULTIPLE_COMPARISONS,1,-4.890686600788497,,,

@@ -1,0 +1,80 @@
+{
+  "record_type": "ACTUAL_V3_RESULT_ARCHIVE_VERIFICATION_NO_RETRAINING",
+  "status": "PASS",
+  "copied_drive_result_files": 164,
+  "copied_bytes": 4373105,
+  "input_arrays_retained_by_reference": 3,
+  "experiments": [
+    {
+      "mode": "pilot",
+      "epochs": 3,
+      "seeds": [
+        42
+      ],
+      "runs": 9,
+      "epoch_records": 27,
+      "plan_id": "249b2b69d015",
+      "test_evaluated": false
+    },
+    {
+      "mode": "pilot",
+      "epochs": 10,
+      "seeds": [
+        42
+      ],
+      "runs": 9,
+      "epoch_records": 90,
+      "plan_id": "f0080ade4621",
+      "test_evaluated": false
+    },
+    {
+      "mode": "smoke",
+      "epochs": 1,
+      "seeds": [
+        42
+      ],
+      "runs": 9,
+      "epoch_records": 9,
+      "plan_id": "7935537cc00f",
+      "test_evaluated": false
+    }
+  ],
+  "primary_plan": "f0080ade4621",
+  "primary_epoch_records": 90,
+  "checkpoints": 54,
+  "exported_file_hashes_verified": 30,
+  "executed_notebook_sha256": "c107eabba7ef8b83be4d02e9fd523beb9859b2b6a7b779e1dcc47d69120a5efa",
+  "scientific_notebook_source_sections_preserved": true,
+  "checkpoint_tensor_checks": "NOT_REQUESTED",
+  "checkpoint_checks": [],
+  "final_epoch_validation_results": [
+    {
+      "budget": 8,
+      "measurement_count_reduction_percent": 87.5,
+      "cnn_validation_accuracy": 0.2661205263427372,
+      "transformer_validation_accuracy": 0.2920792586145103,
+      "jct_validation_accuracy": 0.2988275049920639,
+      "strongest_measured_validation_accuracy": 0.06255696072909733
+    },
+    {
+      "budget": 16,
+      "measurement_count_reduction_percent": 75.0,
+      "cnn_validation_accuracy": 0.4882084890686601,
+      "transformer_validation_accuracy": 0.472704930623112,
+      "jct_validation_accuracy": 0.49275510726537297,
+      "strongest_measured_validation_accuracy": 0.22716706773846707
+    },
+    {
+      "budget": 32,
+      "measurement_count_reduction_percent": 50.0,
+      "cnn_validation_accuracy": 0.5173007014489786,
+      "transformer_validation_accuracy": 0.5407710818698479,
+      "jct_validation_accuracy": 0.5416619732732579,
+      "strongest_measured_validation_accuracy": 0.46783062823204136
+    }
+  ],
+  "inference_on_actual_data_executed_locally": false,
+  "new_training": false,
+  "held_out_test_evaluated": false,
+  "scope": "One seed42,10 epochs,validation only; no multi-seed SD/CI or robust-superiority claim"
+}

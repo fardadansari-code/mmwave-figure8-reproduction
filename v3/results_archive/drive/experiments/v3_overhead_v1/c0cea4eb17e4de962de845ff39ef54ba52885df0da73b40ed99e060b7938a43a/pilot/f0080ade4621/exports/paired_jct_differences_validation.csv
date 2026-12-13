@@ -1,0 +1,7 @@
+budget,split,comparison,units,interval_policy,n,mean,sample_std,ci_lower,ci_upper
+8,validation,jct_minus_cnn,percentage_points,UNADJUSTED_EXPLORATORY_MULTIPLE_COMPARISONS,1,3.27069786493267,,,
+8,validation,jct_minus_transformer,percentage_points,UNADJUSTED_EXPLORATORY_MULTIPLE_COMPARISONS,1,0.6748246377553613,,,
+16,validation,jct_minus_cnn,percentage_points,UNADJUSTED_EXPLORATORY_MULTIPLE_COMPARISONS,1,0.45466181967128705,,,
+16,validation,jct_minus_transformer,percentage_points,UNADJUSTED_EXPLORATORY_MULTIPLE_COMPARISONS,1,2.0050176642260995,,,
+32,validation,jct_minus_cnn,percentage_points,UNADJUSTED_EXPLORATORY_MULTIPLE_COMPARISONS,1,2.4361271824279385,,,
+32,validation,jct_minus_transformer,percentage_points,UNADJUSTED_EXPLORATORY_MULTIPLE_COMPARISONS,1,0.08908914034100324,,,

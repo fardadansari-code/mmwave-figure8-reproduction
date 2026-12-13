@@ -1,0 +1,4 @@
+budget,split,samples,strongest_measured_accuracy,target_in_measured_subset_fraction,normalized_beam_gain,measurement_fraction,measurement_count_reduction_fraction
+8,validation,97655,0.06255696072909733,0.06255696072909733,0.47319651280480973,0.125,0.875
+16,validation,97655,0.22716706773846707,0.22716706773846707,0.702964353846453,0.25,0.75
+32,validation,97655,0.46783062823204136,0.46783062823204136,0.8690182906883493,0.5,0.5

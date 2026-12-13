@@ -1,0 +1,349 @@
+{
+  "utc": "2026-12-13T12:32:37.064072+00:00",
+  "config": {
+    "execution": {
+      "mode": "pilot",
+      "allow_training": true,
+      "allow_final_test": false,
+      "run_label": "v3_overhead_v1",
+      "resume": true
+    },
+    "paths": {
+      "drive_root": "/content/drive/MyDrive/mmwave_figure8",
+      "drive_mountpoint": "/content/drive",
+      "local_root": "/content/figure8/v3",
+      "prepared_source_dir": null,
+      "output_root": null,
+      "plot_results_dir": null,
+      "mount_drive": true,
+      "persist_features": true
+    },
+    "measurement": {
+      "budgets": [
+        8,
+        16,
+        32
+      ],
+      "candidate_count": 64,
+      "selection": "nested_uniform_zero_offset",
+      "offset": 0,
+      "normalization": "measured_max",
+      "zero_measurement_policy": "keep_zero_vector"
+    },
+    "model": {
+      "width": 8,
+      "heads": 4,
+      "mlp_ratio": 1,
+      "gate_ratio": 1,
+      "positional_encoding": "none",
+      "dropout": 0.0,
+      "batchnorm_eps": 1e-05,
+      "batchnorm_momentum": 0.1,
+      "layernorm_eps": 1e-05
+    },
+    "training": {
+      "batch_size": 32,
+      "learning_rate": 0.001,
+      "momentum": 0.0,
+      "weight_decay": 0.0,
+      "scheduler": "none",
+      "label_smoothing": 0.0,
+      "order_seed": 31415,
+      "tail_policy": "rebalance_small_tail",
+      "smoke": {
+        "epochs": 1,
+        "seeds": [
+          42
+        ],
+        "train_batches": 2,
+        "validation_batches": 2
+      },
+      "pilot": {
+        "epochs": 10,
+        "seeds": [
+          42
+        ]
+      },
+      "full": {
+        "epochs": 30,
+        "seeds": [
+          42,
+          43,
+          44,
+          45,
+          46
+        ]
+      }
+    },
+    "runtime": {
+      "require_cuda": true,
+      "device_index": 0,
+      "num_workers": 0,
+      "feature_chunk_size": 4096,
+      "evaluation_batch_size": 256
+    },
+    "evaluation": {
+      "top_k": [
+        1,
+        3,
+        5
+      ],
+      "confidence": 0.95,
+      "selection": "best_validation_accuracy",
+      "normalized_beam_gain": true,
+      "paired_intervals": "unadjusted_exploratory"
+    }
+  },
+  "runtime": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "cuda": "13.0",
+    "device": "cuda:0",
+    "gpu_name": "Tesla T4",
+    "capability": [
+      7,
+      5
+    ],
+    "visible_cuda_count": 1,
+    "deterministic": true,
+    "tf32": false
+  },
+  "data_manifest": {
+    "status": "VERIFIED_REAL_ORIGINAL_POWERS_AND_MEASURED_ONLY_FEATURES",
+    "profile": {
+      "dataset_id": "36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c",
+      "source_members": {
+        "raw_power.npy": {
+          "bytes": 254940800,
+          "sha256": "a4a5d04d8505ffe997319e6601981a4e9d291ec16b5b3701d990e04d19c6dc3f"
+        },
+        "valid_candidate_rows.npy": {
+          "bytes": 3906352,
+          "sha256": "0244fccbec77cdc5252737465a84283d838a09de7ada96a548f041f66892fe91"
+        },
+        "labels.npy": {
+          "bytes": 3906352,
+          "sha256": "b69f877b071e8e447b13a5e9e9a0c507967aaad980703d9161ac9bcce7b87809"
+        },
+        "split_indices.npz": {
+          "bytes": 11721516,
+          "sha256": "45e0c474335ec677a488c7b3a7b4ac612e143fdd43b20a2f5c15629edc4dfb74"
+        },
+        "raw_valid.npy": {
+          "bytes": 498059,
+          "sha256": "9a4eef80fac0ad8dca379a20845b12385136c501248b47ff96fb8517b7a2eacb"
+        },
+        "raw_los.npy": {
+          "bytes": 498059,
+          "sha256": "77728732fb4b7f2d01cde636c55e2ba7a8682dd46666cd4bfb7fd0c45319d2a5"
+        },
+        "codebook.npy": {
+          "bytes": 65664,
+          "sha256": "19076195651b59b6e32f36d35e74be96d9615765f4665bcfeaee13db8e8af245"
+        },
+        "preparation_manifest.json": {
+          "bytes": 18536,
+          "sha256": "9dc1a166a176e34f8161165cd343a5ba753ea6b7eb3b5c858b72cd2b2d920d70"
+        }
+      },
+      "measurement": {
+        "budgets": [
+          8,
+          16,
+          32
+        ],
+        "candidate_count": 64,
+        "selection": "nested_uniform_zero_offset",
+        "offset": 0,
+        "normalization": "measured_max",
+        "zero_measurement_policy": "keep_zero_vector"
+      },
+      "input_layout": "N,1,M",
+      "dtype": "float32",
+      "no_external_average_pooling": true,
+      "feature_format": "v3_measured_max_v1"
+    },
+    "data_id": "b39c891ca4fe514e8573e87e1bb8ed2c2caf2e1296452fd3a054ff83f43cc7e8",
+    "features": {
+      "8": {
+        "sha256": "25e3c7899607d0079973ed6b5156053f0c3e1d8a82631178fa69367e003200d2",
+        "bytes": 15625024,
+        "shape": [
+          488278,
+          1,
+          8
+        ],
+        "zero_measured_samples": 0
+      },
+      "16": {
+        "sha256": "c60b910bb183a0205bf0e045009c8e0440487133028bbc868a3d056e548360a2",
+        "bytes": 31249920,
+        "shape": [
+          488278,
+          1,
+          16
+        ],
+        "zero_measured_samples": 0
+      },
+      "32": {
+        "sha256": "d49cd2604bc67cb5bc909022ca2b17cf84ed44f1e0c0aa3f5fd7f210b826a169",
+        "bytes": 62499712,
+        "shape": [
+          488278,
+          1,
+          32
+        ],
+        "zero_measured_samples": 0
+      }
+    },
+    "split_counts": {
+      "train": 341794,
+      "validation": 97655,
+      "test": 48829
+    },
+    "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+    "beam_indices_zero_based": {
+      "8": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "16": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60
+      ],
+      "32": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62
+      ]
+    },
+    "acquisition": {
+      "method": "ORIGINAL_ZIP_SELECTED_MEMBERS",
+      "seconds": 8.223775853000006,
+      "whole_zip_rehashed": false,
+      "all_selected_member_size_crc_sha256_checked": true
+    },
+    "los_codes_and_counts": {
+      "0": 181739,
+      "1": 306539
+    },
+    "label_distribution": [
+      7606,
+      16538,
+      11477,
+      19024,
+      21753,
+      26221,
+      23814,
+      12299,
+      11475,
+      14032,
+      9840,
+      5750,
+      5218,
+      4370,
+      1865,
+      2368,
+      1943,
+      1481,
+      809,
+      910,
+      444,
+      446,
+      1112,
+      1066,
+      665,
+      462,
+      640,
+      358,
+      245,
+      840,
+      1150,
+      1140,
+      652,
+      27,
+      38,
+      51,
+      52,
+      50,
+      27,
+      114,
+      274,
+      33,
+      2576,
+      5302,
+      4623,
+      3258,
+      1998,
+      263,
+      54,
+      480,
+      3908,
+      7974,
+      12291,
+      7408,
+      4833,
+      5744,
+      7742,
+      21779,
+      16599,
+      25837,
+      35410,
+      56481,
+      36218,
+      18821
+    ],
+    "legacy_current_equivalence": "NOT_VERIFIED",
+    "radio_noise": "Original noiseless power inputs; no new noise simulation"
+  }
+}

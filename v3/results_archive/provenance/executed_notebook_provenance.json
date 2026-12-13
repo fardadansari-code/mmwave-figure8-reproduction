@@ -1,0 +1,12 @@
+{
+  "record_type": "USER_EXECUTED_NOTEBOOK_ARCHIVED_BYTE_FOR_BYTE",
+  "archive_path": "v3/results_archive/executed_notebook_v3_pilot10.ipynb",
+  "sha256": "c107eabba7ef8b83be4d02e9fd523beb9859b2b6a7b779e1dcc47d69120a5efa",
+  "bytes": 695059,
+  "source": "User working copy of v3/beam_training_overhead_v3.ipynb",
+  "original_cell_sources_changed": false,
+  "extra_control_cells": 4,
+  "interpretation": "As-executed history; control cells can arm training and should not be blindly Run all. Use the original unexecuted template for a fresh run.",
+  "local_working_copy_preserved": true,
+  "canonical_Git_template_replaced": false
+}

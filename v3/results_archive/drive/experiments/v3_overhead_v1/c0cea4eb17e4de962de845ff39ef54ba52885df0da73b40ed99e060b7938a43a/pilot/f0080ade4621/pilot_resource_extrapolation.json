@@ -1,0 +1,79 @@
+{
+  "record_type": "EXTRAPOLATION_FROM_ACTUAL_PILOT_NOT_A_RESOURCE_GUARANTEE",
+  "groups": [
+    {
+      "budget": 8,
+      "model": "cnn",
+      "post_warmup_observed_epochs": 9,
+      "observed_mean_epoch_seconds_excluding_checkpoint_io": 45.49231113299983,
+      "planned_full_model_epochs": 150,
+      "extrapolated_seconds": 6823.846669949975
+    },
+    {
+      "budget": 8,
+      "model": "transformer",
+      "post_warmup_observed_epochs": 9,
+      "observed_mean_epoch_seconds_excluding_checkpoint_io": 93.4066864706666,
+      "planned_full_model_epochs": 150,
+      "extrapolated_seconds": 14011.002970599991
+    },
+    {
+      "budget": 8,
+      "model": "jct",
+      "post_warmup_observed_epochs": 9,
+      "observed_mean_epoch_seconds_excluding_checkpoint_io": 113.0368477906669,
+      "planned_full_model_epochs": 150,
+      "extrapolated_seconds": 16955.527168600034
+    },
+    {
+      "budget": 16,
+      "model": "cnn",
+      "post_warmup_observed_epochs": 9,
+      "observed_mean_epoch_seconds_excluding_checkpoint_io": 45.60829490344481,
+      "planned_full_model_epochs": 150,
+      "extrapolated_seconds": 6841.24423551672
+    },
+    {
+      "budget": 16,
+      "model": "transformer",
+      "post_warmup_observed_epochs": 9,
+      "observed_mean_epoch_seconds_excluding_checkpoint_io": 89.90726174255582,
+      "planned_full_model_epochs": 150,
+      "extrapolated_seconds": 13486.089261383371
+    },
+    {
+      "budget": 16,
+      "model": "jct",
+      "post_warmup_observed_epochs": 9,
+      "observed_mean_epoch_seconds_excluding_checkpoint_io": 113.41868736599969,
+      "planned_full_model_epochs": 150,
+      "extrapolated_seconds": 17012.803104899955
+    },
+    {
+      "budget": 32,
+      "model": "cnn",
+      "post_warmup_observed_epochs": 9,
+      "observed_mean_epoch_seconds_excluding_checkpoint_io": 45.57655497111065,
+      "planned_full_model_epochs": 150,
+      "extrapolated_seconds": 6836.483245666597
+    },
+    {
+      "budget": 32,
+      "model": "transformer",
+      "post_warmup_observed_epochs": 9,
+      "observed_mean_epoch_seconds_excluding_checkpoint_io": 91.50203163066665,
+      "planned_full_model_epochs": 150,
+      "extrapolated_seconds": 13725.304744599998
+    },
+    {
+      "budget": 32,
+      "model": "jct",
+      "post_warmup_observed_epochs": 9,
+      "observed_mean_epoch_seconds_excluding_checkpoint_io": 112.0237224283331,
+      "planned_full_model_epochs": 150,
+      "extrapolated_seconds": 16803.558364249966
+    }
+  ],
+  "estimated_total_seconds_excluding_io": 112495.85976546661,
+  "limits": "Assumes same data,batch,GPU/runtime and protocol; excludes Drive/checkpoint I/O,source recovery,final test and service availability; not a billing quote."
+}

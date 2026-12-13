@@ -1,0 +1,10 @@
+budget,model,split,metric_definition,measurement_fraction,measurement_count_reduction_fraction,n,mean,sample_std,ci_lower,ci_upper
+8,cnn,validation,Validation accuracy at final planned epoch; not best-checkpoint/test accuracy,0.125,0.875,1,0.2661205263427372,,,
+8,transformer,validation,Validation accuracy at final planned epoch; not best-checkpoint/test accuracy,0.125,0.875,1,0.2920792586145103,,,
+8,jct,validation,Validation accuracy at final planned epoch; not best-checkpoint/test accuracy,0.125,0.875,1,0.2988275049920639,,,
+16,cnn,validation,Validation accuracy at final planned epoch; not best-checkpoint/test accuracy,0.25,0.75,1,0.4882084890686601,,,
+16,transformer,validation,Validation accuracy at final planned epoch; not best-checkpoint/test accuracy,0.25,0.75,1,0.472704930623112,,,
+16,jct,validation,Validation accuracy at final planned epoch; not best-checkpoint/test accuracy,0.25,0.75,1,0.49275510726537297,,,
+32,cnn,validation,Validation accuracy at final planned epoch; not best-checkpoint/test accuracy,0.5,0.5,1,0.5173007014489786,,,
+32,transformer,validation,Validation accuracy at final planned epoch; not best-checkpoint/test accuracy,0.5,0.5,1,0.5407710818698479,,,
+32,jct,validation,Validation accuracy at final planned epoch; not best-checkpoint/test accuracy,0.5,0.5,1,0.5416619732732579,,,

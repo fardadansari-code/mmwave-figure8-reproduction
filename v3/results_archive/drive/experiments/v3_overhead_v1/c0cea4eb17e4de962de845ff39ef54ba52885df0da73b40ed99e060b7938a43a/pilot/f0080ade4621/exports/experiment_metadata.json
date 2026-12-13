@@ -1,0 +1,479 @@
+{
+  "manifest": {
+    "status": "COMPLETE",
+    "record_type": "REAL_DATA_V3_BEAM_OVERHEAD_STUDY",
+    "protocol_id": "c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a",
+    "plan": {
+      "mode": "pilot",
+      "budgets": [
+        8,
+        16,
+        32
+      ],
+      "models": [
+        "cnn",
+        "transformer",
+        "jct"
+      ],
+      "epochs": 10,
+      "seeds": [
+        42
+      ]
+    },
+    "runs": [
+      {
+        "status": "COMPLETE",
+        "protocol_id": "c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a",
+        "mode": "pilot",
+        "budget": 8,
+        "model": "cnn",
+        "seed": 42,
+        "epochs": 10,
+        "runtime": {
+          "python": "3.13.16",
+          "torch": "2.11.0+cu130",
+          "numpy": "2.1.3",
+          "cuda": "13.0",
+          "device": "cuda:0",
+          "gpu_name": "Tesla T4",
+          "capability": [
+            7,
+            5
+          ],
+          "visible_cuda_count": 1,
+          "deterministic": true,
+          "tf32": false
+        },
+        "initial_state_hash": "c4464980396bb3770b0ede0ee04617cd2804278767769c6f9ddf6596e3756285",
+        "epochs_completed": 10,
+        "best_validation_epoch": 10,
+        "best_validation_accuracy": 0.2661205263427372,
+        "test_evaluated": false,
+        "directory": "/content/drive/MyDrive/mmwave_figure8/v3/experiments/v3_overhead_v1/c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a/pilot/f0080ade4621/M8/cnn/seed_42"
+      },
+      {
+        "status": "COMPLETE",
+        "protocol_id": "c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a",
+        "mode": "pilot",
+        "budget": 8,
+        "model": "transformer",
+        "seed": 42,
+        "epochs": 10,
+        "runtime": {
+          "python": "3.13.16",
+          "torch": "2.11.0+cu130",
+          "numpy": "2.1.3",
+          "cuda": "13.0",
+          "device": "cuda:0",
+          "gpu_name": "Tesla T4",
+          "capability": [
+            7,
+            5
+          ],
+          "visible_cuda_count": 1,
+          "deterministic": true,
+          "tf32": false
+        },
+        "initial_state_hash": "0ab563c6ddab4caeecb9b77fff33971bc3f42c5e35bb7dbb4af718ddb79a38be",
+        "epochs_completed": 10,
+        "best_validation_epoch": 8,
+        "best_validation_accuracy": 0.3013875377604833,
+        "test_evaluated": false,
+        "directory": "/content/drive/MyDrive/mmwave_figure8/v3/experiments/v3_overhead_v1/c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a/pilot/f0080ade4621/M8/transformer/seed_42"
+      },
+      {
+        "status": "COMPLETE",
+        "protocol_id": "c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a",
+        "mode": "pilot",
+        "budget": 8,
+        "model": "jct",
+        "seed": 42,
+        "epochs": 10,
+        "runtime": {
+          "python": "3.13.16",
+          "torch": "2.11.0+cu130",
+          "numpy": "2.1.3",
+          "cuda": "13.0",
+          "device": "cuda:0",
+          "gpu_name": "Tesla T4",
+          "capability": [
+            7,
+            5
+          ],
+          "visible_cuda_count": 1,
+          "deterministic": true,
+          "tf32": false
+        },
+        "initial_state_hash": "078e7bbdc381b636b33510a95eb9e73fbfd7cb29885fa808527818b962ffadee",
+        "epochs_completed": 10,
+        "best_validation_epoch": 8,
+        "best_validation_accuracy": 0.2992883108903794,
+        "test_evaluated": false,
+        "directory": "/content/drive/MyDrive/mmwave_figure8/v3/experiments/v3_overhead_v1/c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a/pilot/f0080ade4621/M8/jct/seed_42"
+      },
+      {
+        "status": "COMPLETE",
+        "protocol_id": "c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a",
+        "mode": "pilot",
+        "budget": 16,
+        "model": "cnn",
+        "seed": 42,
+        "epochs": 10,
+        "runtime": {
+          "python": "3.13.16",
+          "torch": "2.11.0+cu130",
+          "numpy": "2.1.3",
+          "cuda": "13.0",
+          "device": "cuda:0",
+          "gpu_name": "Tesla T4",
+          "capability": [
+            7,
+            5
+          ],
+          "visible_cuda_count": 1,
+          "deterministic": true,
+          "tf32": false
+        },
+        "initial_state_hash": "c4464980396bb3770b0ede0ee04617cd2804278767769c6f9ddf6596e3756285",
+        "epochs_completed": 10,
+        "best_validation_epoch": 10,
+        "best_validation_accuracy": 0.4882084890686601,
+        "test_evaluated": false,
+        "directory": "/content/drive/MyDrive/mmwave_figure8/v3/experiments/v3_overhead_v1/c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a/pilot/f0080ade4621/M16/cnn/seed_42"
+      },
+      {
+        "status": "COMPLETE",
+        "protocol_id": "c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a",
+        "mode": "pilot",
+        "budget": 16,
+        "model": "transformer",
+        "seed": 42,
+        "epochs": 10,
+        "runtime": {
+          "python": "3.13.16",
+          "torch": "2.11.0+cu130",
+          "numpy": "2.1.3",
+          "cuda": "13.0",
+          "device": "cuda:0",
+          "gpu_name": "Tesla T4",
+          "capability": [
+            7,
+            5
+          ],
+          "visible_cuda_count": 1,
+          "deterministic": true,
+          "tf32": false
+        },
+        "initial_state_hash": "0ab563c6ddab4caeecb9b77fff33971bc3f42c5e35bb7dbb4af718ddb79a38be",
+        "epochs_completed": 10,
+        "best_validation_epoch": 8,
+        "best_validation_accuracy": 0.47892069018483435,
+        "test_evaluated": false,
+        "directory": "/content/drive/MyDrive/mmwave_figure8/v3/experiments/v3_overhead_v1/c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a/pilot/f0080ade4621/M16/transformer/seed_42"
+      },
+      {
+        "status": "COMPLETE",
+        "protocol_id": "c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a",
+        "mode": "pilot",
+        "budget": 16,
+        "model": "jct",
+        "seed": 42,
+        "epochs": 10,
+        "runtime": {
+          "python": "3.13.16",
+          "torch": "2.11.0+cu130",
+          "numpy": "2.1.3",
+          "cuda": "13.0",
+          "device": "cuda:0",
+          "gpu_name": "Tesla T4",
+          "capability": [
+            7,
+            5
+          ],
+          "visible_cuda_count": 1,
+          "deterministic": true,
+          "tf32": false
+        },
+        "initial_state_hash": "078e7bbdc381b636b33510a95eb9e73fbfd7cb29885fa808527818b962ffadee",
+        "epochs_completed": 10,
+        "best_validation_epoch": 10,
+        "best_validation_accuracy": 0.49275510726537297,
+        "test_evaluated": false,
+        "directory": "/content/drive/MyDrive/mmwave_figure8/v3/experiments/v3_overhead_v1/c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a/pilot/f0080ade4621/M16/jct/seed_42"
+      },
+      {
+        "status": "COMPLETE",
+        "protocol_id": "c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a",
+        "mode": "pilot",
+        "budget": 32,
+        "model": "cnn",
+        "seed": 42,
+        "epochs": 10,
+        "runtime": {
+          "python": "3.13.16",
+          "torch": "2.11.0+cu130",
+          "numpy": "2.1.3",
+          "cuda": "13.0",
+          "device": "cuda:0",
+          "gpu_name": "Tesla T4",
+          "capability": [
+            7,
+            5
+          ],
+          "visible_cuda_count": 1,
+          "deterministic": true,
+          "tf32": false
+        },
+        "initial_state_hash": "c4464980396bb3770b0ede0ee04617cd2804278767769c6f9ddf6596e3756285",
+        "epochs_completed": 10,
+        "best_validation_epoch": 10,
+        "best_validation_accuracy": 0.5173007014489786,
+        "test_evaluated": false,
+        "directory": "/content/drive/MyDrive/mmwave_figure8/v3/experiments/v3_overhead_v1/c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a/pilot/f0080ade4621/M32/cnn/seed_42"
+      },
+      {
+        "status": "COMPLETE",
+        "protocol_id": "c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a",
+        "mode": "pilot",
+        "budget": 32,
+        "model": "transformer",
+        "seed": 42,
+        "epochs": 10,
+        "runtime": {
+          "python": "3.13.16",
+          "torch": "2.11.0+cu130",
+          "numpy": "2.1.3",
+          "cuda": "13.0",
+          "device": "cuda:0",
+          "gpu_name": "Tesla T4",
+          "capability": [
+            7,
+            5
+          ],
+          "visible_cuda_count": 1,
+          "deterministic": true,
+          "tf32": false
+        },
+        "initial_state_hash": "0ab563c6ddab4caeecb9b77fff33971bc3f42c5e35bb7dbb4af718ddb79a38be",
+        "epochs_completed": 10,
+        "best_validation_epoch": 10,
+        "best_validation_accuracy": 0.5407710818698479,
+        "test_evaluated": false,
+        "directory": "/content/drive/MyDrive/mmwave_figure8/v3/experiments/v3_overhead_v1/c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a/pilot/f0080ade4621/M32/transformer/seed_42"
+      },
+      {
+        "status": "COMPLETE",
+        "protocol_id": "c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a",
+        "mode": "pilot",
+        "budget": 32,
+        "model": "jct",
+        "seed": 42,
+        "epochs": 10,
+        "runtime": {
+          "python": "3.13.16",
+          "torch": "2.11.0+cu130",
+          "numpy": "2.1.3",
+          "cuda": "13.0",
+          "device": "cuda:0",
+          "gpu_name": "Tesla T4",
+          "capability": [
+            7,
+            5
+          ],
+          "visible_cuda_count": 1,
+          "deterministic": true,
+          "tf32": false
+        },
+        "initial_state_hash": "078e7bbdc381b636b33510a95eb9e73fbfd7cb29885fa808527818b962ffadee",
+        "epochs_completed": 10,
+        "best_validation_epoch": 10,
+        "best_validation_accuracy": 0.5416619732732579,
+        "test_evaluated": false,
+        "directory": "/content/drive/MyDrive/mmwave_figure8/v3/experiments/v3_overhead_v1/c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a/pilot/f0080ade4621/M32/jct/seed_42"
+      }
+    ],
+    "architecture_costs": [
+      {
+        "budget": 8,
+        "model": "cnn",
+        "parameters": 896,
+        "matrix_macs_per_sample": 1728,
+        "matrix_flops_2_per_mac": 3456,
+        "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+      },
+      {
+        "budget": 8,
+        "model": "transformer",
+        "parameters": 1144,
+        "matrix_macs_per_sample": 2752,
+        "matrix_flops_2_per_mac": 5504,
+        "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+      },
+      {
+        "budget": 8,
+        "model": "jct",
+        "parameters": 1434,
+        "matrix_macs_per_sample": 3600,
+        "matrix_flops_2_per_mac": 7200,
+        "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+      },
+      {
+        "budget": 16,
+        "model": "cnn",
+        "parameters": 896,
+        "matrix_macs_per_sample": 2944,
+        "matrix_flops_2_per_mac": 5888,
+        "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+      },
+      {
+        "budget": 16,
+        "model": "transformer",
+        "parameters": 1144,
+        "matrix_macs_per_sample": 5504,
+        "matrix_flops_2_per_mac": 11008,
+        "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+      },
+      {
+        "budget": 16,
+        "model": "jct",
+        "parameters": 1434,
+        "matrix_macs_per_sample": 7120,
+        "matrix_flops_2_per_mac": 14240,
+        "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+      },
+      {
+        "budget": 32,
+        "model": "cnn",
+        "parameters": 896,
+        "matrix_macs_per_sample": 5376,
+        "matrix_flops_2_per_mac": 10752,
+        "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+      },
+      {
+        "budget": 32,
+        "model": "transformer",
+        "parameters": 1144,
+        "matrix_macs_per_sample": 12544,
+        "matrix_flops_2_per_mac": 25088,
+        "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+      },
+      {
+        "budget": 32,
+        "model": "jct",
+        "parameters": 1434,
+        "matrix_macs_per_sample": 15696,
+        "matrix_flops_2_per_mac": 31392,
+        "excluded": "bias,softmax,GELU,ReLU,norm,pooling,gate/fusion elementwise operations; not total hardware FLOPs"
+      }
+    ],
+    "result_root": "/content/drive/MyDrive/mmwave_figure8/v3/experiments/v3_overhead_v1/c0cea4eb17e4de962de845ff39ef54ba52885df0da73b40ed99e060b7938a43a/pilot/f0080ade4621",
+    "test_evaluation": "NOT_RUN",
+    "reproduction_claim": "NOT_A_FIGURE8_REPRODUCTION",
+    "hypothesis_status": "JCT_ADVANTAGE_NOT_ASSUMED"
+  },
+  "lock": {
+    "protocol": {
+      "engine": "v3_native_measurements_1",
+      "source_sha256": "6230751dc4cd8eae2e9c4370c987b1aeb317821b47ce3395de502e8be358d615",
+      "data_id": "b39c891ca4fe514e8573e87e1bb8ed2c2caf2e1296452fd3a054ff83f43cc7e8",
+      "dataset_id": "36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c",
+      "split_signature": "240a0b4f2d1ae717145261b4b1175de000985a08d3b193cb34fda58e37d55179",
+      "features": {
+        "8": {
+          "sha256": "25e3c7899607d0079973ed6b5156053f0c3e1d8a82631178fa69367e003200d2",
+          "bytes": 15625024,
+          "shape": [
+            488278,
+            1,
+            8
+          ],
+          "zero_measured_samples": 0
+        },
+        "16": {
+          "sha256": "c60b910bb183a0205bf0e045009c8e0440487133028bbc868a3d056e548360a2",
+          "bytes": 31249920,
+          "shape": [
+            488278,
+            1,
+            16
+          ],
+          "zero_measured_samples": 0
+        },
+        "32": {
+          "sha256": "d49cd2604bc67cb5bc909022ca2b17cf84ed44f1e0c0aa3f5fd7f210b826a169",
+          "bytes": 62499712,
+          "shape": [
+            488278,
+            1,
+            32
+          ],
+          "zero_measured_samples": 0
+        }
+      },
+      "measurement": {
+        "budgets": [
+          8,
+          16,
+          32
+        ],
+        "candidate_count": 64,
+        "selection": "nested_uniform_zero_offset",
+        "offset": 0,
+        "normalization": "measured_max",
+        "zero_measurement_policy": "keep_zero_vector"
+      },
+      "model": {
+        "width": 8,
+        "heads": 4,
+        "mlp_ratio": 1,
+        "gate_ratio": 1,
+        "positional_encoding": "none",
+        "dropout": 0.0,
+        "batchnorm_eps": 1e-05,
+        "batchnorm_momentum": 0.1,
+        "layernorm_eps": 1e-05
+      },
+      "training": {
+        "batch_size": 32,
+        "learning_rate": 0.001,
+        "momentum": 0.0,
+        "weight_decay": 0.0,
+        "scheduler": "none",
+        "label_smoothing": 0.0,
+        "order_seed": 31415,
+        "tail_policy": "rebalance_small_tail"
+      },
+      "evaluation": {
+        "top_k": [
+          1,
+          3,
+          5
+        ],
+        "confidence": 0.95,
+        "selection": "best_validation_accuracy",
+        "normalized_beam_gain": true,
+        "paired_intervals": "unadjusted_exploratory"
+      },
+      "input": "native_measured_M_only_B1M",
+      "classes": 64
+    },
+    "plan": {
+      "mode": "pilot",
+      "budgets": [
+        8,
+        16,
+        32
+      ],
+      "models": [
+        "cnn",
+        "transformer",
+        "jct"
+      ],
+      "epochs": 10,
+      "seeds": [
+        42
+      ]
+    }
+  },
+  "conditional_uncertainty": "Across initialization seeds on one fixed split and one fixed subset design; not spatial/population or beam-selection uncertainty"
+}

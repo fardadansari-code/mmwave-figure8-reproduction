@@ -1,0 +1,17 @@
+{
+  "epoch_statistics.csv": "27b344db5297fc122bc40414366dbdd228f02271e0348fba6ca67f69ba50bc51",
+  "budget_statistics_validation.csv": "5aa8b587bd55a8634d2fc80e2ea424c69f6375adb6a505cd4e26b758537399ed",
+  "paired_jct_differences_validation.csv": "4c49d80cc9ef827cc5c52c9e6cb566d71d8e581dc8ee24e11856655e7615c467",
+  "paired_budget_changes_validation.csv": "32bb9cd9d755eee7b358bb175aae958ff59a38f328158fef2d5649f4c45f600c",
+  "v3_pilot_accuracy_vs_measured_beams_validation.png": "f01051e2b9ff0f6b719209c52ef0b3824f9bd58d48df09de2bfada14a3fc93a7",
+  "v3_pilot_accuracy_vs_measured_beams_validation.pdf": "113aae573eb3a3618da572d710980b3d5174a965132ece77f07cd8c71b0eeacc",
+  "v3_pilot_learning_M8.png": "8736e0954e52e85bf58752e2f2668ee46fe0b715ac780978fe98b6cee49792df",
+  "v3_pilot_learning_M8.pdf": "3e85feaf5bf7926f3c8973b8fa19a838ee22a7c3204f81379e0dda7542fd3d90",
+  "v3_pilot_learning_M16.png": "6c843913648b28448bde5caaa75155ede527f5af6abcd0c06d17a1d5d96ea6c6",
+  "v3_pilot_learning_M16.pdf": "2c3fdf80bf9eeb16827dc38243e1b48430b685402c56aba408018eb310bb265a",
+  "v3_pilot_learning_M32.png": "06035ea745f47dd1b4935be3d08fada22174c5fbcd0dd2991dd8c2c8630af973",
+  "v3_pilot_learning_M32.pdf": "ca0694c782c5c2e07bddfcdf917495563259f903a43a3ae57a880d314e23f8f3",
+  "architecture_costs.csv": "5bd37261da28523213737b1df5857fedf6b87ce50e9b38cd23608c76cb72bbbb",
+  "v3_pilot_matrix_compute.png": "97add979282738d960776f6120cf09244adb7c36e0870df92073758427c00544",
+  "v3_pilot_matrix_compute.pdf": "4b4a715d1769b78a3ce7d30fd24623b5243ea2f21bd10d0670b209a3c7875d8b"
+}
