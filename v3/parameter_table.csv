@@ -1,0 +1,33 @@
+parameter,value,classification,source_or_limitation
+physical candidates,64,paper reported,Section IV-A; original codebook hash retained
+measurement budgets,"8,16,32",user proposal,V3 extension specification
+scenario,o1b_28; DeepMIMO4.0.5; physicalBS3,inherited actual source,Pinned original source/index metadata
+user cohort/split,original retained users; fixed7:2:1,inherited policy,Original split indices and signature; no resplitting
+beam subset rule,"range(0,64,64//M)",V3 decision,"Fixed nested sorted zero-offset subsets, not optimized"
+input dimensions,"(B,1,M)",V3 derived implementation,Actually measured M; no external averaging of64powers
+normalization,measured_max,V3 decision,Denominator depends only on measured powers
+all-zero measured vector,keep zero input,V3 decision,No budget-dependent sample removal
+output dimensions,"(B,64)",paper reported/inherited,Global optimal beam may be unmeasured
+stem,"Conv1to8,k3,s1,p1; BN; ReLU; AP2",controlled inherited design,Table I Branch1-style stem; native M length
+feature width,8,paper reported,Table I
+attention heads,4,paper reported,Section IV-C
+CNN local activation,identity,inherited assumption,No extra activation/BN beyond declared convolution
+Transformer MLP ratio,1,inherited assumption,Paper Eq11 defines r without complete numeric specification
+gate ratio,1,inherited assumption,Paper Eq13 defines gamma; implementation choice
+positional encoding/dropout,none/0,inherited assumptions,Do not silently add V3 architectural improvements
+initialization,torch defaults; paired common/ablated components,implementation choice,Fresh independent parameters; same seed across budgets
+optimizer/lr/batch/epochs,SGD/.001/32/30,paper reported,Section IV-A; full study
+momentum/weight decay/scheduler,0/0/none,unreported choices,Fixed identically for all budgets/architectures
+loss,raw-logit cross entropy,paper reported plus implementation,Per-batch mean backward; sample-weighted reporting
+tail batch rule,rebalance last32+2 to17+17,inherited approved V2 decision,Every sample/order/update count retained
+full seeds,"42,43,44,45,46",course/reproducibility choice,"Paired initialization, fixed split; same epoch orders"
+pilot default,"one seed,3epochs",V3 implementation choice,Configurable up to30; short pilot is not stability proof
+baseline,strongest measured beam,V3 evaluation decision,Prediction uses selected subset only
+final checkpoint,best validation accuracy,evaluation decision,Earliest exact tie; heldout only after full frozen study
+uncertainty,sample SD and Student-t95%CI,statistical decision,Conditional across seeds; n1undefined
+paired comparisons,exploratory unadjusted intervals,statistical decision,No family-wise significance claim
+overhead metric,M/64;1-M/64,derived,Count fraction only; no airtime/energy model
+evaluation batch size,256,implementation choice,No shuffle; frozen BN; sample-weighted metrics
+feature chunk size,4096,operational choice,Chunked original power validation/native input generation
+measurement noise,no noise added; original noiseless powers,inherited assumption,Does not simulate SNR or pilot dwell-time effects
+numeric/runtime policy,float32; deterministic;TF32 off; no AMP/clipping,implementation choices,Actual GPU/version recorded; exact compatible resume required

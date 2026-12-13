@@ -1,0 +1,28 @@
+{
+  "record_type": "V3_IMPLEMENTATION_VERIFICATION_SUMMARY",
+  "client_date": "2026-12-13",
+  "status": "IMPLEMENTED_LOCALLY_VERIFIED_UNIT_SCOPE_REAL_EXPERIMENTS_PENDING",
+  "source_sha256": "6230751dc4cd8eae2e9c4370c987b1aeb317821b47ce3395de502e8be358d615",
+  "notebook_sha256": "c6cdca30d83eece28c315aa44b81b40c66681ef4c640b98c3a9fb5b135361d43",
+  "notebook_code_cells_executed_in_CPU_unit_mode": 18,
+  "model_budget_cases": 9,
+  "original_V1_M16_computational_equivalence": [
+    "cnn",
+    "transformer",
+    "jct"
+  ],
+  "matrix_MAC_checks": 9,
+  "temporary_artificial_plot_CSV_PNG_PDF": "PASS_TEMPORARY_ARTIFICIAL_FILENAMES_ONLY",
+  "pooled_V1_input_substitution_rejected": true,
+  "research_training_started": false,
+  "real_test_metrics_used": false,
+  "original_full64_power_access": "NOT_AVAILABLE_LOCALLY",
+  "pending": [
+    "Original64-beam power archive restoration and actual label/row verification",
+    "Actual V3 zero-measurement counts and statistics",
+    "Colab GPU checks",
+    "Real-data V3 smoke/pilot/full study and held-out evaluation"
+  ],
+  "source_and_results_policy": "No artificial channel data or accuracy curves substituted; delivered notebook outputs empty.",
+  "default_execution": "verify;allow_trainingFalse;allow_final_testFalse"
+}

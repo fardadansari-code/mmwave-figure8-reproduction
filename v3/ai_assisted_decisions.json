@@ -1,0 +1,26 @@
+{
+  "record_type": "V3_AI_ASSISTED_IMPLEMENTATION_DISCLOSURE",
+  "client_date": "2026-12-13",
+  "research_idea_and_hypothesis": "User supplied the measured-beam-overhead extension and JCT robustness hypothesis.",
+  "software_authorship": "AI assisted development, mathematical explanations, documentation and local tests; not represented as entirely student-authored code.",
+  "authors_released_implementation_consulted": false,
+  "prior_internal_code_reference": "Our independently implemented V1 Branch1-style model; M16 computations tested for equivalence using artificial inputs.",
+  "scientific_choices": "Listed in implementation_assumptions.md and parameter_table.csv before training.",
+  "real_data_training_started": false,
+  "real_data_v3_statistics": "PENDING_ORIGINAL64_POWER_SOURCE",
+  "test_set_used_for_tuning": false,
+  "local_test_scope": "Artificial math/index/tempfile protocol fixtures; local CPU only, no source substitution.",
+  "local_package_changes": "Only missing SciPy/Matplotlib and required dependencies added to existing isolated CPU test runtime; no Colab/system torch or CUDA changes.",
+  "original_versions_preserved": "V1 main/tag and V2 branch/files unchanged; V3 is a new folder/branch.",
+  "decision_records": [
+    "Nested fixed sensing subsets",
+    "Native input M with shared architecture capacity",
+    "Measured-only max normalization and zero-vector retention",
+    "Original immutable cohort/splits/labels",
+    "Fresh paired initialization; no cross-budget warm-start",
+    "Consistent tail rebalancing",
+    "Validation-only model selection; explicit cached final test",
+    "Exploratory paired intervals; no guaranteed JCT advantage",
+    "Measurement-count savings distinguished from actual radio resources"
+  ]
+}

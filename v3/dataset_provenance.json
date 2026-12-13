@@ -1,0 +1,49 @@
+{
+  "record_type": "V3_ORIGINAL_POWER_SOURCE_PROVENANCE",
+  "scenario": "o1b_28",
+  "deepmimo_generation_version": "4.0.5",
+  "physical_bs": 3,
+  "bs_named_transmitter": "TX_3",
+  "dataset_id": "36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c",
+  "source_preparation_key": "212ee9a87bc85c3fddff6c69fd2308721fa6aa7b62a121b8d6ccf836c7c9b266",
+  "original_prepared_archive": "/content/drive/MyDrive/mmwave_figure8/prepared/212ee9a87bc85c3fddff6c69fd2308721fa6aa7b62a121b8d6ccf836c7c9b266/36eb0ef31465a3535cc30989f677e201b61d6ac950cd91d038b7142de102ba6c_20261210T112751Z_9c254b9b.zip",
+  "original_prepared_archive_bytes": 920926267,
+  "original_prepared_archive_sha256_from_saved_index": "fd2d4eee1d11354c3eea5aab84ed8ff2ddd885e6d0d8314358ce812383a69bec",
+  "required_members": {
+    "raw_power.npy": {
+      "bytes": 254940800,
+      "sha256": "a4a5d04d8505ffe997319e6601981a4e9d291ec16b5b3701d990e04d19c6dc3f"
+    },
+    "valid_candidate_rows.npy": {
+      "bytes": 3906352,
+      "sha256": "0244fccbec77cdc5252737465a84283d838a09de7ada96a548f041f66892fe91"
+    },
+    "labels.npy": {
+      "bytes": 3906352,
+      "sha256": "b69f877b071e8e447b13a5e9e9a0c507967aaad980703d9161ac9bcce7b87809"
+    },
+    "split_indices.npz": {
+      "bytes": 11721516,
+      "sha256": "45e0c474335ec677a488c7b3a7b4ac612e143fdd43b20a2f5c15629edc4dfb74"
+    },
+    "raw_valid.npy": {
+      "bytes": 498059,
+      "sha256": "9a4eef80fac0ad8dca379a20845b12385136c501248b47ff96fb8517b7a2eacb"
+    },
+    "raw_los.npy": {
+      "bytes": 498059,
+      "sha256": "77728732fb4b7f2d01cde636c55e2ba7a8682dd46666cd4bfb7fd0c45319d2a5"
+    },
+    "codebook.npy": {
+      "bytes": 65664,
+      "sha256": "19076195651b59b6e32f36d35e74be96d9615765f4665bcfeaee13db8e8af245"
+    },
+    "preparation_manifest.json": {
+      "bytes": 18536,
+      "sha256": "9dc1a166a176e34f8161165cd343a5ba753ea6b7eb3b5c858b72cd2b2d920d70"
+    }
+  },
+  "current_legacy_equivalence": "NOT_VERIFIED",
+  "local_actual64_power_validation": "PENDING_SOURCE_ARCHIVE_NOT_AVAILABLE_LOCALLY",
+  "no_synthetic_replacement": true
+}

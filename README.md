@@ -1,5 +1,11 @@
 # mmWave Figure 8 reproduction — version 1.0.0
 
+**V3 extension:** [measured-beam overhead notebook](v3/beam_training_overhead_v3.ipynb)
+and [V3 guide](v3/README.md) are on `v3/beam-overhead-study`. It compares CNN,
+Transformer and JCT with8/16/32 physical measurements, keeping64 output beams.
+The self-contained notebook defaults to verification; training/test are off.
+V3 research results are pending. V1/V2 are preserved separately.
+
 **On `v2/figure8-diagnosis`:** the approved one-seed V2 pilot is ready for Colab.
 Open [v2/reproduce_figure8.ipynb](v2/reproduce_figure8.ipynb), scroll to **V2 - Single-seed validation pilot**,
 and follow V2.1-V2.4. Original cells/outputs are preserved. The new appendix is

@@ -1,0 +1,37 @@
+{
+  "status": "PASS_ALL_NOTEBOOK_CODE_CELLS_IN_ARTIFICIAL_CPU_UNIT_MODE",
+  "core_sha256": "6230751dc4cd8eae2e9c4370c987b1aeb317821b47ce3395de502e8be358d615",
+  "notebook_sha256": "c6cdca30d83eece28c315aa44b81b40c66681ef4c640b98c3a9fb5b135361d43",
+  "code_cells_executed": [
+    "v3-inventory",
+    "v3-environment-definitions",
+    "v3-config",
+    "v3-mount",
+    "v3-runtime",
+    "v3-source_data-definitions",
+    "v3-models-definitions",
+    "v3-training_core-definitions",
+    "v3-experiment_runner-definitions",
+    "v3-held_out_test-definitions",
+    "v3-statistics_plotting-definitions",
+    "v3-unit_tests-definitions",
+    "v3-run-unit-tests",
+    "v3-prepare-real-data",
+    "v3-power-illustrations",
+    "v3-launch",
+    "v3-final-test",
+    "v3-export"
+  ],
+  "code_cells": 18,
+  "outputs_embedded_in_delivered_notebook": false,
+  "self_contained_code_sections_match_core": true,
+  "default_training_and_test_disabled": true,
+  "network_or_drive_data_required_for_this_test": false,
+  "actual_DeepMIMO_data_used": false,
+  "research_training_or_test_evaluation": false,
+  "pending": [
+    "Real64-power restoration/audit",
+    "Colab GPU execution",
+    "Real-data V3 experiments and exports"
+  ]
+}
